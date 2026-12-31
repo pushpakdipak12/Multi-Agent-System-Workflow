@@ -4,6 +4,7 @@
 
 ### A multi-agent AI receptionist that books, moves and cancels clinic appointments in English, Hindi and Marathi
 
+[![tests and eval gate](https://github.com/pushpakdipak12/Multi-Agent-System-Workflow/actions/workflows/ci.yml/badge.svg)](https://github.com/pushpakdipak12/Multi-Agent-System-Workflow/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11--3.13-3776AB?logo=python&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-multi--agent-1C3C3C?logo=langchain&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
@@ -95,7 +96,7 @@ sequenceDiagram
 
 - ✅ **277 tests on SQLite, 402 with Postgres**, including the concurrency and restart tests
 - 🧪 **157 labelled chats and 114 safety messages** in 5 languages, scored on **25 metrics** (task success, tool arguments, FAQ grounding, handoff precision and recall, p95 latency, cost per chat) with 95% Wilson ranges
-- 🚦 **Eval gate** (`scripts/eval_gate.py`) fails when any score drops below the saved baseline
+- 🚦 **Eval gate** in GitHub Actions fails the build when any score drops below the saved baseline
 - 🔬 Sets are labelled *held out*, *partly seen* or *tuned*, and their scores are never mixed. The newest held-out set (heldout_v7) scores 14/16 with the scripted stand-in.
 
 > The second real-model run of heldout_v4 is "partly seen", because its first-run failures were fixed in between. Full numbers and every run are in [docs/DETAILS.md](docs/DETAILS.md).
@@ -109,7 +110,7 @@ sequenceDiagram
 | Retrieval | Qdrant, fastembed multilingual embeddings + keyword matching |
 | Backend | FastAPI, SQLAlchemy 2, PostgreSQL (SQLite for local dev) |
 | Observability | LangSmith traces, own eval harness and dashboard |
-| Ops | Docker, docker compose, Render + Neon deploy guide |
+| Ops | Docker, docker compose, GitHub Actions, Render + Neon deploy guide |
 
 ## 🚀 Quick start
 

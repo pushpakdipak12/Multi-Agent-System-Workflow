@@ -1,0 +1,22 @@
+# secrets and local settings
+.env
+*service-account*.json
+clinic-agent-*.json
+
+# local databases and indexes
+*.db
+*.db-*
+checkpoints.db
+qdrant_data/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# build and share files
+*.zip
+phase1_all_code.md
+data/eval_runs/supervisor_*.json
