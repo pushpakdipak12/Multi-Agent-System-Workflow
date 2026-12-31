@@ -59,7 +59,7 @@ second free service in the same workspace.
 | Owner pages | need `OWNER_TOKEN` if set | refuse to work until `OWNER_TOKEN` is set |
 | `DEMO_SEED` | `1` | `0`, and load the clinic with `scripts/load_clinic.py` |
 
-Before a real clinic goes live: run the eval with a real model (README, phase 6), agree with
+Before a real clinic goes live: run the eval with a real model ([DETAILS.md](DETAILS.md), phase 6), agree with
 the clinic what patient data is stored and for how long, and move to paid plans that don't
 sleep. Patients can't wait a minute for a cold start.
 
