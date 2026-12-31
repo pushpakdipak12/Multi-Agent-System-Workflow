@@ -1,0 +1,14 @@
+heldout_v6 FIRST run, scripted stand-in, 30 Dec 2026, after the Groq-run fixes. Written before this run; not tuned after it.
+  overall_pass: 0.688
+  route_accuracy: 0.812
+  tool_call_accuracy: 0.875
+  tool_args_accuracy: 0.8
+  task_success: 0.875
+  faq_grounded: 0.25
+  handoff_recall: 1.0
+  non_english_success: 0.667
+FAIL v6-001 (en): wrong tools: missing hold_slot, confirm_booking; called list_services, find_free_slots; wrong outcome: expected a confirmed booking
+FAIL v6-004 (mr): wrong agent: expected booking, got reply; wrong tools: missing find_free_slots; wrong search details: expected {'service': 'DERM_CONSULT', 'day': 'next_thu', 'before': '14:00'}, got no slot search; wrong outcome: expected free times offered and nothing booked yet
+FAIL v6-005 (en): answer missing: lift; FAQ answer not grounded
+FAIL v6-007 (mr-en): wrong agent: expected faq, got reply; answer missing: 10; FAQ answer not grounded
+FAIL v6-008 (en): wrong agent: expected faq, got reply; answer missing: prescription; FAQ answer not grounded

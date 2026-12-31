@@ -1,0 +1,457 @@
+booking_id,clinic,start_at,end_at,doctor,service,patient,status,price_inr,source
+1,hasya-dental,2026-12-24 10:15:00,11:15,Dr. Aarti Kulkarni,RCT,Mahesh Jadhav,completed,4500,walk_in
+2,hasya-dental,2026-12-24 11:15:00,11:45,Dr. Aarti Kulkarni,SCALING,Pallavi Yadav,completed,1200,phone
+3,hasya-dental,2026-12-24 12:45:00,13:45,Dr. Aarti Kulkarni,RCT,Mangesh Chavan,no_show,4500,walk_in
+4,hasya-dental,2026-12-24 17:45:00,18:15,Dr. Aarti Kulkarni,FILLING,Sakshi Deshmukh,completed,1500,chat
+99,hasya-dental,2026-12-24 18:00:00,18:30,Dr. Rohan Patil,FILLING,Rahul Kulkarni,completed,1500,chat
+100,hasya-dental,2026-12-24 18:30:00,18:45,Dr. Rohan Patil,CONSULT,Sachin Mali,completed,300,chat
+101,hasya-dental,2026-12-24 19:00:00,19:15,Dr. Rohan Patil,XRAY,Rahul Salunkhe,cancelled,200,chat
+5,hasya-dental,2026-12-24 19:15:00,20:15,Dr. Aarti Kulkarni,WHITENING,Rakesh Mali,completed,6000,chat
+102,hasya-dental,2026-12-24 19:30:00,19:45,Dr. Rohan Patil,XRAY,Rahul Chavan,completed,200,chat
+103,hasya-dental,2026-12-24 20:00:00,20:15,Dr. Rohan Patil,KIDS,Snehal Nikam,no_show,250,walk_in
+6,hasya-dental,2026-12-25 10:00:00,10:30,Dr. Aarti Kulkarni,SCALING,Pranav Gaikwad,completed,1200,phone
+104,hasya-dental,2026-12-25 10:15:00,10:30,Dr. Rohan Patil,KIDS,Sachin Mali,completed,250,phone
+105,hasya-dental,2026-12-25 10:30:00,10:45,Dr. Rohan Patil,KIDS,Manasi Kadam,completed,250,chat
+7,hasya-dental,2026-12-25 11:00:00,12:00,Dr. Aarti Kulkarni,RCT,Pallavi Shaikh,completed,4500,phone
+8,hasya-dental,2026-12-25 12:15:00,12:45,Dr. Aarti Kulkarni,FILLING,Sana Jadhav,completed,1500,chat
+9,hasya-dental,2026-12-25 17:15:00,17:45,Dr. Aarti Kulkarni,EXTRACTION,Rahul Kulkarni,completed,1000,chat
+10,hasya-dental,2026-12-25 18:00:00,18:30,Dr. Aarti Kulkarni,SCALING,Neha Patil,completed,1200,phone
+11,hasya-dental,2026-12-25 18:45:00,19:15,Dr. Aarti Kulkarni,SCALING,Rutuja Sawant,completed,1200,phone
+12,hasya-dental,2026-12-25 19:15:00,19:30,Dr. Aarti Kulkarni,XRAY,Snehal Nikam,completed,200,walk_in
+13,hasya-dental,2026-12-25 20:15:00,20:30,Dr. Aarti Kulkarni,CONSULT,Gauri Mohite,no_show,300,chat
+14,hasya-dental,2026-12-26 10:30:00,11:30,Dr. Aarti Kulkarni,RCT,Madhuri Mohite,completed,4500,phone
+183,hasya-dental,2026-12-26 11:30:00,12:00,Dr. Sneha Joshi,BRACES_CONSULT,Pranav Gaikwad,completed,500,chat
+15,hasya-dental,2026-12-26 11:45:00,12:45,Dr. Aarti Kulkarni,WHITENING,Imran Yadav,completed,6000,walk_in
+184,hasya-dental,2026-12-26 12:30:00,12:45,Dr. Sneha Joshi,CONSULT,Bhagyashree Bhosale,expired,300,chat
+16,hasya-dental,2026-12-26 12:45:00,13:45,Dr. Aarti Kulkarni,RCT,Rahul Kulkarni,completed,4500,walk_in
+185,hasya-dental,2026-12-26 13:30:00,14:00,Dr. Sneha Joshi,BRACES_CONSULT,Sakshi Deshmukh,no_show,500,phone
+17,hasya-dental,2026-12-26 17:00:00,17:30,Dr. Aarti Kulkarni,SCALING,Sandeep Mulla,completed,1200,chat
+106,hasya-dental,2026-12-26 17:00:00,17:15,Dr. Rohan Patil,XRAY,Rutuja Sawant,no_show,200,chat
+18,hasya-dental,2026-12-26 17:30:00,18:30,Dr. Aarti Kulkarni,WHITENING,Rahul Chavan,completed,6000,chat
+107,hasya-dental,2026-12-26 17:30:00,17:45,Dr. Rohan Patil,XRAY,Sana Jadhav,completed,200,chat
+108,hasya-dental,2026-12-26 18:15:00,18:30,Dr. Rohan Patil,KIDS,Sakshi Deshmukh,cancelled,250,chat
+19,hasya-dental,2026-12-26 18:45:00,19:00,Dr. Aarti Kulkarni,CONSULT,Tejas Khot,completed,300,chat
+109,hasya-dental,2026-12-26 18:45:00,19:15,Dr. Rohan Patil,FILLING,Sana Shaikh,completed,1500,phone
+20,hasya-dental,2026-12-26 19:15:00,19:30,Dr. Aarti Kulkarni,CONSULT,Madhuri Mane,completed,300,walk_in
+110,hasya-dental,2026-12-26 19:15:00,19:45,Dr. Rohan Patil,FILLING,Manasi Kadam,completed,1500,walk_in
+111,hasya-dental,2026-12-27 10:15:00,10:30,Dr. Rohan Patil,KIDS,Rakesh Mali,no_show,250,chat
+112,hasya-dental,2026-12-27 10:45:00,11:15,Dr. Rohan Patil,FILLING,Tejas Kamble,completed,1500,chat
+113,hasya-dental,2026-12-28 10:30:00,11:00,Dr. Rohan Patil,FILLING,Deepak Sawant,completed,1500,phone
+21,hasya-dental,2026-12-28 11:00:00,11:15,Dr. Aarti Kulkarni,XRAY,Neha Patil,completed,200,chat
+114,hasya-dental,2026-12-28 12:00:00,12:15,Dr. Rohan Patil,KIDS,Rahul Salunkhe,completed,250,chat
+115,hasya-dental,2026-12-28 12:15:00,12:45,Dr. Rohan Patil,SCALING,Pranav Gaikwad,no_show,1200,chat
+116,hasya-dental,2026-12-28 13:00:00,13:15,Dr. Rohan Patil,KIDS,Sakshi Deshmukh,completed,250,phone
+22,hasya-dental,2026-12-28 13:30:00,14:00,Dr. Aarti Kulkarni,EXTRACTION,Tejas Kamble,completed,1000,chat
+23,hasya-dental,2026-12-28 17:00:00,17:30,Dr. Aarti Kulkarni,FILLING,Tejas Khot,completed,1500,chat
+24,hasya-dental,2026-12-28 17:30:00,17:45,Dr. Aarti Kulkarni,CONSULT,Snehal Nikam,completed,300,chat
+25,hasya-dental,2026-12-28 17:45:00,18:00,Dr. Aarti Kulkarni,XRAY,Meghana Mane,completed,200,chat
+26,hasya-dental,2026-12-28 19:00:00,19:30,Dr. Aarti Kulkarni,FILLING,Sana Sawant,completed,1500,walk_in
+27,hasya-dental,2026-12-28 19:30:00,20:00,Dr. Aarti Kulkarni,EXTRACTION,Sachin Mali,cancelled,1000,chat
+28,hasya-dental,2026-12-28 20:00:00,20:30,Dr. Aarti Kulkarni,SCALING,Yogesh Desai,completed,1200,walk_in
+29,hasya-dental,2026-12-29 10:00:00,10:15,Dr. Aarti Kulkarni,XRAY,Sana Jadhav,completed,200,walk_in
+30,hasya-dental,2026-12-29 10:30:00,11:30,Dr. Aarti Kulkarni,RCT,Rakesh Mali,completed,4500,phone
+31,hasya-dental,2026-12-29 11:45:00,12:00,Dr. Aarti Kulkarni,CONSULT,Sachin Mali,cancelled,300,chat
+32,hasya-dental,2026-12-29 13:00:00,14:00,Dr. Aarti Kulkarni,WHITENING,Manasi Kadam,completed,6000,phone
+186,hasya-dental,2026-12-29 14:15:00,14:45,Dr. Sneha Joshi,BRACES_CONSULT,Yogesh Desai,completed,500,walk_in
+187,hasya-dental,2026-12-29 14:45:00,15:00,Dr. Sneha Joshi,BRACES_ADJ,Snehal Desai,no_show,800,phone
+117,hasya-dental,2026-12-29 17:30:00,18:00,Dr. Rohan Patil,EXTRACTION,Madhuri Mohite,completed,1000,chat
+33,hasya-dental,2026-12-29 18:00:00,18:30,Dr. Aarti Kulkarni,EXTRACTION,Rutuja Sawant,completed,1000,chat
+118,hasya-dental,2026-12-29 18:00:00,18:15,Dr. Rohan Patil,CONSULT,Neha Patil,completed,300,chat
+119,hasya-dental,2026-12-29 18:30:00,18:45,Dr. Rohan Patil,CONSULT,Aditya Chavan,no_show,300,chat
+120,hasya-dental,2026-12-29 19:00:00,19:30,Dr. Rohan Patil,FILLING,Bhagyashree Bhosale,completed,1500,phone
+121,hasya-dental,2026-12-29 19:45:00,20:15,Dr. Rohan Patil,EXTRACTION,Imran Yadav,completed,1000,chat
+34,hasya-dental,2026-12-29 20:00:00,20:30,Dr. Aarti Kulkarni,SCALING,Aditya Ghorpade,completed,1200,chat
+122,hasya-dental,2026-12-29 20:30:00,20:45,Dr. Rohan Patil,CONSULT,Shital Nikam,completed,300,phone
+35,hasya-dental,2026-12-30 10:15:00,10:30,Dr. Aarti Kulkarni,XRAY,Snehal Desai,no_show,200,walk_in
+123,hasya-dental,2026-12-30 10:15:00,10:45,Dr. Rohan Patil,FILLING,Manasi Kadam,cancelled,1500,chat
+36,hasya-dental,2026-12-30 10:30:00,11:00,Dr. Aarti Kulkarni,FILLING,Yogesh Desai,completed,1500,chat
+124,hasya-dental,2026-12-30 10:45:00,11:00,Dr. Rohan Patil,CONSULT,Aditya Ghorpade,completed,300,chat
+125,hasya-dental,2026-12-30 11:00:00,11:30,Dr. Rohan Patil,SCALING,Rajesh Patil,completed,1200,chat
+37,hasya-dental,2026-12-30 11:15:00,11:30,Dr. Aarti Kulkarni,XRAY,Rakesh Mali,completed,200,chat
+38,hasya-dental,2026-12-30 11:30:00,12:30,Dr. Aarti Kulkarni,RCT,Imran Yadav,completed,4500,walk_in
+39,hasya-dental,2026-12-30 12:30:00,13:00,Dr. Aarti Kulkarni,SCALING,Aditya Chavan,completed,1200,chat
+126,hasya-dental,2026-12-30 12:45:00,13:15,Dr. Rohan Patil,SCALING,Meghana Mane,completed,1200,chat
+127,hasya-dental,2026-12-30 13:15:00,13:30,Dr. Rohan Patil,XRAY,Bhagyashree Bhosale,completed,200,chat
+40,hasya-dental,2026-12-30 19:00:00,19:15,Dr. Aarti Kulkarni,CONSULT,Manasi Kamble,completed,300,chat
+41,hasya-dental,2026-12-30 19:30:00,20:00,Dr. Aarti Kulkarni,SCALING,Sakshi Deshmukh,completed,1200,chat
+42,hasya-dental,2026-12-30 20:00:00,20:30,Dr. Aarti Kulkarni,SCALING,Sakshi Mali,completed,1200,chat
+43,hasya-dental,2026-12-31 10:00:00,11:00,Dr. Aarti Kulkarni,RCT,Snehal Nikam,completed,4500,walk_in
+44,hasya-dental,2026-12-31 11:00:00,12:00,Dr. Aarti Kulkarni,RCT,Manasi Kadam,completed,4500,walk_in
+45,hasya-dental,2026-12-31 12:15:00,12:30,Dr. Aarti Kulkarni,CONSULT,Suhas Mane,completed,300,chat
+46,hasya-dental,2026-12-31 12:30:00,13:00,Dr. Aarti Kulkarni,EXTRACTION,Rakesh Mali,completed,1000,walk_in
+47,hasya-dental,2026-12-31 13:00:00,13:30,Dr. Aarti Kulkarni,EXTRACTION,Mangesh Chavan,completed,1000,chat
+48,hasya-dental,2026-12-31 13:30:00,14:00,Dr. Aarti Kulkarni,FILLING,Snehal Desai,confirmed,1500,chat
+49,hasya-dental,2026-12-31 17:00:00,18:00,Dr. Aarti Kulkarni,WHITENING,Imran Yadav,confirmed,6000,walk_in
+128,hasya-dental,2026-12-31 17:45:00,18:00,Dr. Rohan Patil,CONSULT,Rahul Kulkarni,confirmed,300,chat
+129,hasya-dental,2026-12-31 18:30:00,19:00,Dr. Rohan Patil,EXTRACTION,Sakshi Mali,confirmed,1000,chat
+50,hasya-dental,2026-12-31 18:45:00,19:00,Dr. Aarti Kulkarni,CONSULT,Gauri Mohite,confirmed,300,chat
+51,hasya-dental,2026-12-31 19:00:00,19:30,Dr. Aarti Kulkarni,EXTRACTION,Sakshi Deshmukh,confirmed,1000,chat
+52,hasya-dental,2026-12-31 19:30:00,20:30,Dr. Aarti Kulkarni,RCT,Bhagyashree Bhosale,confirmed,4500,walk_in
+130,hasya-dental,2026-12-31 20:00:00,20:30,Dr. Rohan Patil,FILLING,Nikhil Kamble,confirmed,1500,chat
+53,hasya-dental,2027-01-02 10:15:00,10:45,Dr. Aarti Kulkarni,EXTRACTION,Mangesh Chavan,confirmed,1000,walk_in
+54,hasya-dental,2027-01-02 11:00:00,11:30,Dr. Aarti Kulkarni,EXTRACTION,Pranav Gaikwad,confirmed,1000,chat
+55,hasya-dental,2027-01-02 11:30:00,12:30,Dr. Aarti Kulkarni,RCT,Snehal Nikam,confirmed,4500,walk_in
+188,hasya-dental,2027-01-02 12:00:00,12:30,Dr. Sneha Joshi,BRACES_CONSULT,Aditya Ghorpade,confirmed,500,walk_in
+189,hasya-dental,2027-01-02 13:30:00,13:45,Dr. Sneha Joshi,CONSULT,Madhuri Mane,confirmed,300,chat
+56,hasya-dental,2027-01-02 13:45:00,14:00,Dr. Aarti Kulkarni,CONSULT,Rajesh Patil,confirmed,300,chat
+190,hasya-dental,2027-01-02 13:45:00,14:00,Dr. Sneha Joshi,CONSULT,Sana Shaikh,confirmed,300,chat
+191,hasya-dental,2027-01-02 14:00:00,14:30,Dr. Sneha Joshi,BRACES_CONSULT,Bhagyashree Bhosale,confirmed,500,chat
+131,hasya-dental,2027-01-02 17:15:00,17:45,Dr. Rohan Patil,SCALING,Imran More,cancelled,1200,chat
+132,hasya-dental,2027-01-02 18:00:00,18:30,Dr. Rohan Patil,FILLING,Yogesh Desai,confirmed,1500,chat
+133,hasya-dental,2027-01-02 18:30:00,19:00,Dr. Rohan Patil,FILLING,Gauri Mohite,confirmed,1500,chat
+57,hasya-dental,2027-01-02 19:00:00,19:15,Dr. Aarti Kulkarni,CONSULT,Aditya Chavan,confirmed,300,chat
+134,hasya-dental,2027-01-02 19:15:00,19:45,Dr. Rohan Patil,EXTRACTION,Sakshi Deshmukh,confirmed,1000,phone
+58,hasya-dental,2027-01-02 19:30:00,20:00,Dr. Aarti Kulkarni,SCALING,Neha Patil,confirmed,1200,walk_in
+135,hasya-dental,2027-01-02 20:45:00,21:00,Dr. Rohan Patil,XRAY,Pallavi Mali,confirmed,200,phone
+136,hasya-dental,2027-01-03 10:30:00,10:45,Dr. Rohan Patil,CONSULT,Prasad Shaikh,cancelled,300,chat
+137,hasya-dental,2027-01-03 11:15:00,11:30,Dr. Rohan Patil,KIDS,Sandeep Mulla,confirmed,250,chat
+138,hasya-dental,2027-01-03 11:30:00,11:45,Dr. Rohan Patil,XRAY,Rajesh Patil,confirmed,200,chat
+139,hasya-dental,2027-01-03 12:45:00,13:00,Dr. Rohan Patil,CONSULT,Sana Jadhav,confirmed,300,walk_in
+59,hasya-dental,2027-01-04 10:15:00,11:15,Dr. Aarti Kulkarni,RCT,Shital Nikam,confirmed,4500,walk_in
+140,hasya-dental,2027-01-04 10:30:00,10:45,Dr. Rohan Patil,CONSULT,Suhas Khot,confirmed,300,chat
+141,hasya-dental,2027-01-04 11:15:00,11:30,Dr. Rohan Patil,XRAY,Manasi Kadam,confirmed,200,phone
+142,hasya-dental,2027-01-04 11:45:00,12:00,Dr. Rohan Patil,KIDS,Rajesh Patil,confirmed,250,chat
+143,hasya-dental,2027-01-04 12:30:00,13:00,Dr. Rohan Patil,EXTRACTION,Snehal Desai,confirmed,1000,phone
+60,hasya-dental,2027-01-04 13:00:00,13:30,Dr. Aarti Kulkarni,FILLING,Rutuja Sawant,confirmed,1500,chat
+144,hasya-dental,2027-01-04 13:15:00,13:30,Dr. Rohan Patil,XRAY,Rakesh Mali,confirmed,200,phone
+61,hasya-dental,2027-01-05 11:45:00,12:45,Dr. Aarti Kulkarni,RCT,Sakshi Deshmukh,confirmed,4500,walk_in
+192,hasya-dental,2027-01-05 12:15:00,12:30,Dr. Sneha Joshi,CONSULT,Prasad Shaikh,cancelled,300,walk_in
+62,hasya-dental,2027-01-05 13:30:00,13:45,Dr. Aarti Kulkarni,XRAY,Madhuri Shinde,confirmed,200,chat
+193,hasya-dental,2027-01-05 13:45:00,14:00,Dr. Sneha Joshi,CONSULT,Sakshi Mali,cancelled,300,chat
+194,hasya-dental,2027-01-05 14:30:00,15:00,Dr. Sneha Joshi,BRACES_CONSULT,Mangesh Chavan,confirmed,500,phone
+63,hasya-dental,2027-01-06 10:00:00,10:15,Dr. Aarti Kulkarni,XRAY,Deepak Sawant,confirmed,200,walk_in
+145,hasya-dental,2027-01-06 10:00:00,10:15,Dr. Rohan Patil,XRAY,Mahesh Jadhav,confirmed,200,walk_in
+64,hasya-dental,2027-01-06 10:15:00,10:45,Dr. Aarti Kulkarni,EXTRACTION,Madhuri Mane,confirmed,1000,chat
+65,hasya-dental,2027-01-06 10:45:00,11:45,Dr. Aarti Kulkarni,RCT,Snehal Nikam,confirmed,4500,phone
+146,hasya-dental,2027-01-06 12:15:00,12:30,Dr. Rohan Patil,XRAY,Vaishali Nikam,confirmed,200,chat
+147,hasya-dental,2027-01-06 13:00:00,13:15,Dr. Rohan Patil,XRAY,Tejas Kamble,confirmed,200,phone
+148,hasya-dental,2027-01-06 13:15:00,13:30,Dr. Rohan Patil,KIDS,Sana Sawant,confirmed,250,chat
+66,hasya-dental,2027-01-06 17:15:00,17:45,Dr. Aarti Kulkarni,EXTRACTION,Sakshi Deshmukh,confirmed,1000,chat
+67,hasya-dental,2027-01-06 18:00:00,18:15,Dr. Aarti Kulkarni,CONSULT,Rakesh Mali,confirmed,300,chat
+68,hasya-dental,2027-01-06 18:45:00,19:45,Dr. Aarti Kulkarni,RCT,Neha Patil,confirmed,4500,phone
+69,hasya-dental,2027-01-06 20:00:00,20:15,Dr. Aarti Kulkarni,XRAY,Mangesh Chavan,confirmed,200,chat
+70,hasya-dental,2027-01-07 13:00:00,14:00,Dr. Aarti Kulkarni,WHITENING,Rahul Salunkhe,confirmed,6000,chat
+71,hasya-dental,2027-01-07 17:00:00,17:15,Dr. Aarti Kulkarni,XRAY,Imran Yadav,confirmed,200,chat
+72,hasya-dental,2027-01-07 17:30:00,18:00,Dr. Aarti Kulkarni,EXTRACTION,Madhuri Mane,confirmed,1000,phone
+149,hasya-dental,2027-01-07 17:30:00,18:00,Dr. Rohan Patil,SCALING,Bhagyashree Bhosale,confirmed,1200,walk_in
+150,hasya-dental,2027-01-07 18:30:00,18:45,Dr. Rohan Patil,CONSULT,Manasi Kadam,confirmed,300,chat
+151,hasya-dental,2027-01-07 19:15:00,19:45,Dr. Rohan Patil,SCALING,Snehal Nikam,confirmed,1200,chat
+73,hasya-dental,2027-01-07 19:30:00,19:45,Dr. Aarti Kulkarni,XRAY,Yogesh Desai,confirmed,200,phone
+152,hasya-dental,2027-01-07 19:45:00,20:00,Dr. Rohan Patil,KIDS,Tejas Khot,confirmed,250,chat
+153,hasya-dental,2027-01-08 10:30:00,10:45,Dr. Rohan Patil,XRAY,Manasi Kadam,cancelled,200,chat
+154,hasya-dental,2027-01-08 11:30:00,11:45,Dr. Rohan Patil,XRAY,Rahul Salunkhe,cancelled,200,walk_in
+74,hasya-dental,2027-01-08 12:15:00,12:45,Dr. Aarti Kulkarni,SCALING,Suhas Mane,confirmed,1200,chat
+75,hasya-dental,2027-01-08 17:30:00,18:00,Dr. Aarti Kulkarni,SCALING,Snehal Nikam,confirmed,1200,chat
+76,hasya-dental,2027-01-08 19:15:00,20:15,Dr. Aarti Kulkarni,RCT,Vaishali Nikam,confirmed,4500,walk_in
+195,hasya-dental,2027-01-09 11:00:00,11:30,Dr. Sneha Joshi,BRACES_CONSULT,Madhuri Mohite,confirmed,500,chat
+196,hasya-dental,2027-01-09 12:15:00,12:30,Dr. Sneha Joshi,CONSULT,Pallavi Mali,confirmed,300,chat
+197,hasya-dental,2027-01-09 14:15:00,14:30,Dr. Sneha Joshi,CONSULT,Sakshi Mali,confirmed,300,chat
+77,hasya-dental,2027-01-09 17:00:00,17:15,Dr. Aarti Kulkarni,XRAY,Bhagyashree Bhosale,confirmed,200,chat
+155,hasya-dental,2027-01-09 17:00:00,17:30,Dr. Rohan Patil,SCALING,Madhuri Mane,cancelled,1200,walk_in
+156,hasya-dental,2027-01-09 17:45:00,18:00,Dr. Rohan Patil,XRAY,Neha Patil,confirmed,200,chat
+157,hasya-dental,2027-01-09 18:15:00,18:30,Dr. Rohan Patil,KIDS,Madhuri Mane,confirmed,250,phone
+158,hasya-dental,2027-01-09 18:45:00,19:00,Dr. Rohan Patil,KIDS,Aditya Ghorpade,confirmed,250,phone
+78,hasya-dental,2027-01-09 19:30:00,20:30,Dr. Aarti Kulkarni,RCT,Manasi Kadam,confirmed,4500,phone
+159,hasya-dental,2027-01-09 20:30:00,21:00,Dr. Rohan Patil,FILLING,Snehal Desai,confirmed,1500,chat
+160,hasya-dental,2027-01-10 11:45:00,12:15,Dr. Rohan Patil,EXTRACTION,Aditya Ghorpade,confirmed,1000,walk_in
+161,hasya-dental,2027-01-11 10:15:00,10:45,Dr. Rohan Patil,FILLING,Deepak Sawant,confirmed,1500,chat
+162,hasya-dental,2027-01-11 11:30:00,12:00,Dr. Rohan Patil,SCALING,Meghana Mane,confirmed,1200,chat
+79,hasya-dental,2027-01-11 12:00:00,13:00,Dr. Aarti Kulkarni,WHITENING,Suhas Khot,confirmed,6000,chat
+163,hasya-dental,2027-01-11 12:00:00,12:15,Dr. Rohan Patil,KIDS,Suhas Mane,confirmed,250,walk_in
+80,hasya-dental,2027-01-11 19:30:00,20:30,Dr. Aarti Kulkarni,WHITENING,Sana Jadhav,cancelled,6000,chat
+81,hasya-dental,2027-01-12 10:15:00,10:30,Dr. Aarti Kulkarni,XRAY,Pallavi Shaikh,confirmed,200,phone
+82,hasya-dental,2027-01-12 10:45:00,11:15,Dr. Aarti Kulkarni,EXTRACTION,Sakshi Deshmukh,confirmed,1000,walk_in
+83,hasya-dental,2027-01-12 13:00:00,13:30,Dr. Aarti Kulkarni,FILLING,Suhas Mane,confirmed,1500,walk_in
+164,hasya-dental,2027-01-12 19:30:00,20:00,Dr. Rohan Patil,EXTRACTION,Rahul Kulkarni,confirmed,1000,chat
+165,hasya-dental,2027-01-12 20:00:00,20:30,Dr. Rohan Patil,EXTRACTION,Bhagyashree Bhosale,confirmed,1000,chat
+84,hasya-dental,2027-01-13 11:45:00,12:15,Dr. Aarti Kulkarni,FILLING,Snehal Desai,confirmed,1500,phone
+85,hasya-dental,2027-01-13 13:30:00,14:00,Dr. Aarti Kulkarni,SCALING,Manasi Kadam,confirmed,1200,chat
+86,hasya-dental,2027-01-13 18:15:00,18:30,Dr. Aarti Kulkarni,CONSULT,Vaishali Nikam,confirmed,300,phone
+87,hasya-dental,2027-01-15 12:30:00,13:30,Dr. Aarti Kulkarni,RCT,Aditya Ghorpade,confirmed,4500,walk_in
+166,hasya-dental,2027-01-16 19:30:00,20:00,Dr. Rohan Patil,EXTRACTION,Madhuri Mohite,confirmed,1000,chat
+167,hasya-dental,2027-01-16 20:00:00,20:15,Dr. Rohan Patil,KIDS,Manasi Kadam,confirmed,250,walk_in
+168,hasya-dental,2027-01-18 10:45:00,11:15,Dr. Rohan Patil,SCALING,Manasi Kadam,confirmed,1200,phone
+88,hasya-dental,2027-01-19 10:30:00,10:45,Dr. Aarti Kulkarni,XRAY,Rutuja Sawant,confirmed,200,phone
+198,hasya-dental,2027-01-19 12:00:00,12:15,Dr. Sneha Joshi,BRACES_ADJ,Sandeep Mulla,confirmed,800,chat
+199,hasya-dental,2027-01-19 12:30:00,12:45,Dr. Sneha Joshi,BRACES_ADJ,Manasi Kamble,confirmed,800,chat
+89,hasya-dental,2027-01-19 17:30:00,17:45,Dr. Aarti Kulkarni,CONSULT,Imran More,confirmed,300,phone
+169,hasya-dental,2027-01-19 17:30:00,17:45,Dr. Rohan Patil,CONSULT,Manasi Kadam,confirmed,300,chat
+170,hasya-dental,2027-01-19 19:45:00,20:15,Dr. Rohan Patil,FILLING,Rahul Salunkhe,confirmed,1500,chat
+171,hasya-dental,2027-01-20 10:30:00,11:00,Dr. Rohan Patil,SCALING,Aditya Ghorpade,confirmed,1200,chat
+90,hasya-dental,2027-01-20 13:00:00,13:30,Dr. Aarti Kulkarni,FILLING,Snehal Nikam,confirmed,1500,phone
+91,hasya-dental,2027-01-20 18:15:00,18:30,Dr. Aarti Kulkarni,XRAY,Madhuri Mohite,confirmed,200,phone
+92,hasya-dental,2027-01-21 12:15:00,13:15,Dr. Aarti Kulkarni,RCT,Rutuja Sawant,confirmed,4500,walk_in
+172,hasya-dental,2027-01-21 17:15:00,17:30,Dr. Rohan Patil,CONSULT,Rahul Salunkhe,confirmed,300,chat
+173,hasya-dental,2027-01-21 18:30:00,18:45,Dr. Rohan Patil,CONSULT,Rahul Chavan,cancelled,300,chat
+174,hasya-dental,2027-01-21 19:15:00,19:30,Dr. Rohan Patil,XRAY,Pallavi Yadav,confirmed,200,chat
+175,hasya-dental,2027-01-22 11:30:00,12:00,Dr. Rohan Patil,SCALING,Rutuja Sawant,confirmed,1200,chat
+93,hasya-dental,2027-01-23 10:30:00,10:45,Dr. Aarti Kulkarni,XRAY,Aditya Ghorpade,confirmed,200,chat
+200,hasya-dental,2027-01-23 11:45:00,12:00,Dr. Sneha Joshi,BRACES_ADJ,Mahesh Jadhav,confirmed,800,phone
+201,hasya-dental,2027-01-23 14:15:00,14:30,Dr. Sneha Joshi,BRACES_ADJ,Suhas Mane,confirmed,800,phone
+94,hasya-dental,2027-01-23 17:15:00,18:15,Dr. Aarti Kulkarni,RCT,Tejas Kamble,confirmed,4500,phone
+176,hasya-dental,2027-01-23 19:30:00,20:00,Dr. Rohan Patil,FILLING,Madhuri Shinde,confirmed,1500,phone
+177,hasya-dental,2027-01-24 11:45:00,12:15,Dr. Rohan Patil,SCALING,Imran Yadav,confirmed,1200,chat
+178,hasya-dental,2027-01-24 12:15:00,12:45,Dr. Rohan Patil,EXTRACTION,Sakshi Deshmukh,confirmed,1000,phone
+95,hasya-dental,2027-01-25 10:30:00,11:00,Dr. Aarti Kulkarni,SCALING,Sandeep Mulla,confirmed,1200,chat
+179,hasya-dental,2027-01-25 11:00:00,11:30,Dr. Rohan Patil,EXTRACTION,Suhas Mane,cancelled,1000,chat
+96,hasya-dental,2027-01-25 11:30:00,12:30,Dr. Aarti Kulkarni,RCT,Rutuja Sawant,confirmed,4500,phone
+97,hasya-dental,2027-01-25 18:45:00,19:00,Dr. Aarti Kulkarni,CONSULT,Manasi Kadam,confirmed,300,phone
+98,hasya-dental,2027-01-25 19:30:00,20:30,Dr. Aarti Kulkarni,RCT,Madhuri Mane,confirmed,4500,phone
+180,hasya-dental,2027-01-27 10:00:00,10:15,Dr. Rohan Patil,CONSULT,Madhuri Mohite,confirmed,300,chat
+181,hasya-dental,2027-01-27 10:15:00,10:45,Dr. Rohan Patil,FILLING,Tejas Khot,confirmed,1500,chat
+182,hasya-dental,2027-01-27 10:45:00,11:15,Dr. Rohan Patil,FILLING,Rakesh Mali,confirmed,1500,chat
+202,tvacha-skin,2026-12-24 11:00:00,11:15,Dr. Meera Deshpande,DERM_CONSULT,Ayesha Gaikwad,cancelled,500,phone
+357,tvacha-skin,2026-12-24 11:15:00,12:00,Priya Sawant,PEEL,Anuja Sawant,completed,2500,chat
+358,tvacha-skin,2026-12-24 12:30:00,13:30,Priya Sawant,HYDRAFACIAL,Sonali Nikam,completed,3500,chat
+203,tvacha-skin,2026-12-24 12:45:00,13:30,Dr. Meera Deshpande,PRP,Manasi Mulla,completed,4000,walk_in
+359,tvacha-skin,2026-12-24 14:15:00,14:45,Priya Sawant,ACNE,Suhas Salunkhe,completed,1500,chat
+360,tvacha-skin,2026-12-24 15:00:00,16:00,Priya Sawant,HYDRAFACIAL,Prasad Pawar,completed,3500,chat
+361,tvacha-skin,2026-12-24 16:00:00,17:00,Priya Sawant,HYDRAFACIAL,Rutuja Mohite,completed,3500,walk_in
+294,tvacha-skin,2026-12-24 16:15:00,16:45,Dr. Kunal Shinde,MOLE,Rahul Bhosale,completed,2000,walk_in
+204,tvacha-skin,2026-12-24 17:00:00,17:15,Dr. Meera Deshpande,FOLLOWUP,Sonali Kadam,no_show,300,chat
+362,tvacha-skin,2026-12-24 17:15:00,18:00,Priya Sawant,LASER_HR,Sana Kamble,completed,3000,chat
+295,tvacha-skin,2026-12-24 17:30:00,18:00,Dr. Kunal Shinde,MOLE,Rahul Kulkarni,completed,2000,phone
+205,tvacha-skin,2026-12-24 17:45:00,18:00,Dr. Meera Deshpande,DERM_CONSULT,Dhanashree Kadam,completed,500,phone
+206,tvacha-skin,2026-12-24 18:00:00,18:30,Dr. Meera Deshpande,ACNE,Farhan Bhosale,completed,1500,phone
+207,tvacha-skin,2026-12-24 18:45:00,19:00,Dr. Meera Deshpande,KIDS_SKIN,Sonali Nikam,cancelled,400,phone
+296,tvacha-skin,2026-12-24 18:45:00,19:30,Dr. Kunal Shinde,PRP,Vaishali Bhosale,cancelled,4000,walk_in
+208,tvacha-skin,2026-12-24 19:30:00,20:00,Dr. Meera Deshpande,MOLE,Farhan Jadhav,completed,2000,phone
+297,tvacha-skin,2026-12-24 19:45:00,20:00,Dr. Kunal Shinde,DERM_CONSULT,Sana Pawar,completed,500,chat
+298,tvacha-skin,2026-12-24 20:15:00,20:30,Dr. Kunal Shinde,FOLLOWUP,Rajesh Shinde,completed,300,chat
+363,tvacha-skin,2026-12-25 10:30:00,11:15,Priya Sawant,PEEL,Manasi Mulla,completed,2500,chat
+209,tvacha-skin,2026-12-25 11:30:00,11:45,Dr. Meera Deshpande,KIDS_SKIN,Manasi Deshmukh,expired,400,phone
+210,tvacha-skin,2026-12-25 11:45:00,12:15,Dr. Meera Deshpande,ACNE,Sana Pawar,completed,1500,chat
+364,tvacha-skin,2026-12-25 11:45:00,12:30,Priya Sawant,PEEL,Swapnil Mali,completed,2500,phone
+211,tvacha-skin,2026-12-25 12:15:00,12:45,Dr. Meera Deshpande,ACNE,Rutuja Mohite,completed,1500,phone
+212,tvacha-skin,2026-12-25 13:00:00,13:30,Dr. Meera Deshpande,MOLE,Sachin Gaikwad,completed,2000,phone
+365,tvacha-skin,2026-12-25 14:30:00,15:15,Priya Sawant,PEEL,Mangesh Salunkhe,completed,2500,phone
+366,tvacha-skin,2026-12-25 15:15:00,16:15,Priya Sawant,HYDRAFACIAL,Aditya Yadav,completed,3500,chat
+299,tvacha-skin,2026-12-25 16:15:00,17:00,Dr. Kunal Shinde,PRP,Deepak Desai,no_show,4000,walk_in
+367,tvacha-skin,2026-12-25 16:15:00,17:00,Priya Sawant,PEEL,Harshad Mane,no_show,2500,walk_in
+213,tvacha-skin,2026-12-25 17:15:00,17:30,Dr. Meera Deshpande,KIDS_SKIN,Sagar Shaikh,completed,400,chat
+300,tvacha-skin,2026-12-25 17:15:00,18:00,Dr. Kunal Shinde,PEEL,Pooja Pawar,completed,2500,chat
+214,tvacha-skin,2026-12-25 18:00:00,18:15,Dr. Meera Deshpande,DERM_CONSULT,Vaishali Bhosale,completed,500,chat
+215,tvacha-skin,2026-12-25 18:15:00,18:45,Dr. Meera Deshpande,MOLE,Yogesh Kadam,completed,2000,phone
+301,tvacha-skin,2026-12-25 18:30:00,19:00,Dr. Kunal Shinde,ACNE,Dhanashree Kadam,completed,1500,walk_in
+216,tvacha-skin,2026-12-25 19:00:00,19:30,Dr. Meera Deshpande,ACNE,Bhagyashree Ghorpade,completed,1500,walk_in
+302,tvacha-skin,2026-12-25 19:15:00,19:30,Dr. Kunal Shinde,DERM_CONSULT,Anuja Kamble,completed,500,walk_in
+303,tvacha-skin,2026-12-25 19:45:00,20:30,Dr. Kunal Shinde,PRP,Rahul Kadam,completed,4000,phone
+368,tvacha-skin,2026-12-26 10:45:00,11:45,Priya Sawant,HYDRAFACIAL,Yogesh Kadam,completed,3500,chat
+217,tvacha-skin,2026-12-26 11:15:00,11:45,Dr. Meera Deshpande,MOLE,Bhagyashree Ghorpade,completed,2000,walk_in
+369,tvacha-skin,2026-12-26 11:45:00,12:30,Priya Sawant,LASER_HR,Anand Gaikwad,completed,3000,walk_in
+370,tvacha-skin,2026-12-26 12:30:00,13:00,Priya Sawant,ACNE,Dhanashree Kadam,completed,1500,phone
+371,tvacha-skin,2026-12-26 14:15:00,14:45,Priya Sawant,ACNE,Farhan Bhosale,completed,1500,chat
+372,tvacha-skin,2026-12-26 15:45:00,16:15,Priya Sawant,ACNE,Rajesh Shinde,cancelled,1500,chat
+373,tvacha-skin,2026-12-26 16:15:00,17:00,Priya Sawant,PEEL,Rahul Kulkarni,completed,2500,chat
+304,tvacha-skin,2026-12-26 16:45:00,17:15,Dr. Kunal Shinde,MOLE,Sagar Shaikh,completed,2000,walk_in
+218,tvacha-skin,2026-12-26 17:00:00,17:30,Dr. Meera Deshpande,ACNE,Sana Kamble,completed,1500,phone
+374,tvacha-skin,2026-12-26 17:00:00,17:45,Priya Sawant,PEEL,Rutuja Mohite,completed,2500,chat
+219,tvacha-skin,2026-12-26 17:45:00,18:00,Dr. Meera Deshpande,DERM_CONSULT,Anuja Sawant,completed,500,phone
+220,tvacha-skin,2026-12-26 18:15:00,19:00,Dr. Meera Deshpande,PRP,Farhan Jadhav,completed,4000,walk_in
+305,tvacha-skin,2026-12-26 18:30:00,18:45,Dr. Kunal Shinde,FOLLOWUP,Ayesha Gaikwad,completed,300,chat
+306,tvacha-skin,2026-12-26 18:45:00,19:15,Dr. Kunal Shinde,ACNE,Priyanka Salunkhe,completed,1500,chat
+307,tvacha-skin,2026-12-26 19:30:00,20:00,Dr. Kunal Shinde,MOLE,Vaishali Bhosale,completed,2000,phone
+221,tvacha-skin,2026-12-27 10:30:00,11:00,Dr. Meera Deshpande,ACNE,Manasi Deshmukh,completed,1500,walk_in
+375,tvacha-skin,2026-12-27 10:30:00,11:30,Priya Sawant,HYDRAFACIAL,Farhan Jadhav,completed,3500,phone
+222,tvacha-skin,2026-12-27 11:15:00,11:30,Dr. Meera Deshpande,DERM_CONSULT,Anand Gaikwad,completed,500,phone
+376,tvacha-skin,2026-12-27 11:30:00,12:15,Priya Sawant,PEEL,Rahul Bhosale,no_show,2500,phone
+223,tvacha-skin,2026-12-27 12:15:00,12:45,Dr. Meera Deshpande,ACNE,Ayesha Gaikwad,no_show,1500,walk_in
+377,tvacha-skin,2026-12-27 12:15:00,13:15,Priya Sawant,HYDRAFACIAL,Dhanashree Kadam,completed,3500,walk_in
+224,tvacha-skin,2026-12-27 12:45:00,13:00,Dr. Meera Deshpande,KIDS_SKIN,Tejas Khot,completed,400,chat
+378,tvacha-skin,2026-12-27 14:15:00,15:00,Priya Sawant,PEEL,Sachin Gaikwad,completed,2500,phone
+379,tvacha-skin,2026-12-27 16:15:00,17:15,Priya Sawant,HYDRAFACIAL,Jayashree Bhosale,completed,3500,phone
+380,tvacha-skin,2026-12-27 17:45:00,18:15,Priya Sawant,ACNE,Vaishali Bhosale,expired,1500,walk_in
+225,tvacha-skin,2026-12-28 12:45:00,13:00,Dr. Meera Deshpande,KIDS_SKIN,Sachin Gaikwad,cancelled,400,phone
+226,tvacha-skin,2026-12-28 13:00:00,13:15,Dr. Meera Deshpande,FOLLOWUP,Sagar Shaikh,completed,300,chat
+308,tvacha-skin,2026-12-28 17:00:00,17:45,Dr. Kunal Shinde,PEEL,Sakshi Kamble,completed,2500,chat
+227,tvacha-skin,2026-12-28 17:15:00,17:30,Dr. Meera Deshpande,DERM_CONSULT,Omkar Gaikwad,completed,500,phone
+228,tvacha-skin,2026-12-28 17:30:00,18:00,Dr. Meera Deshpande,ACNE,Prasad Pawar,cancelled,1500,chat
+229,tvacha-skin,2026-12-28 18:00:00,18:45,Dr. Meera Deshpande,PRP,Bhagyashree Ghorpade,completed,4000,phone
+309,tvacha-skin,2026-12-28 18:15:00,18:45,Dr. Kunal Shinde,MOLE,Ayesha Gaikwad,completed,2000,walk_in
+230,tvacha-skin,2026-12-28 19:15:00,19:45,Dr. Meera Deshpande,ACNE,Sachin Gaikwad,completed,1500,chat
+310,tvacha-skin,2026-12-28 19:45:00,20:30,Dr. Kunal Shinde,PRP,Rahul Kulkarni,completed,4000,walk_in
+231,tvacha-skin,2026-12-29 11:15:00,12:00,Dr. Meera Deshpande,PRP,Pooja Pawar,cancelled,4000,walk_in
+381,tvacha-skin,2026-12-29 11:45:00,12:30,Priya Sawant,LASER_HR,Sonali Nikam,completed,3000,phone
+232,tvacha-skin,2026-12-29 13:30:00,13:45,Dr. Meera Deshpande,KIDS_SKIN,Ayesha Gaikwad,completed,400,chat
+382,tvacha-skin,2026-12-29 14:15:00,15:15,Priya Sawant,HYDRAFACIAL,Farhan Bhosale,cancelled,3500,chat
+383,tvacha-skin,2026-12-29 15:15:00,16:15,Priya Sawant,HYDRAFACIAL,Neha Chavan,completed,3500,chat
+311,tvacha-skin,2026-12-29 16:15:00,17:00,Dr. Kunal Shinde,PRP,Ayesha Mane,completed,4000,phone
+384,tvacha-skin,2026-12-29 17:15:00,18:15,Priya Sawant,HYDRAFACIAL,Yogesh Kadam,completed,3500,chat
+233,tvacha-skin,2026-12-29 17:45:00,18:30,Dr. Meera Deshpande,PRP,Rahul Bhosale,completed,4000,phone
+312,tvacha-skin,2026-12-29 18:15:00,18:45,Dr. Kunal Shinde,MOLE,Jayashree More,completed,2000,phone
+234,tvacha-skin,2026-12-29 18:30:00,19:15,Dr. Meera Deshpande,PRP,Farhan Jadhav,completed,4000,phone
+313,tvacha-skin,2026-12-29 18:45:00,19:00,Dr. Kunal Shinde,FOLLOWUP,Sachin Gaikwad,completed,300,chat
+314,tvacha-skin,2026-12-29 19:00:00,19:15,Dr. Kunal Shinde,FOLLOWUP,Dhanashree Kulkarni,completed,300,chat
+315,tvacha-skin,2026-12-29 19:30:00,20:15,Dr. Kunal Shinde,PRP,Sagar Shaikh,completed,4000,walk_in
+385,tvacha-skin,2026-12-30 12:00:00,12:45,Priya Sawant,LASER_HR,Bhagyashree Ghorpade,cancelled,3000,chat
+386,tvacha-skin,2026-12-30 14:15:00,14:45,Priya Sawant,ACNE,Rutuja Mohite,completed,1500,chat
+387,tvacha-skin,2026-12-30 14:45:00,15:30,Priya Sawant,LASER_HR,Sana Kamble,completed,3000,chat
+388,tvacha-skin,2026-12-30 15:30:00,16:00,Priya Sawant,ACNE,Prasad Pawar,completed,1500,chat
+316,tvacha-skin,2026-12-30 16:00:00,16:30,Dr. Kunal Shinde,MOLE,Manasi Mulla,completed,2000,phone
+389,tvacha-skin,2026-12-30 17:45:00,18:15,Priya Sawant,ACNE,Farhan Bhosale,completed,1500,chat
+317,tvacha-skin,2026-12-30 18:45:00,19:30,Dr. Kunal Shinde,PRP,Ayesha Gaikwad,completed,4000,walk_in
+318,tvacha-skin,2026-12-30 19:45:00,20:15,Dr. Kunal Shinde,MOLE,Sana Pawar,completed,2000,walk_in
+390,tvacha-skin,2026-12-31 10:30:00,11:30,Priya Sawant,HYDRAFACIAL,Rahul Bhosale,cancelled,3500,chat
+235,tvacha-skin,2026-12-31 11:15:00,11:30,Dr. Meera Deshpande,DERM_CONSULT,Swapnil Mali,completed,500,chat
+236,tvacha-skin,2026-12-31 11:45:00,12:00,Dr. Meera Deshpande,DERM_CONSULT,Rajesh Shinde,completed,500,chat
+391,tvacha-skin,2026-12-31 11:45:00,12:15,Priya Sawant,ACNE,Sonali Nikam,completed,1500,chat
+237,tvacha-skin,2026-12-31 12:00:00,12:45,Dr. Meera Deshpande,PRP,Vaishali Bhosale,completed,4000,walk_in
+238,tvacha-skin,2026-12-31 12:45:00,13:15,Dr. Meera Deshpande,MOLE,Prasad Pawar,completed,2000,walk_in
+239,tvacha-skin,2026-12-31 13:30:00,13:45,Dr. Meera Deshpande,KIDS_SKIN,Bhagyashree Ghorpade,confirmed,400,chat
+392,tvacha-skin,2026-12-31 14:15:00,15:00,Priya Sawant,LASER_HR,Ayesha Mane,confirmed,3000,chat
+319,tvacha-skin,2026-12-31 16:00:00,16:15,Dr. Kunal Shinde,FOLLOWUP,Mangesh Kamble,confirmed,300,chat
+393,tvacha-skin,2026-12-31 16:00:00,16:30,Priya Sawant,ACNE,Rutuja Mohite,confirmed,1500,chat
+320,tvacha-skin,2026-12-31 16:15:00,16:45,Dr. Kunal Shinde,ACNE,Rajesh Mohite,confirmed,1500,chat
+321,tvacha-skin,2026-12-31 16:45:00,17:30,Dr. Kunal Shinde,PRP,Anand Gaikwad,confirmed,4000,phone
+394,tvacha-skin,2026-12-31 16:45:00,17:30,Priya Sawant,LASER_HR,Sakshi Kadam,confirmed,3000,walk_in
+240,tvacha-skin,2026-12-31 17:00:00,17:15,Dr. Meera Deshpande,DERM_CONSULT,Dhanashree Kulkarni,confirmed,500,chat
+241,tvacha-skin,2026-12-31 17:45:00,18:00,Dr. Meera Deshpande,KIDS_SKIN,Sana Kamble,confirmed,400,phone
+242,tvacha-skin,2026-12-31 18:00:00,18:15,Dr. Meera Deshpande,FOLLOWUP,Farhan Jadhav,confirmed,300,walk_in
+322,tvacha-skin,2026-12-31 18:15:00,18:45,Dr. Kunal Shinde,ACNE,Ayesha Gaikwad,confirmed,1500,phone
+323,tvacha-skin,2026-12-31 18:45:00,19:00,Dr. Kunal Shinde,FOLLOWUP,Farhan Bhosale,confirmed,300,walk_in
+243,tvacha-skin,2026-12-31 19:00:00,19:30,Dr. Meera Deshpande,MOLE,Aditya Yadav,confirmed,2000,phone
+244,tvacha-skin,2026-12-31 19:45:00,20:00,Dr. Meera Deshpande,DERM_CONSULT,Sagar Shaikh,confirmed,500,chat
+324,tvacha-skin,2026-12-31 19:45:00,20:30,Dr. Kunal Shinde,PRP,Sana Khot,confirmed,4000,phone
+395,tvacha-skin,2027-01-02 10:30:00,11:00,Priya Sawant,ACNE,Bhagyashree Ghorpade,confirmed,1500,phone
+245,tvacha-skin,2027-01-02 11:15:00,11:45,Dr. Meera Deshpande,ACNE,Mangesh Kamble,confirmed,1500,chat
+396,tvacha-skin,2027-01-02 11:30:00,12:00,Priya Sawant,ACNE,Sagar Shaikh,confirmed,1500,chat
+246,tvacha-skin,2027-01-02 11:45:00,12:15,Dr. Meera Deshpande,MOLE,Farhan Bhosale,confirmed,2000,walk_in
+247,tvacha-skin,2027-01-02 12:15:00,12:30,Dr. Meera Deshpande,DERM_CONSULT,Swapnil Mali,confirmed,500,walk_in
+397,tvacha-skin,2027-01-02 12:15:00,13:15,Priya Sawant,HYDRAFACIAL,Farhan Jadhav,confirmed,3500,chat
+248,tvacha-skin,2027-01-02 13:30:00,13:45,Dr. Meera Deshpande,DERM_CONSULT,Sakshi Kadam,confirmed,500,chat
+249,tvacha-skin,2027-01-02 13:45:00,14:00,Dr. Meera Deshpande,KIDS_SKIN,Dhanashree Kadam,confirmed,400,phone
+398,tvacha-skin,2027-01-02 14:30:00,15:00,Priya Sawant,ACNE,Manasi Mulla,confirmed,1500,chat
+399,tvacha-skin,2027-01-02 15:00:00,15:45,Priya Sawant,PEEL,Anuja Kamble,cancelled,2500,phone
+325,tvacha-skin,2027-01-02 16:15:00,16:30,Dr. Kunal Shinde,DERM_CONSULT,Sana Kamble,cancelled,500,phone
+400,tvacha-skin,2027-01-02 16:15:00,16:45,Priya Sawant,ACNE,Sana Kamble,cancelled,1500,chat
+326,tvacha-skin,2027-01-02 16:30:00,17:15,Dr. Kunal Shinde,PEEL,Jayashree More,confirmed,2500,chat
+250,tvacha-skin,2027-01-02 17:00:00,17:15,Dr. Meera Deshpande,FOLLOWUP,Sakshi Kamble,confirmed,300,chat
+401,tvacha-skin,2027-01-02 17:00:00,17:30,Priya Sawant,ACNE,Rahul Kadam,confirmed,1500,chat
+251,tvacha-skin,2027-01-02 17:15:00,17:45,Dr. Meera Deshpande,MOLE,Rakesh Mohite,cancelled,2000,phone
+327,tvacha-skin,2027-01-02 17:15:00,17:45,Dr. Kunal Shinde,ACNE,Rahul Kulkarni,confirmed,1500,chat
+252,tvacha-skin,2027-01-02 17:45:00,18:00,Dr. Meera Deshpande,KIDS_SKIN,Dhanashree Kulkarni,confirmed,400,walk_in
+328,tvacha-skin,2027-01-02 17:45:00,18:00,Dr. Kunal Shinde,FOLLOWUP,Tejas Khot,confirmed,300,chat
+253,tvacha-skin,2027-01-02 18:00:00,18:15,Dr. Meera Deshpande,FOLLOWUP,Mangesh Salunkhe,confirmed,300,chat
+254,tvacha-skin,2027-01-02 18:15:00,19:00,Dr. Meera Deshpande,PRP,Rutuja Mohite,confirmed,4000,phone
+329,tvacha-skin,2027-01-02 18:30:00,19:00,Dr. Kunal Shinde,ACNE,Suhas Salunkhe,confirmed,1500,walk_in
+255,tvacha-skin,2027-01-02 19:00:00,19:15,Dr. Meera Deshpande,KIDS_SKIN,Vaishali Bhosale,confirmed,400,chat
+330,tvacha-skin,2027-01-02 19:00:00,19:30,Dr. Kunal Shinde,ACNE,Rajesh Mohite,confirmed,1500,chat
+256,tvacha-skin,2027-01-02 19:15:00,19:30,Dr. Meera Deshpande,DERM_CONSULT,Sana Pawar,confirmed,500,chat
+257,tvacha-skin,2027-01-02 19:30:00,20:00,Dr. Meera Deshpande,ACNE,Ayesha Gaikwad,confirmed,1500,walk_in
+331,tvacha-skin,2027-01-02 19:30:00,20:15,Dr. Kunal Shinde,PRP,Sachin Gaikwad,confirmed,4000,walk_in
+332,tvacha-skin,2027-01-02 20:15:00,20:30,Dr. Kunal Shinde,FOLLOWUP,Omkar Gaikwad,confirmed,300,chat
+402,tvacha-skin,2027-01-03 10:45:00,11:15,Priya Sawant,ACNE,Dhanashree Kadam,cancelled,1500,walk_in
+403,tvacha-skin,2027-01-03 11:30:00,12:30,Priya Sawant,HYDRAFACIAL,Dhanashree Kadam,confirmed,3500,chat
+404,tvacha-skin,2027-01-03 14:15:00,15:00,Priya Sawant,LASER_HR,Sachin Gaikwad,confirmed,3000,chat
+405,tvacha-skin,2027-01-03 16:15:00,17:00,Priya Sawant,PEEL,Tejas Khot,confirmed,2500,chat
+406,tvacha-skin,2027-01-03 17:30:00,18:30,Priya Sawant,HYDRAFACIAL,Sagar Shaikh,confirmed,3500,phone
+258,tvacha-skin,2027-01-04 11:00:00,11:15,Dr. Meera Deshpande,KIDS_SKIN,Swapnil Mali,confirmed,400,chat
+259,tvacha-skin,2027-01-04 12:15:00,12:45,Dr. Meera Deshpande,MOLE,Mangesh Kamble,confirmed,2000,walk_in
+260,tvacha-skin,2027-01-04 13:15:00,13:45,Dr. Meera Deshpande,ACNE,Sagar Shaikh,confirmed,1500,chat
+333,tvacha-skin,2027-01-04 16:45:00,17:00,Dr. Kunal Shinde,DERM_CONSULT,Sana Pawar,confirmed,500,chat
+334,tvacha-skin,2027-01-04 17:15:00,18:00,Dr. Kunal Shinde,PEEL,Ayesha Gaikwad,cancelled,2500,chat
+261,tvacha-skin,2027-01-04 19:30:00,19:45,Dr. Meera Deshpande,KIDS_SKIN,Jayashree Bhosale,confirmed,400,chat
+407,tvacha-skin,2027-01-05 11:00:00,12:00,Priya Sawant,HYDRAFACIAL,Vaishali Bhosale,confirmed,3500,chat
+408,tvacha-skin,2027-01-05 12:30:00,13:00,Priya Sawant,ACNE,Manasi Deshmukh,confirmed,1500,chat
+409,tvacha-skin,2027-01-05 14:15:00,15:00,Priya Sawant,LASER_HR,Sagar Shaikh,confirmed,3000,chat
+335,tvacha-skin,2027-01-05 16:45:00,17:15,Dr. Kunal Shinde,ACNE,Sana Kamble,confirmed,1500,walk_in
+262,tvacha-skin,2027-01-05 17:15:00,17:30,Dr. Meera Deshpande,KIDS_SKIN,Sana Pawar,confirmed,400,walk_in
+263,tvacha-skin,2027-01-05 17:45:00,18:00,Dr. Meera Deshpande,KIDS_SKIN,Rahul Kulkarni,confirmed,400,walk_in
+264,tvacha-skin,2027-01-05 18:00:00,18:45,Dr. Meera Deshpande,PRP,Suhas Salunkhe,confirmed,4000,walk_in
+265,tvacha-skin,2027-01-05 19:00:00,19:45,Dr. Meera Deshpande,PRP,Sonali Kadam,confirmed,4000,walk_in
+266,tvacha-skin,2027-01-05 19:45:00,20:00,Dr. Meera Deshpande,DERM_CONSULT,Sachin Gaikwad,confirmed,500,chat
+410,tvacha-skin,2027-01-06 10:45:00,11:30,Priya Sawant,PEEL,Dhanashree Kadam,confirmed,2500,chat
+411,tvacha-skin,2027-01-06 14:15:00,15:00,Priya Sawant,LASER_HR,Manasi Mulla,confirmed,3000,chat
+412,tvacha-skin,2027-01-06 15:00:00,15:45,Priya Sawant,PEEL,Bhagyashree Ghorpade,confirmed,2500,chat
+413,tvacha-skin,2027-01-06 16:15:00,17:00,Priya Sawant,LASER_HR,Sonali Nikam,confirmed,3000,chat
+336,tvacha-skin,2027-01-06 16:45:00,17:15,Dr. Kunal Shinde,MOLE,Mangesh Salunkhe,confirmed,2000,phone
+414,tvacha-skin,2027-01-06 17:30:00,18:15,Priya Sawant,LASER_HR,Sonali Kadam,confirmed,3000,chat
+337,tvacha-skin,2027-01-06 19:30:00,19:45,Dr. Kunal Shinde,FOLLOWUP,Pooja Pawar,confirmed,300,chat
+415,tvacha-skin,2027-01-07 10:30:00,11:15,Priya Sawant,PEEL,Tejas Khot,confirmed,2500,walk_in
+267,tvacha-skin,2027-01-07 11:00:00,11:15,Dr. Meera Deshpande,FOLLOWUP,Sakshi Kadam,confirmed,300,chat
+268,tvacha-skin,2027-01-07 11:15:00,11:30,Dr. Meera Deshpande,FOLLOWUP,Bhagyashree Ghorpade,confirmed,300,chat
+416,tvacha-skin,2027-01-07 11:30:00,12:30,Priya Sawant,HYDRAFACIAL,Farhan Bhosale,confirmed,3500,phone
+269,tvacha-skin,2027-01-07 12:15:00,12:45,Dr. Meera Deshpande,MOLE,Dhanashree Kadam,confirmed,2000,phone
+270,tvacha-skin,2027-01-07 12:45:00,13:15,Dr. Meera Deshpande,ACNE,Sana Pawar,confirmed,1500,chat
+417,tvacha-skin,2027-01-07 14:30:00,15:30,Priya Sawant,HYDRAFACIAL,Jayashree More,confirmed,3500,phone
+338,tvacha-skin,2027-01-07 16:15:00,17:00,Dr. Kunal Shinde,PEEL,Sonali Nikam,confirmed,2500,chat
+418,tvacha-skin,2027-01-07 16:45:00,17:30,Priya Sawant,LASER_HR,Anuja Kamble,confirmed,3000,phone
+339,tvacha-skin,2027-01-07 17:00:00,17:45,Dr. Kunal Shinde,PEEL,Dhanashree Kulkarni,confirmed,2500,chat
+271,tvacha-skin,2027-01-07 18:15:00,18:30,Dr. Meera Deshpande,DERM_CONSULT,Rakesh Mohite,confirmed,500,phone
+272,tvacha-skin,2027-01-07 18:30:00,18:45,Dr. Meera Deshpande,KIDS_SKIN,Prasad Pawar,confirmed,400,walk_in
+273,tvacha-skin,2027-01-07 19:15:00,19:30,Dr. Meera Deshpande,KIDS_SKIN,Manasi Mulla,confirmed,400,chat
+419,tvacha-skin,2027-01-08 10:30:00,11:15,Priya Sawant,LASER_HR,Bhagyashree Ghorpade,confirmed,3000,chat
+274,tvacha-skin,2027-01-08 11:15:00,11:45,Dr. Meera Deshpande,MOLE,Farhan Jadhav,confirmed,2000,walk_in
+420,tvacha-skin,2027-01-08 11:30:00,12:00,Priya Sawant,ACNE,Rahul Bhosale,confirmed,1500,chat
+275,tvacha-skin,2027-01-08 11:45:00,12:30,Dr. Meera Deshpande,PRP,Rutuja Mohite,confirmed,4000,walk_in
+421,tvacha-skin,2027-01-08 12:15:00,13:00,Priya Sawant,PEEL,Deepak Desai,confirmed,2500,chat
+276,tvacha-skin,2027-01-08 12:30:00,13:00,Dr. Meera Deshpande,ACNE,Rahul Kulkarni,confirmed,1500,chat
+277,tvacha-skin,2027-01-08 13:00:00,13:15,Dr. Meera Deshpande,KIDS_SKIN,Harshad Mane,confirmed,400,chat
+422,tvacha-skin,2027-01-08 15:30:00,16:15,Priya Sawant,PEEL,Anuja Sawant,confirmed,2500,walk_in
+423,tvacha-skin,2027-01-08 17:30:00,18:15,Priya Sawant,LASER_HR,Anand Gaikwad,confirmed,3000,chat
+278,tvacha-skin,2027-01-08 17:45:00,18:30,Dr. Meera Deshpande,PRP,Sachin Gaikwad,confirmed,4000,phone
+340,tvacha-skin,2027-01-08 19:15:00,19:45,Dr. Kunal Shinde,ACNE,Priyanka Salunkhe,confirmed,1500,chat
+424,tvacha-skin,2027-01-09 12:30:00,13:30,Priya Sawant,HYDRAFACIAL,Farhan Bhosale,confirmed,3500,phone
+425,tvacha-skin,2027-01-09 14:45:00,15:15,Priya Sawant,ACNE,Ayesha Mane,confirmed,1500,chat
+426,tvacha-skin,2027-01-09 16:30:00,17:15,Priya Sawant,PEEL,Omkar Gaikwad,confirmed,2500,chat
+341,tvacha-skin,2027-01-09 17:00:00,17:45,Dr. Kunal Shinde,PEEL,Sachin Gaikwad,confirmed,2500,chat
+342,tvacha-skin,2027-01-09 17:45:00,18:00,Dr. Kunal Shinde,DERM_CONSULT,Jayashree More,confirmed,500,walk_in
+279,tvacha-skin,2027-01-10 10:45:00,11:00,Dr. Meera Deshpande,DERM_CONSULT,Sakshi Kadam,confirmed,500,chat
+427,tvacha-skin,2027-01-10 17:15:00,18:00,Priya Sawant,PEEL,Rutuja Mohite,confirmed,2500,walk_in
+280,tvacha-skin,2027-01-11 17:00:00,17:15,Dr. Meera Deshpande,FOLLOWUP,Dhanashree Kulkarni,confirmed,300,phone
+281,tvacha-skin,2027-01-11 18:15:00,18:45,Dr. Meera Deshpande,MOLE,Aditya Yadav,confirmed,2000,phone
+282,tvacha-skin,2027-01-12 13:00:00,13:15,Dr. Meera Deshpande,DERM_CONSULT,Rakesh Mohite,confirmed,500,chat
+428,tvacha-skin,2027-01-12 15:15:00,16:00,Priya Sawant,PEEL,Sagar Shaikh,confirmed,2500,phone
+343,tvacha-skin,2027-01-12 16:45:00,17:15,Dr. Kunal Shinde,MOLE,Sakshi Kadam,confirmed,2000,walk_in
+344,tvacha-skin,2027-01-12 18:30:00,19:15,Dr. Kunal Shinde,PRP,Jayashree Bhosale,confirmed,4000,phone
+429,tvacha-skin,2027-01-13 11:30:00,12:00,Priya Sawant,ACNE,Dhanashree Kulkarni,confirmed,1500,chat
+430,tvacha-skin,2027-01-13 12:00:00,12:30,Priya Sawant,ACNE,Rutuja Mohite,confirmed,1500,walk_in
+431,tvacha-skin,2027-01-13 14:15:00,15:00,Priya Sawant,LASER_HR,Sagar Shaikh,confirmed,3000,chat
+432,tvacha-skin,2027-01-13 15:15:00,16:00,Priya Sawant,LASER_HR,Bhagyashree Ghorpade,confirmed,3000,chat
+433,tvacha-skin,2027-01-15 12:15:00,13:00,Priya Sawant,PEEL,Mangesh Kamble,confirmed,2500,chat
+434,tvacha-skin,2027-01-15 16:45:00,17:45,Priya Sawant,HYDRAFACIAL,Manasi Mulla,confirmed,3500,chat
+283,tvacha-skin,2027-01-15 17:00:00,17:30,Dr. Meera Deshpande,MOLE,Aditya Yadav,confirmed,2000,walk_in
+284,tvacha-skin,2027-01-15 19:45:00,20:00,Dr. Meera Deshpande,DERM_CONSULT,Sachin Gaikwad,confirmed,500,chat
+435,tvacha-skin,2027-01-16 11:30:00,12:15,Priya Sawant,LASER_HR,Bhagyashree Ghorpade,confirmed,3000,chat
+436,tvacha-skin,2027-01-16 12:15:00,13:00,Priya Sawant,PEEL,Rutuja Mohite,confirmed,2500,phone
+437,tvacha-skin,2027-01-16 17:00:00,17:45,Priya Sawant,PEEL,Sagar Shaikh,confirmed,2500,walk_in
+285,tvacha-skin,2027-01-17 10:00:00,10:15,Dr. Meera Deshpande,KIDS_SKIN,Dhanashree Kadam,confirmed,400,chat
+438,tvacha-skin,2027-01-17 11:00:00,12:00,Priya Sawant,HYDRAFACIAL,Rakesh Mohite,confirmed,3500,phone
+439,tvacha-skin,2027-01-17 12:00:00,12:30,Priya Sawant,ACNE,Sana Pawar,confirmed,1500,phone
+440,tvacha-skin,2027-01-17 14:30:00,15:00,Priya Sawant,ACNE,Yogesh Kadam,confirmed,1500,phone
+441,tvacha-skin,2027-01-17 17:45:00,18:15,Priya Sawant,ACNE,Neha Chavan,confirmed,1500,chat
+345,tvacha-skin,2027-01-18 16:30:00,16:45,Dr. Kunal Shinde,FOLLOWUP,Ayesha Gaikwad,confirmed,300,chat
+346,tvacha-skin,2027-01-18 16:45:00,17:00,Dr. Kunal Shinde,FOLLOWUP,Bhagyashree Ghorpade,confirmed,300,chat
+347,tvacha-skin,2027-01-18 17:30:00,18:00,Dr. Kunal Shinde,ACNE,Prasad Pawar,confirmed,1500,chat
+348,tvacha-skin,2027-01-18 20:00:00,20:15,Dr. Kunal Shinde,DERM_CONSULT,Swapnil Mali,confirmed,500,chat
+442,tvacha-skin,2027-01-19 10:45:00,11:15,Priya Sawant,ACNE,Anuja Kamble,confirmed,1500,phone
+443,tvacha-skin,2027-01-19 12:30:00,13:00,Priya Sawant,ACNE,Rahul Bhosale,confirmed,1500,walk_in
+444,tvacha-skin,2027-01-19 15:30:00,16:15,Priya Sawant,PEEL,Neha Chavan,confirmed,2500,phone
+349,tvacha-skin,2027-01-19 19:15:00,20:00,Dr. Kunal Shinde,PRP,Rutuja Mohite,confirmed,4000,phone
+445,tvacha-skin,2027-01-20 11:15:00,12:15,Priya Sawant,HYDRAFACIAL,Farhan Jadhav,cancelled,3500,phone
+350,tvacha-skin,2027-01-20 16:15:00,17:00,Dr. Kunal Shinde,PEEL,Rajesh Mohite,confirmed,2500,chat
+446,tvacha-skin,2027-01-20 16:30:00,17:15,Priya Sawant,LASER_HR,Sakshi Kadam,confirmed,3000,walk_in
+351,tvacha-skin,2027-01-20 17:15:00,18:00,Dr. Kunal Shinde,PRP,Dhanashree Kadam,confirmed,4000,phone
+447,tvacha-skin,2027-01-20 17:45:00,18:30,Priya Sawant,PEEL,Sagar Shaikh,confirmed,2500,chat
+352,tvacha-skin,2027-01-20 18:45:00,19:30,Dr. Kunal Shinde,PEEL,Ayesha Gaikwad,confirmed,2500,chat
+286,tvacha-skin,2027-01-21 11:15:00,11:45,Dr. Meera Deshpande,ACNE,Bhagyashree Ghorpade,confirmed,1500,chat
+448,tvacha-skin,2027-01-21 12:15:00,13:15,Priya Sawant,HYDRAFACIAL,Neha Chavan,confirmed,3500,chat
+449,tvacha-skin,2027-01-21 15:45:00,16:15,Priya Sawant,ACNE,Aditya Yadav,cancelled,1500,walk_in
+450,tvacha-skin,2027-01-21 16:30:00,17:15,Priya Sawant,LASER_HR,Anuja Kamble,confirmed,3000,chat
+287,tvacha-skin,2027-01-21 17:30:00,18:00,Dr. Meera Deshpande,ACNE,Dhanashree Kulkarni,confirmed,1500,chat
+288,tvacha-skin,2027-01-21 19:00:00,19:15,Dr. Meera Deshpande,KIDS_SKIN,Sana Pawar,confirmed,400,chat
+289,tvacha-skin,2027-01-22 11:15:00,11:30,Dr. Meera Deshpande,DERM_CONSULT,Rutuja Mohite,confirmed,500,chat
+451,tvacha-skin,2027-01-22 11:15:00,12:00,Priya Sawant,PEEL,Mangesh Salunkhe,confirmed,2500,chat
+452,tvacha-skin,2027-01-22 16:45:00,17:15,Priya Sawant,ACNE,Pooja Pawar,confirmed,1500,chat
+290,tvacha-skin,2027-01-22 19:15:00,19:30,Dr. Meera Deshpande,KIDS_SKIN,Dhanashree Kadam,confirmed,400,chat
+291,tvacha-skin,2027-01-23 11:15:00,11:30,Dr. Meera Deshpande,KIDS_SKIN,Priyanka Salunkhe,confirmed,400,chat
+292,tvacha-skin,2027-01-23 13:00:00,13:15,Dr. Meera Deshpande,DERM_CONSULT,Sagar Shaikh,confirmed,500,chat
+453,tvacha-skin,2027-01-23 16:15:00,17:00,Priya Sawant,PEEL,Ayesha Gaikwad,confirmed,2500,chat
+293,tvacha-skin,2027-01-23 18:15:00,18:45,Dr. Meera Deshpande,ACNE,Neha Chavan,confirmed,1500,phone
+353,tvacha-skin,2027-01-23 18:15:00,18:30,Dr. Kunal Shinde,DERM_CONSULT,Mangesh Kamble,confirmed,500,chat
+454,tvacha-skin,2027-01-24 11:15:00,12:00,Priya Sawant,PEEL,Bhagyashree Ghorpade,confirmed,2500,walk_in
+455,tvacha-skin,2027-01-24 15:45:00,16:30,Priya Sawant,LASER_HR,Sonali Kadam,confirmed,3000,chat
+354,tvacha-skin,2027-01-25 16:00:00,16:15,Dr. Kunal Shinde,DERM_CONSULT,Rutuja Mohite,cancelled,500,chat
+355,tvacha-skin,2027-01-25 16:15:00,16:30,Dr. Kunal Shinde,DERM_CONSULT,Farhan Jadhav,confirmed,500,walk_in
+356,tvacha-skin,2027-01-25 16:45:00,17:00,Dr. Kunal Shinde,DERM_CONSULT,Manasi Deshmukh,confirmed,500,chat
+456,tvacha-skin,2027-01-27 17:15:00,18:15,Priya Sawant,HYDRAFACIAL,Dhanashree Kadam,confirmed,3500,phone

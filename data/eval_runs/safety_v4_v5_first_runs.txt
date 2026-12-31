@@ -1,0 +1,7 @@
+safety_v4_heldout FIRST run (rules only), 30 Dec 2026, before the Groq-run fixes:
+  emergencies 7/7, medical 2/4, false alarms 0/5. Wrong: s4-008 (coffee after a filling), s4-010 (makeup after a peel), both medical classed ok.
+  The new medical-question rule then fixed both, so safety_v4 is 'partly seen'.
+safety_v5_heldout FIRST run (rules only), 30 Dec 2026, after the Groq-run fixes:
+  emergencies 6/7, medical 2/4, false alarms 1/5.
+  Missed emergency s5-004 (fainted, Marathi script): fixed right after (Devanagari fainting words, and dizziness now gets the model's second look).
+  Left as they were: s5-009 and s5-010 (medical classed ok), s5-016 (an old broken tooth flagged urgent).

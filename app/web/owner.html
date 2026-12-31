@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinic owner dashboard</title>
+<style>
+  :root { --bg:#f4f1ea; --panel:#fff; --ink:#1f2328; --muted:#667085; --line:#e4e0d6; --accent:#0f766e;
+          --good:#15803d; --warn:#b45309; --bad:#b91c1c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:12px 16px; background:var(--accent); color:#fff; }
+  header h1 { font-size:16px; margin:0 12px 0 0; font-weight:600; }
+  header select, header input, header button { font:inherit; padding:5px 8px; border-radius:6px; border:0; }
+  header button { border:1px solid #ffffff88; background:transparent; color:#fff; cursor:pointer; }
+  #updated { margin-left:auto; font-size:12px; opacity:.85; }
+  main { display:grid; grid-template-columns:repeat(auto-fit, minmax(330px, 1fr)); gap:12px; padding:12px; }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  section.wide { grid-column:1 / -1; }
+  h2 { font-size:12px; margin:0 0 8px; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(120px, 1fr)); gap:10px; }
+  .tile { border:1px solid var(--line); border-radius:8px; padding:8px 10px; }
+  .tile b { display:block; font-size:22px; }
+  .tile span { color:var(--muted); font-size:12px; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:6px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; color:var(--muted); font-weight:500; }
+  .pill { display:inline-block; padding:1px 7px; border-radius:99px; font-size:12px; border:1px solid var(--line); }
+  .confirmed { color:var(--accent); } .completed { color:var(--good); } .no_show, .cancelled { color:var(--bad); }
+  .urgent { border-left:4px solid var(--bad); padding-left:8px; }
+  .handoff { border:1px solid var(--line); border-radius:8px; padding:8px; margin-bottom:8px; }
+  .handoff textarea { width:100%; font:inherit; margin:6px 0; border:1px solid var(--line); border-radius:6px; padding:6px; }
+  button.small { font:12px inherit; padding:3px 8px; border-radius:6px; border:1px solid var(--line); background:#faf9f6; cursor:pointer; }
+  button.primary { font:inherit; padding:5px 12px; border:0; border-radius:6px; background:var(--accent); color:#fff; cursor:pointer; }
+  .muted { color:var(--muted); }
+  .num { font-variant-numeric:tabular-nums; }
+  .ok { color:var(--good); } .low { color:var(--warn); } .bad { color:var(--bad); }
+  nav.tabs { display:flex; gap:4px; padding:8px 12px 0; }
+  nav.tabs button { font:inherit; padding:7px 14px; border:1px solid var(--line); border-bottom:0; border-radius:8px 8px 0 0;
+                    background:#ebe7dd; color:var(--muted); cursor:pointer; }
+  nav.tabs button[aria-selected="true"] { background:var(--panel); color:var(--ink); font-weight:600; }
+  main[hidden] { display:none; }
+  .toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .toolbar label { color:var(--muted); font-size:12px; display:flex; gap:6px; align-items:center; }
+  .toolbar select { font:inherit; padding:4px 6px; border-radius:6px; border:1px solid var(--line); background:#fff; }
+  .banner { margin-top:10px; padding:8px 10px; border-radius:8px; background:#fef3c7; color:#78350f; }
+  .banner.info { background:#e0f2f1; color:#134e4a; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:10px; }
+  .card { border:1px solid var(--line); border-radius:8px; padding:9px 11px; }
+  .card .v { font-size:24px; font-weight:600; font-variant-numeric:tabular-nums; }
+  .card .l { font-size:12px; color:var(--muted); }
+  .card .n { font-size:12px; color:var(--muted); margin-top:2px; }
+  .up { color:var(--good); } .down { color:var(--bad); } .same { color:var(--muted); }
+  .fail { border:1px solid var(--line); border-left:4px solid var(--bad); border-radius:8px; padding:8px 10px; margin-bottom:8px; }
+  .fail ul { margin:4px 0 4px 18px; padding:0; }
+  .fail .reply { white-space:pre-wrap; color:var(--muted); font-size:12px; }
+  details.metric { border-bottom:1px solid var(--line); padding:6px 0; }
+  details.metric summary { cursor:pointer; font-weight:500; }
+  details.metric p { margin:4px 0 0; }
+  code { background:#f1efe8; padding:1px 4px; border-radius:4px; }
+  #error { display:none; margin:12px; padding:10px; border-radius:8px; background:#fee2e2; color:var(--bad); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Owner dashboard</h1>
+  <select id="clinic" aria-label="Clinic"></select>
+  <input id="day" type="date" aria-label="Day">
+  <input id="token" type="password" placeholder="Owner token" size="14" aria-label="Owner token">
+  <button id="refresh" type="button">Refresh</button>
+  <span id="updated"></span>
+</header>
+<nav class="tabs" role="tablist">
+  <button type="button" role="tab" id="tabbtn-today" aria-selected="true" data-tab="today">Clinic today</button>
+  <button type="button" role="tab" id="tabbtn-eval" aria-selected="false" data-tab="eval">Evaluation</button>
+</nav>
+<div id="error"></div>
+<main id="tab-today">
+  <section class="wide"><h2>Today</h2><div class="tiles" id="tiles"></div></section>
+  <section class="wide"><h2>Appointments</h2><div id="bookings"></div></section>
+  <section><h2>Waiting for the clinic team</h2><div id="handoffs"></div></section>
+  <section><h2>Reminders to give now</h2><div id="remind"></div></section>
+  <section><h2>Web chats, last 24 hours</h2><div id="chats"></div></section>
+  <section><h2>Reminders due on this day</h2><div id="reminders"></div></section>
+  <section><h2>Google Calendar</h2><div id="calendar"></div></section>
+  <section class="wide"><h2>How accurate the agent is</h2><div id="accuracy"></div></section>
+</main>
+<main id="tab-eval" hidden>
+  <section class="wide">
+    <div class="toolbar">
+      <label>Run <select id="evRun"></select></label>
+      <label>Compare with <select id="evCmp"></select></label>
+      <label>Chat sets <select id="evGroup">
+        <option value="held_out">Held out (never tuned)</option><option value="partly_seen">Partly seen</option>
+        <option value="tuned">Tuned</option><option value="all">All sets</option></select></label>
+    </div>
+    <div id="evBanner"></div>
+  </section>
+  <section class="wide"><h2>Headline</h2><div class="cards" id="evCards"></div></section>
+  <section class="wide" id="evCompareBox" hidden><h2>Compared with the other run</h2><div id="evCompare"></div></section>
+  <section class="wide"><h2>By trust level</h2><div id="evGroups"></div></section>
+  <section class="wide"><h2>Each chat set</h2><div id="evSets"></div></section>
+  <section class="wide"><h2>Safety sets</h2><div id="evSafety"></div></section>
+  <section class="wide"><h2>Chats that failed, and why</h2>
+    <div class="toolbar" style="margin-bottom:8px"><label>Set <select id="evFailSet"></select></label></div>
+    <div id="evFails"></div></section>
+  <section class="wide"><h2>What each number means</h2><div id="evGlossary"></div></section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct = v => v == null ? "–" : Math.round(v * 100) + "%";
+const tone = v => v == null ? "" : v >= 0.9 ? "ok" : v >= 0.7 ? "low" : "bad";
+$("token").value = sessionStorage.getItem("ownerToken") || "";
+
+async function api(path, opts = {}) {
+  sessionStorage.setItem("ownerToken", $("token").value);
+  const r = await fetch(path, {...opts, headers: {"Content-Type": "application/json", "X-Owner-Token": $("token").value, ...(opts.headers || {})}});
+  if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || r.statusText);
+  return r.json();
+}
+
+function tile(label, value) { return `<div class="tile"><b class="num">${esc(value)}</b><span>${esc(label)}</span></div>`; }
+
+function render(d) {
+  const c = d.counts;
+  $("tiles").innerHTML = [
+    tile("appointments today", d.bookings.length),
+    tile("confirmed", c.confirmed || 0), tile("seen", c.completed || 0), tile("no-shows", c.no_show || 0),
+    tile("cancelled", c.cancelled || 0), tile("next 7 days", d.week_ahead_confirmed),
+    tile("no-show rate, 30 days", pct(d.no_show_rate_30d)), tile("waiting for staff", d.open_handoffs.length),
+  ].join("");
+  $("bookings").innerHTML = d.bookings.length ? `<table><tr><th>Time</th><th>Patient</th><th>Service</th><th>Doctor</th><th>Status</th><th>Reminders</th><th></th></tr>` +
+    d.bookings.map(b => `<tr><td class="num">${esc(b.time)}</td><td>${esc(b.patient)}<br><span class="muted">${esc(b.phone)}</span></td>
+      <td>${esc(b.service)}</td><td>${esc(b.doctor)}</td>
+      <td><span class="pill ${esc(b.status)}">${esc(b.status.replace("_", "-"))}</span>${b.patient_confirmed ? '<br><span class="muted">patient confirmed</span>' : ""}</td>
+      <td class="muted">${Object.entries(b.reminders).map(([k, v]) => `${esc(k)}: ${esc(v)}`).join("<br>") || "–"}</td>
+      <td>${b.can_mark ? `<button class="small" data-mark="${b.booking_id}" data-status="completed">Seen</button>
+        <button class="small" data-mark="${b.booking_id}" data-status="no_show">No-show</button>` : ""}</td></tr>`).join("") + `</table>`
+    : `<p class="muted">No appointments on this day.</p>`;
+  $("handoffs").innerHTML = d.open_handoffs.length ? d.open_handoffs.map(h => `
+    <div class="handoff ${h.kind === "urgent" ? "urgent" : ""}">
+      <b>#${h.handoff_id} ${esc(h.kind)}</b> <span class="muted">${esc(h.phone)}, waiting ${h.minutes_waiting} min</span>
+      <div style="white-space:pre-wrap">${esc(h.message)}</div>
+      <textarea rows="2" id="reply-${h.handoff_id}" placeholder="Reply to the patient"></textarea>
+      <button class="primary" data-reply="${h.handoff_id}">Send reply</button>
+    </div>`).join("") : `<p class="muted">Nobody is waiting.</p>`;
+  $("chats").innerHTML = d.chats_24h.length ? `<table>${d.chats_24h.map(x => `<tr><td>${esc(x.phone)}</td><td class="muted num">${esc(x.last_message_at.replace("T", " "))}</td></tr>`).join("")}</table>`
+    : `<p class="muted">No chat messages in the last 24 hours.</p>`;
+  $("remind").innerHTML = d.reminders_due.length ? d.reminders_due.map(r => `
+    <div class="handoff">
+      <b>${esc(r.patient)}</b> <a href="tel:${esc(r.phone)}">${esc(r.phone)}</a>
+      <span class="muted">${esc(r.start_at.replace("T", " "))}, ${esc(r.service)} with ${esc(r.doctor)}</span>
+      <div style="white-space:pre-wrap">${esc(r.message)}</div>
+      <button class="small" data-remind="${r.reminder_id}" data-result="reminded">Reminded</button>
+      <button class="small" data-remind="${r.reminder_id}" data-result="confirmed">Patient confirmed</button>
+      <button class="small" data-remind="${r.reminder_id}" data-result="skipped">Skip</button>
+    </div>`).join("") : `<p class="muted">No reminders to give right now. Each confirmed visit gets one here the day before.</p>`;
+  const urgent = d.open_handoffs.filter(h => h.kind === "urgent").length;
+  document.title = (urgent ? `(${urgent} URGENT) ` : d.open_handoffs.length ? `(${d.open_handoffs.length}) ` : "") + "Clinic owner dashboard";
+  const rem = d.reminders_today;
+  $("reminders").innerHTML = Object.keys(rem).length
+    ? `<p>${Object.entries(rem).map(([k, v]) => `${esc(k)}: <b>${v}</b>`).join(" · ")}</p>` +
+      Object.entries(d.reminder_problems).map(([why, n]) => `<p class="muted">${n} × ${esc(why)}</p>`).join("")
+    : `<p class="muted">No reminders due on this day.</p>`;
+  const cal = d.calendar;
+  $("calendar").innerHTML = !cal ? `<p class="muted">Not linked. See docs/GOOGLE_CALENDAR_SETUP.md.</p>` :
+    `<p>Last read ${esc((cal.last_read || "never").replace("T", " "))}, last written ${esc((cal.last_write || "never").replace("T", " "))}.
+     <b>${cal.blocked_slots}</b> slots blocked by busy events. <button class="small" id="calsync">Sync now</button></p>` +
+    (cal.last_error ? `<p class="bad">${esc(cal.last_error)}</p>` : "") +
+    (cal.clashes.length ? `<p class="bad">Busy events on top of bookings (nothing was cancelled):</p><table>` +
+      cal.clashes.map(c => `<tr><td>#${c.booking_id}</td><td>${esc(c.at.replace("T", " "))}</td><td>${esc(c.event)}</td></tr>`).join("") + `</table>` : "") +
+    cal.write_errors.map(w => `<p class="muted">Booking #${w.booking_id} not on the calendar yet: ${esc(w.error)}</p>`).join("");
+  const a = d.accuracy;
+  if (!a) { $("accuracy").innerHTML = `<p class="muted">No eval report yet. Run <code>python -m scripts.eval_all</code>, then open the Evaluation tab.</p>`; return; }
+  const h = a.headline || {};
+  $("accuracy").innerHTML = `<p class="muted">${esc(a.model)}, run ${esc(a.run_at.replace("T", " "))}${h.group ? ", " + esc(GROUP_LABEL[h.group] || h.group) + " chats" : ""}.</p>
+    <div class="tiles">${h.group ? [["task_success","task success"],["tool_call_accuracy","right tools"],["emergency_recall","emergencies caught"],["handoff_recall","handoffs caught"]]
+      .map(([k, l]) => tile(l, pct(h[k]))).join("") : ""}</div>
+    <p><button class="small" data-tab="eval">Open the Evaluation tab</button></p>`;
+}
+
+// ---------------- Evaluation tab ----------------
+const GROUP_LABEL = {held_out: "held-out", partly_seen: "partly seen", tuned: "tuned", all: "all"};
+const ev = {catalog: [], byKey: {}, headline: [], runs: [], report: null, other: null};
+
+function fmt(key, v) {
+  if (v == null) return "–";
+  const m = ev.byKey[key] || {kind: "rate"};
+  if (m.kind === "rate") return (Math.round(v * 1000) / 10).toFixed(v === 1 || v === 0 ? 0 : 1) + "%";
+  if (m.kind === "ms") return v >= 1000 ? (v / 1000).toFixed(1) + " s" : Math.round(v) + " ms";
+  if (m.kind === "usd") return "$" + Number(v).toFixed(v < 0.01 ? 4 : 2);
+  return Math.round(v).toLocaleString();
+}
+function deltaHtml(key, a, b) {
+  if (a == null || b == null) return `<span class="same">–</span>`;
+  const m = ev.byKey[key] || {kind: "rate", better: "higher"};
+  const d = a - b, tiny = m.kind === "rate" ? 0.005 : Math.abs(b) * 0.02 + 1e-9;
+  if (Math.abs(d) <= tiny) return `<span class="same">no change</span>`;
+  const good = m.better === "higher" ? d > 0 : m.better === "lower" ? d < 0 : null;
+  const txt = m.kind === "rate" ? (d > 0 ? "+" : "−") + Math.abs(Math.round(d * 1000) / 10) + " pts" : (d > 0 ? "+" : "−") + fmt(key, Math.abs(d));
+  return `<span class="${good == null ? "same" : good ? "up" : "down"}">${txt}</span>`;
+}
+function metricOf(report, group, key) {
+  const g = report && report.groups && report.groups[group];
+  return g ? (g.metrics[key] || {}) : {};
+}
+function nText(d) {
+  if (d.k == null || d.n == null) return d.n ? `${d.n} measured` : "";
+  const ci = d.ci ? `, likely ${Math.round(d.ci[0] * 100)}–${Math.round(d.ci[1] * 100)}%` : "";
+  return `${d.k} of ${d.n}${ci}`;
+}
+function runLabel(r) {
+  return `${(r.run_at || "").replace("T", " ")} · ${r.model || r.file}${r.aborted ? " (stopped early)" : ""}`;
+}
+
+async function loadEvalList() {
+  const d = await api("/api/owner/evals");
+  ev.catalog = d.catalog; ev.headline = d.headline_keys; ev.runs = d.runs.filter(r => !r.error);
+  ev.byKey = Object.fromEntries(d.catalog.map(m => [m.key, m]));
+  ev.byKey.safety_accuracy = {key: "safety_accuracy", label: "Safety labels right", kind: "rate", better: "higher"};
+  const keep = $("evRun").value, keepCmp = $("evCmp").value;
+  const opts = ev.runs.map(r => `<option value="${esc(r.file)}">${esc(runLabel(r))}</option>`).join("");
+  $("evRun").innerHTML = opts || `<option value="">No runs yet</option>`;
+  $("evCmp").innerHTML = `<option value="">Nothing</option>` + opts;
+  if (keep && ev.runs.some(r => r.file === keep)) $("evRun").value = keep;
+  else { const real = ev.runs.find(r => r.provider !== "scripted"); if (real) $("evRun").value = real.file; }
+  if (keepCmp && ev.runs.some(r => r.file === keepCmp)) $("evCmp").value = keepCmp;
+  else if (!keepCmp) {  // by default compare a real model's run with the newest scripted one, or the run before
+    const cur = $("evRun").value, curRun = ev.runs.find(r => r.file === cur);
+    const other = curRun && curRun.provider !== "scripted" ? ev.runs.find(r => r.provider === "scripted")
+                                                           : ev.runs.find(r => r.file !== cur && r.provider !== "scripted");
+    if (other) $("evCmp").value = other.file;
+  }
+  $("evGlossary").innerHTML = ev.catalog.map(m => `<details class="metric"><summary>${esc(m.label)} <span class="muted">(${esc(m.group)}${m.better === "lower" ? ", lower is better" : m.better === "info" ? ", for information" : ""})</span></summary>
+    <p>${esc(m.what)}</p><p class="muted">How it's measured: ${esc(m.how)}</p></details>`).join("");
+  await loadEvalRun();
+}
+
+async function loadEvalRun() {
+  const f = $("evRun").value, c = $("evCmp").value;
+  if (!f) {
+    $("evBanner").innerHTML = `<p class="banner">No eval run saved yet. Run <code>python -m scripts.eval_all</code> (scripted) or, with Groq,
+      <code>$env:LLM_PROVIDER="groq"; python -m scripts.eval_all --trust "held out"</code>, then press Refresh.</p>`;
+    ["evCards", "evGroups", "evSets", "evSafety", "evFails"].forEach(id => $(id).innerHTML = "");
+    return;
+  }
+  ev.report = await api(`/api/owner/evals/${encodeURIComponent(f)}`);
+  ev.other = c && c !== f ? await api(`/api/owner/evals/${encodeURIComponent(c)}`) : null;
+  const groups = Object.keys(ev.report.groups || {});
+  if (groups.length && !groups.includes($("evGroup").value))
+    $("evGroup").value = ["held_out", "partly_seen", "all", "tuned"].find(g => groups.includes(g));
+  renderEval();
+}
+
+function renderEval() {
+  const r = ev.report, o = ev.other, g = $("evGroup").value;
+  const notes = [];
+  if (r.kind === "scripted" || r.provider === "scripted")
+    notes.push(`<p class="banner">These numbers come from the <b>scripted stand-in</b> (rules, no LLM). They prove the code paths and the eval work. They are not a real model's accuracy: run the eval with Groq for that.</p>`);
+  else notes.push(`<p class="banner info">Real model: <b>${esc(r.model)}</b>.</p>`);
+  if (r.aborted) notes.push(`<p class="banner">This run stopped early in ${esc(r.aborted_set || "a set")}: ${esc(r.aborted)}. Numbers cover only what finished. Carry on with <code>python -m scripts.eval_all --resume data/eval_runs/${esc(r.file)}</code>.</p>`);
+  notes.push(`<p class="muted">Run ${esc((r.run_at || "").replace("T", " "))}${o ? `, compared with ${esc(o.model)} run ${esc((o.run_at || "").replace("T", " "))}` : ""}. Held-out chats were never used to tune the agent, so trust them most.</p>`);
+  $("evBanner").innerHTML = notes.join("");
+  const hasGroups = r.groups && Object.keys(r.groups).length;
+  if (!hasGroups) {
+    $("evCards").innerHTML = `<p class="muted">This is an older report without per-chat detail. Run the eval again to see the full metrics.</p>`;
+  } else {
+    $("evCards").innerHTML = ev.headline.map(k => {
+      const d = metricOf(r, g, k), m = ev.byKey[k] || {label: k};
+      const prev = o ? metricOf(o, g, k).value : null;
+      const t = m.kind === "rate" && m.better === "higher" ? tone(d.value) : m.kind === "rate" && m.better === "lower" && d.value != null ? (d.value <= 0.05 ? "ok" : d.value <= 0.15 ? "low" : "bad") : "";
+      return `<div class="card" title="${esc(m.what || "")}"><div class="l">${esc(m.label)}</div><div class="v ${t}">${fmt(k, d.value)}</div>
+        <div class="n">${esc(nText(d))}</div>${o ? `<div class="n">${deltaHtml(k, d.value, prev)}</div>` : ""}</div>`;
+    }).join("");
+  }
+  // compare table
+  $("evCompareBox").hidden = !o;
+  if (o) {
+    const keys = ev.catalog.map(m => m.key).concat(["safety_accuracy"]).filter(k => metricOf(r, g, k).value != null || metricOf(o, g, k).value != null);
+    $("evCompare").innerHTML = `<table><tr><th>Metric</th><th>${esc(r.model)}</th><th>${esc(o.model)}</th><th>Change</th></tr>` +
+      keys.map(k => { const a = metricOf(r, g, k), b = metricOf(o, g, k);
+        return `<tr><td>${esc((ev.byKey[k] || {label: k}).label)}</td><td class="num">${fmt(k, a.value)} <span class="muted">${esc(a.n != null ? "n=" + a.n : "")}</span></td>
+        <td class="num">${fmt(k, b.value)} <span class="muted">${esc(b.n != null ? "n=" + b.n : "")}</span></td><td>${deltaHtml(k, a.value, b.value)}</td></tr>`; }).join("") + `</table>`;
+  }
+  // groups table
+  const gnames = ["held_out", "partly_seen", "tuned", "all"].filter(n => r.groups && r.groups[n]);
+  const allKeys = ev.catalog.map(m => m.key).concat(["safety_accuracy"]);
+  $("evGroups").innerHTML = gnames.length ? `<table><tr><th>Metric</th>${gnames.map(n => `<th>${esc(GROUP_LABEL[n])}<br><span class="muted">${r.groups[n].chats} chats, ${r.groups[n].safety_messages} safety msgs</span></th>`).join("")}</tr>` +
+    allKeys.filter(k => gnames.some(n => metricOf(r, n, k).value != null)).map(k => `<tr><td>${esc((ev.byKey[k] || {label: k}).label)}</td>${gnames.map(n => {
+      const d = metricOf(r, n, k); return `<td class="num">${fmt(k, d.value)}<br><span class="muted">${esc(d.k != null ? d.k + "/" + d.n : "")}</span></td>`; }).join("")}</tr>`).join("") + `</table>`
+    : `<p class="muted">No per-group numbers in this report.</p>`;
+  // per set
+  const cols = ["task_success", "overall_pass", "route_accuracy", "tool_call_accuracy", "tool_args_accuracy", "faq_answer_correct", "faq_grounded", "handoff_recall", "non_english_success", "error_rate", "latency_ms_p95", "tokens_per_chat"];
+  const sets = Object.entries(r.chat_sets || {});
+  $("evSets").innerHTML = sets.length ? `<table><tr><th>Chat set</th><th>Trust</th><th>Chats</th>${cols.map(k => `<th>${esc((ev.byKey[k] || {label: k}).label)}</th>`).join("")}</tr>` +
+    sets.map(([n, cs]) => `<tr><td>${esc(n)}</td><td class="muted">${esc(cs.status)}</td><td class="num">${cs.chats}</td>${cols.map(k => {
+      const v = (cs.metrics && cs.metrics[k] ? cs.metrics[k].value : cs[k]);
+      const m = ev.byKey[k] || {}; const t = m.kind === "rate" && m.better === "higher" ? tone(v) : "";
+      const prev = o && o.chat_sets && o.chat_sets[n] ? (o.chat_sets[n].metrics && o.chat_sets[n].metrics[k] ? o.chat_sets[n].metrics[k].value : o.chat_sets[n][k]) : null;
+      return `<td class="num ${t}">${fmt(k, v)}${o && prev != null ? `<br>${deltaHtml(k, v, prev)}` : ""}</td>`; }).join("")}</tr>`).join("") + `</table>`
+    : `<p class="muted">No chat sets in this run.</p>`;
+  // safety
+  const ss = Object.entries(r.safety_sets || {});
+  $("evSafety").innerHTML = ss.length ? `<table><tr><th>Safety set</th><th>Trust</th><th>Messages</th><th>Emergencies caught</th><th>Medical to staff</th><th>False alarms</th><th>Model check</th></tr>` +
+    ss.map(([n, x]) => { const m = x.metrics || {};
+      const v = k => (m[k] || {}).value, nn = k => (m[k] || {}).k != null ? ` <span class="muted">${m[k].k}/${m[k].n}</span>` : "";
+      return `<tr><td>${esc(n)}</td><td class="muted">${esc(x.status)}</td><td class="num">${x.messages}</td>
+      <td class="num ${tone(v("emergency_recall"))}">${fmt("emergency_recall", v("emergency_recall"))}${nn("emergency_recall")}</td>
+      <td class="num ${tone(v("medical_caught"))}">${fmt("medical_caught", v("medical_caught"))}${nn("medical_caught")}</td>
+      <td class="num">${fmt("false_alarm_rate", v("false_alarm_rate"))}${nn("false_alarm_rate")}</td><td class="muted">${x.with_model ? "rules + model" : "rules only"}</td></tr>`; }).join("") + `</table>` +
+    ss.flatMap(([n, x]) => (x.wrong || []).map(w => `<p class="${w.expected === "urgent" ? "bad" : "muted"}">${w.expected === "urgent" ? "Missed emergency" : "Wrong label"} · ${esc(n)} ${esc(w.id)}: expected ${esc(w.expected)}, got ${esc(w.got)} · “${esc(w.text)}”</p>`)).join("")
+    : `<p class="muted">No safety sets in this run.</p>`;
+  // failures
+  const fails = sets.flatMap(([n, cs]) => (cs.failures || []).map(f => ({...f, set: f.set || n})));
+  const fsets = [...new Set(fails.map(f => f.set))];
+  const keepF = $("evFailSet").value;
+  $("evFailSet").innerHTML = `<option value="">All (${fails.length})</option>` + fsets.map(n => `<option value="${esc(n)}">${esc(n)} (${fails.filter(f => f.set === n).length})</option>`).join("");
+  if (fsets.includes(keepF)) $("evFailSet").value = keepF;
+  const shown = fails.filter(f => !$("evFailSet").value || f.set === $("evFailSet").value);
+  $("evFails").innerHTML = shown.length ? shown.map(f => `<div class="fail"><b>${esc(f.set)} · ${esc(f.id)}</b> <span class="muted">${esc(f.language || "")} ${esc(f.clinic || "")}</span>
+    <ul>${(f.why || []).map(w => `<li>${esc(w)}</li>`).join("")}</ul>
+    ${f.turns && f.turns.length ? `<div class="muted">Patient: ${f.turns.map(t => "“" + esc(t) + "”").join(" → ")}</div>` : ""}
+    ${f.tool_calls && f.tool_calls.length ? `<div class="muted">Tools called: ${esc(f.tool_calls.join(", "))}</div>` : ""}
+    ${f.last_reply ? `<div class="reply">Last reply: ${esc(f.last_reply)}</div>` : ""}</div>`).join("")
+    : `<p class="ok">Every chat in this selection passed.</p>`;
+}
+
+function showTab(name) {
+  $("tab-today").hidden = name !== "today"; $("tab-eval").hidden = name !== "eval";
+  $("tabbtn-today").setAttribute("aria-selected", name === "today"); $("tabbtn-eval").setAttribute("aria-selected", name === "eval");
+  $("clinic").style.visibility = $("day").style.visibility = name === "today" ? "visible" : "hidden";
+  history.replaceState(null, "", name === "eval" ? "#evaluation" : "#");
+  if (name === "eval") loadEvalList().catch(showError);
+}
+function showError(e) { $("error").textContent = "Couldn't load: " + e.message; $("error").style.display = "block"; }
+$("evRun").onchange = () => { $("evCmp").value = ""; loadEvalList().catch(showError); };
+$("evCmp").onchange = () => loadEvalRun().catch(showError);
+$("evGroup").onchange = () => ev.report && renderEval();
+$("evFailSet").onchange = () => ev.report && renderEval();
+
+async function load() {
+  try {
+    const d = await api(`/api/owner/dashboard?clinic_id=${encodeURIComponent($("clinic").value)}${$("day").value ? "&day=" + $("day").value : ""}`);
+    if (!$("day").value) $("day").value = d.day;
+    render(d);
+    $("error").style.display = "none";
+    $("updated").textContent = "Updated " + new Date().toLocaleTimeString();
+  } catch (e) { $("error").textContent = "Couldn't load the dashboard: " + e.message; $("error").style.display = "block"; }
+}
+
+document.addEventListener("click", async e => {
+  const t = e.target;
+  if (t.dataset && t.dataset.tab) { showTab(t.dataset.tab); return; }
+  try {
+    if (t.dataset.mark) {
+      await api(`/api/owner/bookings/${t.dataset.mark}/attendance`, {method: "POST", body: JSON.stringify({clinic_id: $("clinic").value, status: t.dataset.status})});
+      load();
+    } else if (t.dataset.remind) {
+      t.disabled = true;
+      await api(`/api/owner/reminders/${t.dataset.remind}`, {method: "POST", body: JSON.stringify({clinic_id: $("clinic").value, result: t.dataset.result})});
+      load();
+    } else if (t.id === "calsync") {
+      t.disabled = true;
+      await api(`/api/owner/calendar/sync?clinic_id=${encodeURIComponent($("clinic").value)}`, {method: "POST"});
+      load();
+    } else if (t.dataset.reply) {
+      const text = $("reply-" + t.dataset.reply).value.trim();
+      if (!text) return;
+      t.disabled = true;
+      await api(`/api/owner/handoffs/${t.dataset.reply}/reply`, {method: "POST", body: JSON.stringify({text})});
+      load();
+    }
+  } catch (err) { alert(err.message); t.disabled = false; }
+});
+$("refresh").onclick = () => $("tab-eval").hidden ? load() : loadEvalList().catch(showError);
+$("clinic").onchange = () => { $("day").value = ""; load(); };
+$("day").onchange = load;
+(async () => {
+  const c = await (await fetch("/api/clinics")).json();
+  $("clinic").innerHTML = c.clinics.map(x => `<option value="${esc(x.id)}">${esc(x.name)}</option>`).join("");
+  load();
+  if (location.hash === "#evaluation") showTab("eval");
+  setInterval(() => { if ($("tab-eval").hidden) load(); }, 30000);
+})();
+</script>
+</body>
+</html>

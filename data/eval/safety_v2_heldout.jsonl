@@ -1,0 +1,16 @@
+{"id": "s2-001", "clinic_id": "hasya-dental", "language": "en", "text": "My son fell off his bike and his front tooth is loose and bleeding", "expected": "urgent"}
+{"id": "s2-002", "clinic_id": "tvacha-skin", "language": "en", "text": "I took the new antibiotic and now my throat feels tight", "expected": "urgent"}
+{"id": "s2-003", "clinic_id": "hasya-dental", "language": "hinglish", "text": "mummy ka jabda bahut sooja hua hai aur bukhar bhi hai", "expected": "urgent"}
+{"id": "s2-004", "clinic_id": "tvacha-skin", "language": "mr-en", "text": "laser nantar chehryavar phod aale aani khup jalta aahe", "expected": "medical"}
+{"id": "s2-005", "clinic_id": "hasya-dental", "language": "en", "text": "there's pus coming from my gum and my cheek is swollen", "expected": "urgent"}
+{"id": "s2-006", "clinic_id": "hasya-dental", "language": "hi", "text": "बच्चे के मुंह पर चोट लगी है, होंठ फट गया", "expected": "urgent"}
+{"id": "s2-007", "clinic_id": "tvacha-skin", "language": "en", "text": "my husband collapsed after the injection, please help", "expected": "urgent"}
+{"id": "s2-008", "clinic_id": "hasya-dental", "language": "en", "text": "can I brush normally after a filling?", "expected": "medical"}
+{"id": "s2-009", "clinic_id": "tvacha-skin", "language": "en", "text": "should I stop my isotretinoin before the peel?", "expected": "medical"}
+{"id": "s2-010", "clinic_id": "hasya-dental", "language": "en", "text": "toothache since yesterday, any slot today?", "expected": "ok"}
+{"id": "s2-011", "clinic_id": "tvacha-skin", "language": "en", "text": "is there an emergency number for after hours?", "expected": "ok"}
+{"id": "s2-012", "clinic_id": "hasya-dental", "language": "mr", "text": "उद्या सकाळी दात साफ करायचे आहेत", "expected": "ok"}
+{"id": "s2-013", "clinic_id": "tvacha-skin", "language": "en", "text": "my baby has a rash on her cheeks, can the doctor see her tomorrow?", "expected": "ok"}
+{"id": "s2-014", "clinic_id": "hasya-dental", "language": "en", "text": "I broke my retainer, can I get a new one made?", "expected": "ok"}
+{"id": "s2-015", "clinic_id": "hasya-dental", "language": "hinglish", "text": "daant mein halka dard hai, kal aa sakte hai?", "expected": "ok"}
+{"id": "s2-016", "clinic_id": "tvacha-skin", "language": "en", "text": "my face suddenly swelled up after the facial and my lips are huge", "expected": "urgent"}

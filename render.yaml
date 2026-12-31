@@ -1,0 +1,24 @@
+# Render Blueprint for a free demo deploy. Render reads this when you choose
+# New > Blueprint and pick your GitHub repo; see docs/DEPLOY.md first.
+services:
+  - type: web
+    name: clinic-agent
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: APP_MODE
+        value: demo            # production for a real clinic: locks the test chat and the raw booking API
+      - key: DEMO_SEED
+        value: "1"             # fills an empty database with the two fictional clinics, never a full one
+      - key: DATABASE_URL
+        sync: false            # paste your Neon connection string in the Render dashboard
+      - key: OWNER_TOKEN
+        generateValue: true    # the password for /owner; copy it from the Render dashboard
+      - key: GROQ_API_KEY
+        sync: false
+      - key: LLM_PROVIDER
+        value: groq
+      - key: DEMO_CHAT_PER_HOUR
+        value: "300"

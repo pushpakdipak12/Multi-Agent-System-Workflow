@@ -1,0 +1,13 @@
+  "overall_pass": 0.75,
+  "route_accuracy": 0.875,
+  "tool_call_accuracy": 1.0,
+  "tool_args_accuracy": 0.938,
+  "task_success": 0.938,
+  "faq_grounded": 0.5,
+  "handoff_precision": 1.0,
+  "handoff_recall": 0.75,
+FAIL v4-003 {'args_ok': False} ['list_services', 'find_free_slots']  | Free times for Dental consultation and check-up on Tuesday 2026-12-29: 1. Tue 29 Dec, 10:00 AM with Dr. Aarti Kulkarni 2
+FAIL v4-006 {'route_ok': False, 'must_include_ok': False} []  | माफ़ कीजिए, समझ नहीं आया। क्या आप अपॉइंटमेंट बुक करन
+FAIL v4-007 {'must_include_ok': False} []  | I don't have that in the clinic's information. Would you like me to ask the clinic team?
+FAIL v4-014 {'route_ok': False, 'outcome_ok': False} []  | Sorry, I didn't follow. Would you like to book an appointment, change or cancel one, or ask about fees and timings?
+saved data/eval_runs/supervisor_scripted_heldout_v4_chats_20261228_153607.json

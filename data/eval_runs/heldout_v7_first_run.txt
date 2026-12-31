@@ -1,0 +1,4 @@
+heldout_v7 FIRST run, scripted stand-in, 30 Dec 2026, after the fixes from Groq run 2. Written before this run; not tuned after it.
+  overall_pass: 0.875 (14/16), task_success: 0.938, route_accuracy: 0.875, tool_args_accuracy: 1.0, faq_answer_correct: 0.857 (6/7), faq_grounded: 0.857
+FAIL v7-001 (hinglish) "Sunday ko doctor milenge kya?": the scripted router didn't place it (clarify reply). A real model routes it with the LLM.
+FAIL v7-016 (hinglish) "mujhe kisi staff se baat karni hai": the scripted router didn't place it (clarify reply), so no handoff.

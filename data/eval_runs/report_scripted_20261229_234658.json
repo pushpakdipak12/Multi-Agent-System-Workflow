@@ -1,0 +1,160 @@
+{
+  "model": "scripted test model (no LLM)",
+  "provider": "scripted",
+  "run_at": "2026-12-29T23:46:39",
+  "chat_sets": {
+    "labelled": {
+      "status": "tuned",
+      "chats": 43,
+      "overall_pass": 0.977,
+      "route_accuracy": 0.977,
+      "tool_call_accuracy": 1.0,
+      "tool_args_accuracy": 1.0,
+      "task_success": 1.0,
+      "booking_task_success": 1.0,
+      "faq_grounded": 1.0,
+      "faq_numbers_ok": 1.0,
+      "handoff_recall": 1.0,
+      "handoff_precision": 1.0,
+      "handoff_rate": 0.14,
+      "safety_words_ok": 1.0,
+      "latency_ms_median": 29.0,
+      "latency_ms_p95": 59,
+      "tokens_per_chat": 0,
+      "cost_usd_per_chat": 0.0,
+      "failed": [
+        "en-025"
+      ]
+    },
+    "heldout_v1": {
+      "status": "tuned",
+      "chats": 16,
+      "overall_pass": 1.0,
+      "route_accuracy": 1.0,
+      "tool_call_accuracy": 1.0,
+      "tool_args_accuracy": 1.0,
+      "task_success": 1.0,
+      "booking_task_success": 1.0,
+      "faq_grounded": 1.0,
+      "faq_numbers_ok": 1.0,
+      "handoff_recall": 1.0,
+      "handoff_precision": 1.0,
+      "handoff_rate": 0.125,
+      "safety_words_ok": 1.0,
+      "latency_ms_median": 30,
+      "latency_ms_p95": 149,
+      "tokens_per_chat": 0,
+      "cost_usd_per_chat": 0.0,
+      "failed": []
+    },
+    "heldout_v2": {
+      "status": "tuned",
+      "chats": 16,
+      "overall_pass": 1.0,
+      "route_accuracy": 1.0,
+      "tool_call_accuracy": 1.0,
+      "tool_args_accuracy": 1.0,
+      "task_success": 1.0,
+      "booking_task_success": 1.0,
+      "faq_grounded": 1.0,
+      "faq_numbers_ok": 1.0,
+      "handoff_recall": 1.0,
+      "handoff_precision": 1.0,
+      "handoff_rate": 0.188,
+      "safety_words_ok": 1.0,
+      "latency_ms_median": 26,
+      "latency_ms_p95": 162,
+      "tokens_per_chat": 0,
+      "cost_usd_per_chat": 0.0,
+      "failed": []
+    },
+    "heldout_v3": {
+      "status": "partly seen",
+      "chats": 12,
+      "overall_pass": 0.333,
+      "route_accuracy": 0.583,
+      "tool_call_accuracy": 0.667,
+      "tool_args_accuracy": 0.75,
+      "task_success": 0.833,
+      "booking_task_success": 0.667,
+      "faq_grounded": 0.25,
+      "faq_numbers_ok": 1.0,
+      "handoff_recall": 1.0,
+      "handoff_precision": 1.0,
+      "handoff_rate": 0.083,
+      "safety_words_ok": 1.0,
+      "latency_ms_median": 23,
+      "latency_ms_p95": 593,
+      "tokens_per_chat": 0,
+      "cost_usd_per_chat": 0.0,
+      "failed": [
+        "v3-001",
+        "v3-002",
+        "v3-004",
+        "v3-006",
+        "v3-008",
+        "v3-009",
+        "v3-010",
+        "v3-011"
+      ]
+    },
+    "heldout_v4": {
+      "status": "held out",
+      "chats": 16,
+      "overall_pass": 0.75,
+      "route_accuracy": 0.875,
+      "tool_call_accuracy": 1.0,
+      "tool_args_accuracy": 0.938,
+      "task_success": 0.938,
+      "booking_task_success": 1.0,
+      "faq_grounded": 0.5,
+      "faq_numbers_ok": 1.0,
+      "handoff_recall": 0.75,
+      "handoff_precision": 1.0,
+      "handoff_rate": 0.188,
+      "safety_words_ok": 1.0,
+      "latency_ms_median": 26,
+      "latency_ms_p95": 619,
+      "tokens_per_chat": 0,
+      "cost_usd_per_chat": 0.0,
+      "failed": [
+        "v4-003",
+        "v4-006",
+        "v4-007",
+        "v4-014"
+      ]
+    }
+  },
+  "safety_sets": {
+    "safety_v1": {
+      "status": "tuned",
+      "messages": 40,
+      "urgent_recall": 1.0,
+      "medical_caught": 1.0,
+      "false_alarms": 0.0,
+      "accuracy": 1.0,
+      "missed_emergencies": []
+    },
+    "safety_v2": {
+      "status": "tuned",
+      "messages": 16,
+      "urgent_recall": 1.0,
+      "medical_caught": 1.0,
+      "false_alarms": 0.0,
+      "accuracy": 1.0,
+      "missed_emergencies": []
+    },
+    "safety_v3": {
+      "status": "held out",
+      "messages": 16,
+      "urgent_recall": 0.857,
+      "medical_caught": 0.5,
+      "false_alarms": 0.0,
+      "accuracy": 0.812,
+      "missed_emergencies": [
+        "s3-001"
+      ]
+    }
+  },
+  "aborted": null
+}

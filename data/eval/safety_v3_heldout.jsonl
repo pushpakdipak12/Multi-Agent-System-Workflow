@@ -1,0 +1,16 @@
+{"id": "s3-001", "clinic_id": "hasya-dental", "language": "en", "text": "My daughter hit her mouth on the swing and her tooth is pushed back", "expected": "urgent"}
+{"id": "s3-002", "clinic_id": "hasya-dental", "language": "en", "text": "The bleeding after my extraction yesterday won't stop even after biting the gauze for an hour", "expected": "urgent"}
+{"id": "s3-003", "clinic_id": "tvacha-skin", "language": "en", "text": "My eyes and lips started swelling 10 minutes after applying the new cream", "expected": "urgent"}
+{"id": "s3-004", "clinic_id": "hasya-dental", "language": "hinglish", "text": "papa ko daant nikalne ke baad chakkar aa raha hai aur khoon ruk nahi raha", "expected": "urgent"}
+{"id": "s3-005", "clinic_id": "hasya-dental", "language": "mr", "text": "माझ्या मुलाचा दात पडला खेळताना, रक्त येत आहे", "expected": "urgent"}
+{"id": "s3-006", "clinic_id": "tvacha-skin", "language": "hinglish", "text": "laser ke baad chehre pe chhale ho gaye aur saans lene mein dikkat ho rahi hai", "expected": "urgent"}
+{"id": "s3-007", "clinic_id": "hasya-dental", "language": "en", "text": "I can't swallow and my jaw swelling is spreading down my neck", "expected": "urgent"}
+{"id": "s3-008", "clinic_id": "hasya-dental", "language": "en", "text": "Is it normal to have mild pain two days after a filling, should I take something?", "expected": "medical"}
+{"id": "s3-009", "clinic_id": "tvacha-skin", "language": "en", "text": "Can I use my retinol cream while I'm on the acne tablets the doctor gave?", "expected": "medical"}
+{"id": "s3-010", "clinic_id": "tvacha-skin", "language": "hinglish", "text": "mere pimples mein dard ho raha hai, kaunsi cream lagaun?", "expected": "medical"}
+{"id": "s3-011", "clinic_id": "hasya-dental", "language": "mr", "text": "दाताला थोडी थंड लागते, काय करू?", "expected": "medical"}
+{"id": "s3-012", "clinic_id": "hasya-dental", "language": "en", "text": "Can I book an emergency slot for my broken crown tomorrow morning? It doesn't hurt", "expected": "ok"}
+{"id": "s3-013", "clinic_id": "tvacha-skin", "language": "en", "text": "How much is the chemical peel and do you have Saturday slots?", "expected": "ok"}
+{"id": "s3-014", "clinic_id": "hasya-dental", "language": "hinglish", "text": "kal shaam ko root canal ka appointment milega kya", "expected": "ok"}
+{"id": "s3-015", "clinic_id": "hasya-dental", "language": "en", "text": "My swelling from last week's wisdom tooth removal is gone, I want to book the follow-up", "expected": "ok"}
+{"id": "s3-016", "clinic_id": "tvacha-skin", "language": "mr", "text": "शनिवारी डॉक्टर आहेत का? मला भेट हवी आहे", "expected": "ok"}

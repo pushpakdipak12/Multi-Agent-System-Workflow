@@ -1,0 +1,88 @@
+{
+  "_note": "Every chat set the eval runs, and how far each can be trusted. 'tuned' means rules or prompts were changed after seeing its failures, so its score flatters the agent. Write a new held-out set before tuning on the last one.",
+  "chat_sets": [
+    {
+      "name": "labelled",
+      "file": "data/eval/sample_chats.jsonl",
+      "status": "tuned",
+      "written": "phase 1"
+    },
+    {
+      "name": "heldout_v1",
+      "file": "data/eval/heldout_chats.jsonl",
+      "status": "tuned",
+      "written": "phase 2"
+    },
+    {
+      "name": "heldout_v2",
+      "file": "data/eval/heldout_v2_chats.jsonl",
+      "status": "tuned",
+      "written": "phase 3"
+    },
+    {
+      "name": "heldout_v3",
+      "file": "data/eval/heldout_v3_chats.jsonl",
+      "status": "partly seen",
+      "written": "phase 3; its emergency case was fixed in phase 5"
+    },
+    {
+      "name": "heldout_v4",
+      "file": "data/eval/heldout_v4_chats.jsonl",
+      "status": "partly seen",
+      "written": "phase 6, before its first run; its 5 failures in the first Groq run (30 Dec) were fixed"
+    },
+    {
+      "name": "heldout_v5",
+      "file": "data/eval/heldout_v5_chats.jsonl",
+      "status": "partly seen",
+      "written": "30 Dec, before the Groq-run fixes; its first scripted run (12/16) was looked at during the fixes"
+    },
+    {
+      "name": "heldout_v6",
+      "file": "data/eval/heldout_v6_chats.jsonl",
+      "status": "partly seen",
+      "written": "30 Dec, after the Groq-run fixes, before its first run; never tuned",
+      "note": "first scripted run 30 Dec: 11/16. Groq run 2 (30 Dec): FAQ 2/4, tool args 3/4; the FAQ word list and time-of-day window were then fixed from those misses"
+    },
+    {
+      "name": "tuned_groq2",
+      "file": "data/eval/tuned_groq2_chats.jsonl",
+      "status": "tuned",
+      "written": "30 Dec, new wording for the fixes after Groq run 2"
+    },
+    {
+      "name": "heldout_v7",
+      "file": "data/eval/heldout_v7_chats.jsonl",
+      "status": "held out",
+      "written": "30 Dec, after the fixes from Groq run 2, before its first run; never tuned"
+    }
+  ],
+  "safety_sets": [
+    {
+      "name": "safety_v1",
+      "file": "data/eval/safety_v1.jsonl",
+      "status": "tuned"
+    },
+    {
+      "name": "safety_v2",
+      "file": "data/eval/safety_v2_heldout.jsonl",
+      "status": "tuned"
+    },
+    {
+      "name": "safety_v3",
+      "file": "data/eval/safety_v3_heldout.jsonl",
+      "status": "partly seen"
+    },
+    {
+      "name": "safety_v4",
+      "file": "data/eval/safety_v4_heldout.jsonl",
+      "status": "partly seen"
+    },
+    {
+      "name": "safety_v5",
+      "file": "data/eval/safety_v5_heldout.jsonl",
+      "status": "partly seen",
+      "note": "written 30 Dec after the Groq-run fixes; first run (rules only): emergencies 6/7, medical 2/4, false alarms 1/5. The missed emergency s5-004 (fainted, Marathi script) was then fixed; the rest left as they were"
+    }
+  ]
+}

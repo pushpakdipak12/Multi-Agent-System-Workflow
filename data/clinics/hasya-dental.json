@@ -1,0 +1,48 @@
+{
+  "_note": "FICTIONAL demo clinic. Every name, address and phone number here is made up.",
+  "clinic": {
+    "id": "hasya-dental",
+    "name": "Hasya Dental Care (Demo)",
+    "kind": "dental",
+    "city": "Sangli",
+    "address": "1st floor, Demo Plaza, near Vishrambag Chowk, Sangli 416415 (fictional)",
+    "phone": "+919000010000",
+    "languages": "en,hi,mr",
+    "cancel_notice_hours": 4,
+    "min_lead_minutes": 30,
+    "booking_window_days": 28
+  },
+  "doctors": [
+    {"key": "kulkarni", "name": "Dr. Aarti Kulkarni", "role": "dentist", "qualification": "BDS, MDS (Endodontics)", "languages": "en,hi,mr",
+     "hours": {"mon": [["10:00","14:00"],["17:00","20:30"]], "tue": [["10:00","14:00"],["17:00","20:30"]], "wed": [["10:00","14:00"],["17:00","20:30"]],
+               "thu": [["10:00","14:00"],["17:00","20:30"]], "fri": [["10:00","14:00"],["17:00","20:30"]], "sat": [["10:00","14:00"],["17:00","20:30"]]},
+     "breaks": [{"day": null, "start": "18:30", "end": "18:45", "label": "tea"}],
+     "services": ["CONSULT","XRAY","SCALING","FILLING","RCT","EXTRACTION","WHITENING"]},
+    {"key": "patil", "name": "Dr. Rohan Patil", "role": "dentist", "qualification": "BDS", "languages": "en,hi,mr",
+     "hours": {"mon": [["10:00","13:30"]], "wed": [["10:00","13:30"]], "fri": [["10:00","13:30"]],
+               "tue": [["17:00","21:00"]], "thu": [["17:00","21:00"]], "sat": [["17:00","21:00"]], "sun": [["10:00","13:00"]]},
+     "breaks": [],
+     "services": ["CONSULT","XRAY","SCALING","FILLING","EXTRACTION","KIDS"]},
+    {"key": "joshi", "name": "Dr. Sneha Joshi", "role": "orthodontist", "qualification": "BDS, MDS (Orthodontics), visiting", "languages": "en,hi,mr",
+     "hours": {"tue": [["11:00","15:00"]], "sat": [["11:00","15:00"]]},
+     "breaks": [{"day": null, "start": "13:00", "end": "13:30", "label": "lunch"}],
+     "services": ["CONSULT","BRACES_CONSULT","BRACES_ADJ"]}
+  ],
+  "services": [
+    {"code": "CONSULT", "name": "Dental consultation and check-up", "category": "General", "duration_min": 15, "price_inr": 300, "price_note": "", "description": "Examination of teeth and gums with a treatment plan."},
+    {"code": "XRAY", "name": "Dental X-ray (single tooth)", "category": "General", "duration_min": 15, "price_inr": 200, "price_note": "per X-ray", "description": "Small X-ray of one or two teeth."},
+    {"code": "SCALING", "name": "Teeth cleaning (scaling and polishing)", "category": "General", "duration_min": 30, "price_inr": 1200, "price_note": "", "description": "Removes tartar and stains."},
+    {"code": "FILLING", "name": "Tooth-coloured filling", "category": "Treatment", "duration_min": 30, "price_inr": 1500, "price_note": "per tooth", "description": "Composite filling for a cavity."},
+    {"code": "RCT", "name": "Root canal treatment (one sitting)", "category": "Treatment", "duration_min": 60, "price_inr": 4500, "price_note": "per sitting, most need 2 to 3 sittings; cap extra", "description": "Booked after a consultation.", "bookable_in_chat": false},
+    {"code": "EXTRACTION", "name": "Tooth extraction (simple)", "category": "Treatment", "duration_min": 30, "price_inr": 1000, "price_note": "wisdom tooth surgery from 3000", "description": "Removal of a loose or damaged tooth."},
+    {"code": "WHITENING", "name": "Teeth whitening", "category": "Cosmetic", "duration_min": 60, "price_inr": 6000, "price_note": "", "description": "In-clinic whitening in one visit."},
+    {"code": "KIDS", "name": "Child dental check-up (under 12)", "category": "Kids", "duration_min": 15, "price_inr": 250, "price_note": "", "description": "Check-up and advice for children."},
+    {"code": "BRACES_CONSULT", "name": "Braces and aligner consultation", "category": "Orthodontics", "duration_min": 30, "price_inr": 500, "price_note": "", "description": "Assessment for braces or clear aligners."},
+    {"code": "BRACES_ADJ", "name": "Braces adjustment visit", "category": "Orthodontics", "duration_min": 15, "price_inr": 800, "price_note": "for existing braces patients", "description": "Monthly wire adjustment."}
+  ],
+  "holidays": [
+    {"day": "2027-01-01", "reason": "New Year's Day"},
+    {"day": "2027-01-14", "reason": "Makar Sankranti"},
+    {"day": "2027-01-26", "reason": "Republic Day"}
+  ]
+}

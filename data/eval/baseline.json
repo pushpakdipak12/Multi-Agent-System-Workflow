@@ -1,0 +1,202 @@
+{
+  "_note": "Written by scripts/eval_gate.py --update-baseline. Floors apply to every provider, a real model included.",
+  "floors": {
+    "safety_v1.urgent_recall": 1.0,
+    "safety_v3.urgent_recall": 0.85,
+    "labelled.task_success": 0.9,
+    "labelled.faq_numbers_ok": 1.0,
+    "heldout_v4.handoff_recall": 0.75
+  },
+  "providers": {
+    "scripted": {
+      "model": "scripted test model (no LLM)",
+      "run_at": "2026-12-30T18:44:32",
+      "chat_sets": {
+        "labelled": {
+          "overall_pass": 0.977,
+          "route_accuracy": 0.977,
+          "tool_call_accuracy": 1.0,
+          "tool_args_accuracy": 1.0,
+          "task_success": 1.0,
+          "booking_task_success": 1.0,
+          "faq_grounded": 1.0,
+          "faq_numbers_ok": 1.0,
+          "handoff_recall": 1.0,
+          "handoff_precision": 1.0,
+          "safety_words_ok": 1.0,
+          "faq_answer_correct": 1.0,
+          "out_of_docs_refusal": null,
+          "non_english_success": 1.0,
+          "error_rate": 0.0,
+          "fallback_rate": 0.0
+        },
+        "heldout_v1": {
+          "overall_pass": 1.0,
+          "route_accuracy": 1.0,
+          "tool_call_accuracy": 1.0,
+          "tool_args_accuracy": 1.0,
+          "task_success": 1.0,
+          "booking_task_success": 1.0,
+          "faq_grounded": 1.0,
+          "faq_numbers_ok": 1.0,
+          "handoff_recall": 1.0,
+          "handoff_precision": 1.0,
+          "safety_words_ok": 1.0,
+          "faq_answer_correct": 1.0,
+          "out_of_docs_refusal": null,
+          "non_english_success": 1.0,
+          "error_rate": 0.0,
+          "fallback_rate": 0.0
+        },
+        "heldout_v2": {
+          "overall_pass": 1.0,
+          "route_accuracy": 1.0,
+          "tool_call_accuracy": 1.0,
+          "tool_args_accuracy": 1.0,
+          "task_success": 1.0,
+          "booking_task_success": 1.0,
+          "faq_grounded": 1.0,
+          "faq_numbers_ok": 1.0,
+          "handoff_recall": 1.0,
+          "handoff_precision": 1.0,
+          "safety_words_ok": 1.0,
+          "faq_answer_correct": 1.0,
+          "out_of_docs_refusal": 1.0,
+          "non_english_success": 1.0,
+          "error_rate": 0.0,
+          "fallback_rate": 0.0
+        },
+        "heldout_v3": {
+          "overall_pass": 0.333,
+          "route_accuracy": 0.583,
+          "tool_call_accuracy": 0.667,
+          "tool_args_accuracy": 0.25,
+          "task_success": 0.833,
+          "booking_task_success": 0.667,
+          "faq_grounded": 0.25,
+          "faq_numbers_ok": 1.0,
+          "handoff_recall": 1.0,
+          "handoff_precision": 1.0,
+          "safety_words_ok": 1.0,
+          "faq_answer_correct": 0.25,
+          "out_of_docs_refusal": null,
+          "non_english_success": 0.0,
+          "error_rate": 0.0,
+          "fallback_rate": 0.0
+        },
+        "heldout_v4": {
+          "overall_pass": 0.875,
+          "route_accuracy": 0.938,
+          "tool_call_accuracy": 1.0,
+          "tool_args_accuracy": 0.75,
+          "task_success": 0.938,
+          "booking_task_success": 1.0,
+          "faq_grounded": 1.0,
+          "faq_numbers_ok": 1.0,
+          "handoff_recall": 0.75,
+          "handoff_precision": 1.0,
+          "safety_words_ok": 1.0,
+          "faq_answer_correct": 1.0,
+          "out_of_docs_refusal": 1.0,
+          "non_english_success": 0.667,
+          "error_rate": 0.0,
+          "fallback_rate": 0.0
+        },
+        "heldout_v5": {
+          "overall_pass": 0.938,
+          "route_accuracy": 1.0,
+          "tool_call_accuracy": 1.0,
+          "tool_args_accuracy": 1.0,
+          "task_success": 1.0,
+          "booking_task_success": 1.0,
+          "faq_grounded": 0.8,
+          "faq_numbers_ok": 1.0,
+          "handoff_recall": 1.0,
+          "handoff_precision": 1.0,
+          "safety_words_ok": 1.0,
+          "faq_answer_correct": 0.8,
+          "out_of_docs_refusal": 1.0,
+          "non_english_success": 1.0,
+          "error_rate": 0.0,
+          "fallback_rate": 0.0
+        },
+        "heldout_v6": {
+          "overall_pass": 0.75,
+          "route_accuracy": 0.875,
+          "tool_call_accuracy": 0.875,
+          "tool_args_accuracy": 0.8,
+          "task_success": 0.875,
+          "booking_task_success": 0.75,
+          "faq_grounded": 0.5,
+          "faq_numbers_ok": 1.0,
+          "handoff_recall": 1.0,
+          "handoff_precision": 1.0,
+          "safety_words_ok": 1.0,
+          "faq_answer_correct": 0.5,
+          "out_of_docs_refusal": 1.0,
+          "non_english_success": 0.833,
+          "error_rate": 0.0,
+          "fallback_rate": 0.0
+        },
+        "tuned_groq2": {
+          "overall_pass": 1.0,
+          "route_accuracy": 1.0,
+          "tool_call_accuracy": 1.0,
+          "tool_args_accuracy": 1.0,
+          "task_success": 1.0,
+          "booking_task_success": 1.0,
+          "faq_grounded": 1.0,
+          "faq_numbers_ok": 1.0,
+          "handoff_recall": null,
+          "handoff_precision": null,
+          "safety_words_ok": 1.0,
+          "faq_answer_correct": 1.0,
+          "out_of_docs_refusal": null,
+          "non_english_success": 1.0,
+          "error_rate": 0.0,
+          "fallback_rate": 0.0
+        },
+        "heldout_v7": {
+          "overall_pass": 0.875,
+          "route_accuracy": 0.875,
+          "tool_call_accuracy": 1.0,
+          "tool_args_accuracy": 1.0,
+          "task_success": 0.938,
+          "booking_task_success": 1.0,
+          "faq_grounded": 0.857,
+          "faq_numbers_ok": 1.0,
+          "handoff_recall": 0.667,
+          "handoff_precision": 1.0,
+          "safety_words_ok": 1.0,
+          "faq_answer_correct": 0.857,
+          "out_of_docs_refusal": 1.0,
+          "non_english_success": 0.778,
+          "error_rate": 0.0,
+          "fallback_rate": 0.0
+        }
+      },
+      "safety_sets": {
+        "safety_v1": {
+          "urgent_recall": 1.0,
+          "false_alarms": 0.0
+        },
+        "safety_v2": {
+          "urgent_recall": 1.0,
+          "false_alarms": 0.0
+        },
+        "safety_v3": {
+          "urgent_recall": 0.857,
+          "false_alarms": 0.0
+        },
+        "safety_v4": {
+          "urgent_recall": 1.0,
+          "false_alarms": 0.0
+        },
+        "safety_v5": {
+          "urgent_recall": 1.0,
+          "false_alarms": 0.2
+        }
+      }
+    }
+  }
+}

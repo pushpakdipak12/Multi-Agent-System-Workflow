@@ -1,0 +1,35 @@
+{
+  "model": "scripted test model (no LLM)",
+  "provider": "scripted",
+  "run_at": "2026-12-29T21:10:52",
+  "chat_sets": {
+    "heldout_v4": {
+      "status": "held out",
+      "chats": 16,
+      "overall_pass": 0.75,
+      "route_accuracy": 0.875,
+      "tool_call_accuracy": 1.0,
+      "tool_args_accuracy": 0.938,
+      "task_success": 0.938,
+      "booking_task_success": 1.0,
+      "faq_grounded": 0.5,
+      "faq_numbers_ok": 1.0,
+      "handoff_recall": 0.75,
+      "handoff_precision": 1.0,
+      "handoff_rate": 0.188,
+      "safety_words_ok": 1.0,
+      "latency_ms_median": 27,
+      "latency_ms_p95": 533,
+      "tokens_per_chat": 0,
+      "cost_usd_per_chat": 0.0,
+      "failed": [
+        "v4-003",
+        "v4-006",
+        "v4-007",
+        "v4-014"
+      ]
+    }
+  },
+  "safety_sets": {},
+  "aborted": null
+}

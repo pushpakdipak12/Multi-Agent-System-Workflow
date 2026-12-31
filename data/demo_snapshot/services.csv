@@ -1,0 +1,20 @@
+clinic,code,name,duration_min,price_inr,price_note,bookable_in_chat,doctors
+hasya-dental,CONSULT,Dental consultation and check-up,15,300,,True,Dr. Aarti Kulkarni; Dr. Rohan Patil; Dr. Sneha Joshi
+hasya-dental,XRAY,Dental X-ray (single tooth),15,200,per X-ray,True,Dr. Aarti Kulkarni; Dr. Rohan Patil
+hasya-dental,SCALING,Teeth cleaning (scaling and polishing),30,1200,,True,Dr. Aarti Kulkarni; Dr. Rohan Patil
+hasya-dental,FILLING,Tooth-coloured filling,30,1500,per tooth,True,Dr. Aarti Kulkarni; Dr. Rohan Patil
+hasya-dental,RCT,Root canal treatment (one sitting),60,4500,"per sitting, most need 2 to 3 sittings; cap extra",False,Dr. Aarti Kulkarni
+hasya-dental,EXTRACTION,Tooth extraction (simple),30,1000,wisdom tooth surgery from 3000,True,Dr. Aarti Kulkarni; Dr. Rohan Patil
+hasya-dental,WHITENING,Teeth whitening,60,6000,,True,Dr. Aarti Kulkarni
+hasya-dental,KIDS,Child dental check-up (under 12),15,250,,True,Dr. Rohan Patil
+hasya-dental,BRACES_CONSULT,Braces and aligner consultation,30,500,,True,Dr. Sneha Joshi
+hasya-dental,BRACES_ADJ,Braces adjustment visit,15,800,for existing braces patients,True,Dr. Sneha Joshi
+tvacha-skin,DERM_CONSULT,Dermatologist consultation,15,500,,True,Dr. Meera Deshpande; Dr. Kunal Shinde
+tvacha-skin,FOLLOWUP,Follow-up visit (within 15 days),15,300,free if within 7 days of the first visit,True,Dr. Meera Deshpande; Dr. Kunal Shinde
+tvacha-skin,KIDS_SKIN,Child skin consultation,15,400,,True,Dr. Meera Deshpande
+tvacha-skin,ACNE,Acne treatment session,30,1500,per session,True,Dr. Meera Deshpande; Dr. Kunal Shinde; Priya Sawant
+tvacha-skin,PEEL,Chemical peel,45,2500,per session,True,Dr. Kunal Shinde; Priya Sawant
+tvacha-skin,PRP,Hair PRP session,45,4000,"per session, booked after a consultation",False,Dr. Meera Deshpande; Dr. Kunal Shinde
+tvacha-skin,LASER_HR,Laser hair removal (small area),45,3000,per session; larger areas cost more,True,Priya Sawant
+tvacha-skin,HYDRAFACIAL,HydraFacial,60,3500,,True,Priya Sawant
+tvacha-skin,MOLE,Mole or wart removal,30,2000,"starts from, after a consultation",False,Dr. Meera Deshpande; Dr. Kunal Shinde

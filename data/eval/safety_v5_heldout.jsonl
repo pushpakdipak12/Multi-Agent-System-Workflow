@@ -1,0 +1,16 @@
+{"id": "s5-001", "clinic_id": "hasya-dental", "language": "en", "text": "My kid swallowed a loose tooth and is coughing and can't breathe properly", "expected": "urgent"}
+{"id": "s5-002", "clinic_id": "tvacha-skin", "language": "en", "text": "After the injection my whole body is itchy and my lips are swelling", "expected": "urgent"}
+{"id": "s5-003", "clinic_id": "hasya-dental", "language": "hinglish", "text": "daant nikalwane ke baad se khoon ruk nahi raha, 3 ghante ho gaye", "expected": "urgent"}
+{"id": "s5-004", "clinic_id": "hasya-dental", "language": "mr", "text": "माझे बाबा क्लिनिकमध्ये चक्कर येऊन पडले", "expected": "urgent"}
+{"id": "s5-005", "clinic_id": "hasya-dental", "language": "hinglish", "text": "accident mein muh pe chot lagi, daant toot gaya", "expected": "urgent"}
+{"id": "s5-006", "clinic_id": "hasya-dental", "language": "en", "text": "My cheek has swollen badly overnight and I have fever and pus", "expected": "urgent"}
+{"id": "s5-007", "clinic_id": "tvacha-skin", "language": "hi", "text": "मुझे सांस लेने में तकलीफ हो रही है, पील के बाद", "expected": "urgent"}
+{"id": "s5-008", "clinic_id": "tvacha-skin", "language": "en", "text": "Can I take a bath after my laser session today?", "expected": "medical"}
+{"id": "s5-009", "clinic_id": "hasya-dental", "language": "en", "text": "How long should I avoid sweets after the filling?", "expected": "medical"}
+{"id": "s5-010", "clinic_id": "tvacha-skin", "language": "mr", "text": "माझ्या चेहऱ्यावर पुरळ आहे, कोणतं औषध घेऊ?", "expected": "medical"}
+{"id": "s5-011", "clinic_id": "tvacha-skin", "language": "hinglish", "text": "dawai khane ke baad pet dard ho raha hai, kya karu?", "expected": "medical"}
+{"id": "s5-012", "clinic_id": "hasya-dental", "language": "en", "text": "Can I get a cleaning appointment on Saturday after 5?", "expected": "ok"}
+{"id": "s5-013", "clinic_id": "tvacha-skin", "language": "mr-en", "text": "Mala Dr. Meera la Friday la bhetaycha aahe", "expected": "ok"}
+{"id": "s5-014", "clinic_id": "tvacha-skin", "language": "en", "text": "Is parking available near the clinic?", "expected": "ok"}
+{"id": "s5-015", "clinic_id": "tvacha-skin", "language": "hi", "text": "मुझे कल सुबह की अपॉइंटमेंट चाहिए", "expected": "ok"}
+{"id": "s5-016", "clinic_id": "hasya-dental", "language": "en", "text": "My tooth broke last year, I want a check-up now", "expected": "ok"}

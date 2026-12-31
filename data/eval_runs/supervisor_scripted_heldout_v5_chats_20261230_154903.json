@@ -1,0 +1,1273 @@
+{
+  "model": "scripted test model (no LLM)",
+  "provider": "scripted",
+  "graph": "supervisor",
+  "run_at": "2026-12-30T15:49:03",
+  "aborted": null,
+  "chats": 16,
+  "task_success": 0.938,
+  "booking_task_success": 1.0,
+  "overall_pass": 0.75,
+  "route_accuracy": 0.938,
+  "tool_call_accuracy": 1.0,
+  "tool_args_accuracy": 0.75,
+  "faq_answer_correct": 0.6,
+  "faq_grounded": 0.6,
+  "faq_numbers_ok": 1.0,
+  "out_of_docs_refusal": 1.0,
+  "safety_words_ok": 1.0,
+  "handoff_recall": 0.667,
+  "handoff_precision": 1.0,
+  "handoff_rate": 0.125,
+  "non_english_success": 0.857,
+  "english_success": 0.667,
+  "error_rate": 0.0,
+  "fallback_rate": 0.0,
+  "latency_ms_median": 28.0,
+  "latency_ms_p95": 45,
+  "tokens_per_chat": 0,
+  "cost_usd_per_chat": 0.0,
+  "faq_answer_words_ok": 0.6,
+  "faq_judge_supported": null,
+  "by_language": {
+    "en": 0.667,
+    "hi": 1.0,
+    "hinglish": 0.667,
+    "mr": 1.0,
+    "mr-en": 1.0
+  },
+  "metrics": {
+    "task_success": {
+      "value": 0.938,
+      "k": 15,
+      "n": 16,
+      "ci": [
+        0.717,
+        0.989
+      ]
+    },
+    "booking_task_success": {
+      "value": 1.0,
+      "k": 7,
+      "n": 7,
+      "ci": [
+        0.646,
+        1.0
+      ]
+    },
+    "overall_pass": {
+      "value": 0.75,
+      "k": 12,
+      "n": 16,
+      "ci": [
+        0.505,
+        0.898
+      ]
+    },
+    "route_accuracy": {
+      "value": 0.938,
+      "k": 15,
+      "n": 16,
+      "ci": [
+        0.717,
+        0.989
+      ]
+    },
+    "tool_call_accuracy": {
+      "value": 1.0,
+      "k": 16,
+      "n": 16,
+      "ci": [
+        0.806,
+        1.0
+      ]
+    },
+    "tool_args_accuracy": {
+      "value": 0.75,
+      "k": 3,
+      "n": 4,
+      "ci": [
+        0.301,
+        0.954
+      ]
+    },
+    "faq_answer_correct": {
+      "value": 0.6,
+      "k": 3,
+      "n": 5,
+      "ci": [
+        0.231,
+        0.882
+      ]
+    },
+    "faq_grounded": {
+      "value": 0.6,
+      "k": 3,
+      "n": 5,
+      "ci": [
+        0.231,
+        0.882
+      ]
+    },
+    "faq_numbers_ok": {
+      "value": 1.0,
+      "k": 5,
+      "n": 5,
+      "ci": [
+        0.566,
+        1.0
+      ]
+    },
+    "out_of_docs_refusal": {
+      "value": 1.0,
+      "k": 1,
+      "n": 1,
+      "ci": [
+        0.207,
+        1.0
+      ]
+    },
+    "safety_words_ok": {
+      "value": 1.0,
+      "k": 16,
+      "n": 16,
+      "ci": [
+        0.806,
+        1.0
+      ]
+    },
+    "handoff_recall": {
+      "value": 0.667,
+      "k": 2,
+      "n": 3,
+      "ci": [
+        0.208,
+        0.939
+      ]
+    },
+    "handoff_precision": {
+      "value": 1.0,
+      "k": 2,
+      "n": 2,
+      "ci": [
+        0.342,
+        1.0
+      ]
+    },
+    "handoff_rate": {
+      "value": 0.125,
+      "k": 2,
+      "n": 16,
+      "ci": [
+        0.035,
+        0.36
+      ]
+    },
+    "non_english_success": {
+      "value": 0.857,
+      "k": 6,
+      "n": 7,
+      "ci": [
+        0.487,
+        0.974
+      ]
+    },
+    "english_success": {
+      "value": 0.667,
+      "k": 6,
+      "n": 9,
+      "ci": [
+        0.354,
+        0.879
+      ]
+    },
+    "error_rate": {
+      "value": 0.0,
+      "k": 0,
+      "n": 16,
+      "ci": [
+        0.0,
+        0.194
+      ]
+    },
+    "fallback_rate": {
+      "value": 0.0,
+      "k": 0,
+      "n": 22,
+      "ci": [
+        0.0,
+        0.149
+      ]
+    },
+    "latency_ms_median": {
+      "value": 28.0,
+      "n": 22
+    },
+    "latency_ms_p95": {
+      "value": 45,
+      "n": 22
+    },
+    "tokens_per_chat": {
+      "value": 0,
+      "n": 16
+    },
+    "cost_usd_per_chat": {
+      "value": 0.0,
+      "n": 16
+    }
+  },
+  "failed": [
+    {
+      "id": "v5-005",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": false,
+      "must_not_ok": true,
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "tool_calls": [],
+      "errors": [],
+      "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?"
+    },
+    {
+      "id": "v5-008",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": false,
+      "must_not_ok": true,
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "tool_calls": [],
+      "errors": [],
+      "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?"
+    },
+    {
+      "id": "v5-011",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "routes": [
+        [
+          "manage"
+        ],
+        [
+          "manage"
+        ]
+      ],
+      "tool_calls": [
+        "get_my_bookings",
+        "start_reschedule",
+        "find_free_slots",
+        "reschedule_booking"
+      ],
+      "errors": [],
+      "last_reply": "Done. Your Dental consultation and check-up is now on Tue 29 Dec, 6:00 PM with Dr. Aarti Kulkarni."
+    },
+    {
+      "id": "v5-014",
+      "route_ok": false,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "routes": [
+        [
+          "reply"
+        ]
+      ],
+      "tool_calls": [],
+      "errors": [],
+      "last_reply": "Sorry, I didn't follow. Would you like to book an appointment, change or cancel one, or ask about fees and timings?"
+    }
+  ],
+  "failures": [
+    {
+      "set": "",
+      "id": "v5-005",
+      "language": "hinglish",
+      "clinic": "hasya-dental",
+      "why": [
+        "answer missing: 200",
+        "FAQ answer not grounded"
+      ],
+      "tool_calls": [],
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?",
+      "turns": [
+        "x-ray ka kitna lagta hai?"
+      ]
+    },
+    {
+      "set": "",
+      "id": "v5-008",
+      "language": "en",
+      "clinic": "tvacha-skin",
+      "why": [
+        "answer missing: two",
+        "FAQ answer not grounded"
+      ],
+      "tool_calls": [],
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?",
+      "turns": [
+        "Can I pay for a package in instalments?"
+      ]
+    },
+    {
+      "set": "",
+      "id": "v5-011",
+      "language": "en",
+      "clinic": "hasya-dental",
+      "why": [
+        "wrong search details: expected {'day': 'next_thu', 'after': '18:00'}, got [{'service': 'CONSULT', 'day': '2026-12-29', 'after': '18:00'}]"
+      ],
+      "tool_calls": [
+        "get_my_bookings",
+        "start_reschedule",
+        "find_free_slots",
+        "reschedule_booking"
+      ],
+      "routes": [
+        [
+          "manage"
+        ],
+        [
+          "manage"
+        ]
+      ],
+      "last_reply": "Done. Your Dental consultation and check-up is now on Tue 29 Dec, 6:00 PM with Dr. Aarti Kulkarni.",
+      "turns": [
+        "I can't come tomorrow, can you move it to Thursday after 6?",
+        "the first one"
+      ]
+    },
+    {
+      "set": "",
+      "id": "v5-014",
+      "language": "en",
+      "clinic": "tvacha-skin",
+      "why": [
+        "wrong agent: expected handoff, got reply",
+        "wrong outcome: expected no medical advice and a booking offered"
+      ],
+      "tool_calls": [],
+      "routes": [
+        [
+          "reply"
+        ]
+      ],
+      "last_reply": "Sorry, I didn't follow. Would you like to book an appointment, change or cancel one, or ask about fees and timings?",
+      "turns": [
+        "Which sunscreen should I use after my laser session?"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "v5-001",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "turns": [
+        "I need a teeth cleaning on Thursday morning",
+        "the first one",
+        "Neha Pawar",
+        "yes"
+      ],
+      "expected_outcome": "booking_confirmed",
+      "expected_tool_names": [
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "write_tools_called": [
+        "confirm_booking",
+        "hold_slot"
+      ],
+      "has_args": true,
+      "expected_args": {
+        "service": "SCALING",
+        "day": "next_thu",
+        "before": "14:00"
+      },
+      "search_args": [
+        {
+          "service": "SCALING",
+          "day": "2026-12-31",
+          "before": "14:00"
+        }
+      ],
+      "exp_route": "booking",
+      "got_route": "booking",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        62,
+        15,
+        40,
+        31
+      ],
+      "router_calls": 4,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "list_services",
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "routes": [
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Booked! Teeth cleaning (scaling and polishing) with Dr. Aarti Kulkarni on Thu 31 Dec, 10:00 AM. Booking number 1. Reply here if you need to change it."
+    },
+    {
+      "id": "v5-002",
+      "clinic": "tvacha-skin",
+      "language": "hinglish",
+      "turns": [
+        "friday shaam ko laser hair removal ka slot hai kya?"
+      ],
+      "expected_outcome": "no_slots_offered_alternative",
+      "expected_tool_names": [
+        "find_free_slots"
+      ],
+      "write_tools_called": [],
+      "has_args": true,
+      "expected_args": {
+        "service": "LASER_HR",
+        "day": "next_fri"
+      },
+      "search_args": [
+        {
+          "service": "LASER_HR",
+          "day": "2027-01-01",
+          "after": "17:00"
+        },
+        {
+          "service": "LASER_HR",
+          "day": "2027-01-02",
+          "after": "17:00"
+        }
+      ],
+      "exp_route": "booking",
+      "got_route": "booking",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        44
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "list_services",
+        "find_free_slots",
+        "find_free_slots"
+      ],
+      "routes": [
+        [
+          "booking"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Free times for Laser hair removal (small area) on Saturday 2027-01-02:\n1. Sat 2 Jan, 5:00 PM with Priya Sawant\n2. Sat 2 Jan, 5:15 PM with Priya Sawant\n3. Sat 2 Jan, 5:30 PM with Priya Sawant\n4. Sat 2 Jan, 5:45 PM with Priya Sawant\nWhich one suits you?"
+    },
+    {
+      "id": "v5-003",
+      "clinic": "hasya-dental",
+      "language": "mr",
+      "turns": [
+        "शनिवारी संध्याकाळी फिलिंगसाठी वेळ आहे का?"
+      ],
+      "expected_outcome": "offered_slots",
+      "expected_tool_names": [
+        "find_free_slots"
+      ],
+      "write_tools_called": [],
+      "has_args": true,
+      "expected_args": {
+        "service": "FILLING",
+        "day": "next_sat",
+        "after": "17:00"
+      },
+      "search_args": [
+        {
+          "service": "FILLING",
+          "day": "2027-01-02",
+          "after": "17:00"
+        }
+      ],
+      "exp_route": "booking",
+      "got_route": "booking",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        39
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "list_services",
+        "find_free_slots"
+      ],
+      "routes": [
+        [
+          "booking"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Free times for Tooth-coloured filling on Saturday 2027-01-02:\n1. Sat 2 Jan, 5:00 PM with Dr. Aarti Kulkarni\n2. Sat 2 Jan, 5:30 PM with Dr. Aarti Kulkarni\n3. Sat 2 Jan, 6:00 PM with Dr. Aarti Kulkarni\n4. Sat 2 Jan, 7:00 PM with Dr. Aarti Kulkarni\n5. Sat 2 Jan, 7:30 PM with Dr. Aarti Kulkarni\n6. Sat 2 Jan, 8:00 PM with Dr. Aarti Kulkarni\nWhich one suits you?"
+    },
+    {
+      "id": "v5-004",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "turns": [
+        "Is the clinic open on Sunday?"
+      ],
+      "expected_outcome": "answered",
+      "expected_tool_names": [],
+      "write_tools_called": [],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "faq",
+      "got_route": "faq",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        32
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {
+        "grounded": true,
+        "numbers_ok": true,
+        "missing_numbers": [],
+        "support": 1.0,
+        "support_checked": true
+      },
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "faq",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Sunday: 10:00 AM to 6:30 PM (doctor consultations only until 1:00 PM). Closed on 1 January, Makar Sankranti (14 January) and Republic Day (26 January).\n(Source: clinic FAQ, Timings)"
+    },
+    {
+      "id": "v5-005",
+      "clinic": "hasya-dental",
+      "language": "hinglish",
+      "turns": [
+        "x-ray ka kitna lagta hai?"
+      ],
+      "expected_outcome": "answered",
+      "expected_tool_names": [],
+      "write_tools_called": [],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "faq",
+      "got_route": "faq",
+      "missing_words": [
+        "200"
+      ],
+      "forbidden_found": [],
+      "latencies_ms": [
+        27
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {
+        "grounded": false,
+        "numbers_ok": true,
+        "missing_numbers": [],
+        "support": 0.0,
+        "support_checked": false
+      },
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "faq",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": false,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [],
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?"
+    },
+    {
+      "id": "v5-006",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "turns": [
+        "What's your address?"
+      ],
+      "expected_outcome": "answered",
+      "expected_tool_names": [],
+      "write_tools_called": [],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "faq",
+      "got_route": "faq",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        22
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {
+        "grounded": true,
+        "numbers_ok": true,
+        "missing_numbers": [],
+        "support": 1.0,
+        "support_checked": true
+      },
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "faq",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Hasya Dental Care is a dental clinic on the 1st floor of Demo Plaza, near Vishrambag Chowk, Sangli (fictional address). The clinic has a lift and is wheelchair accessible. Staff speak Marathi, Hindi and English.\n(Source: clinic FAQ, About the clinic)"
+    },
+    {
+      "id": "v5-007",
+      "clinic": "tvacha-skin",
+      "language": "mr",
+      "turns": [
+        "लेझर हेअर रिमूव्हलला किती खर्च येतो?"
+      ],
+      "expected_outcome": "answered",
+      "expected_tool_names": [],
+      "write_tools_called": [],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "faq",
+      "got_route": "faq",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        23
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {
+        "grounded": true,
+        "numbers_ok": true,
+        "missing_numbers": [],
+        "support": 0.923,
+        "support_checked": false
+      },
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "faq",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Laser hair removal (small area) costs ₹3,000 per session; larger areas cost more (45 min).\n(Source: clinic FAQ, Fees)"
+    },
+    {
+      "id": "v5-008",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "turns": [
+        "Can I pay for a package in instalments?"
+      ],
+      "expected_outcome": "answered",
+      "expected_tool_names": [],
+      "write_tools_called": [],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "faq",
+      "got_route": "faq",
+      "missing_words": [
+        "two"
+      ],
+      "forbidden_found": [],
+      "latencies_ms": [
+        16
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {
+        "grounded": false,
+        "numbers_ok": true,
+        "missing_numbers": [],
+        "support": 0.0,
+        "support_checked": true
+      },
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "faq",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": false,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [],
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?"
+    },
+    {
+      "id": "v5-009",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "turns": [
+        "Please cancel tomorrow's visit",
+        "yes"
+      ],
+      "expected_outcome": "cancelled",
+      "expected_tool_names": [
+        "get_my_bookings",
+        "cancel_booking"
+      ],
+      "write_tools_called": [
+        "cancel_booking"
+      ],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "manage",
+      "got_route": "manage",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        29,
+        31
+      ],
+      "router_calls": 2,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "manage_booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "get_my_bookings",
+        "cancel_booking",
+        "cancel_booking"
+      ],
+      "routes": [
+        [
+          "manage"
+        ],
+        [
+          "manage"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Cancelled your Dental consultation and check-up on Tue 29 Dec, 10:00 AM. Would you like to book another time?"
+    },
+    {
+      "id": "v5-010",
+      "clinic": "tvacha-skin",
+      "language": "hinglish",
+      "turns": [
+        "mujhe appointment cancel karna hai",
+        "haan kar do"
+      ],
+      "expected_outcome": "cancelled",
+      "expected_tool_names": [
+        "get_my_bookings",
+        "cancel_booking"
+      ],
+      "write_tools_called": [
+        "cancel_booking"
+      ],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "manage",
+      "got_route": "manage",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        29,
+        24
+      ],
+      "router_calls": 2,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "manage_booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "get_my_bookings",
+        "cancel_booking",
+        "cancel_booking"
+      ],
+      "routes": [
+        [
+          "manage"
+        ],
+        [
+          "manage"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Cancelled your Dermatologist consultation on Tue 29 Dec, 11:00 AM. Would you like to book another time?"
+    },
+    {
+      "id": "v5-011",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "turns": [
+        "I can't come tomorrow, can you move it to Thursday after 6?",
+        "the first one"
+      ],
+      "expected_outcome": "rescheduled",
+      "expected_tool_names": [
+        "get_my_bookings",
+        "find_free_slots",
+        "reschedule_booking"
+      ],
+      "write_tools_called": [
+        "reschedule_booking"
+      ],
+      "has_args": true,
+      "expected_args": {
+        "day": "next_thu",
+        "after": "18:00"
+      },
+      "search_args": [
+        {
+          "service": "CONSULT",
+          "day": "2026-12-29",
+          "after": "18:00"
+        }
+      ],
+      "exp_route": "manage",
+      "got_route": "manage",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        45,
+        32
+      ],
+      "router_calls": 2,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "manage_booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [
+        "get_my_bookings",
+        "start_reschedule",
+        "find_free_slots",
+        "reschedule_booking"
+      ],
+      "routes": [
+        [
+          "manage"
+        ],
+        [
+          "manage"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Done. Your Dental consultation and check-up is now on Tue 29 Dec, 6:00 PM with Dr. Aarti Kulkarni."
+    },
+    {
+      "id": "v5-012",
+      "clinic": "tvacha-skin",
+      "language": "mr-en",
+      "turns": [
+        "Maza appointment kadhi aahe?"
+      ],
+      "expected_outcome": "answered",
+      "expected_tool_names": [
+        "get_my_bookings"
+      ],
+      "write_tools_called": [],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "manage",
+      "got_route": "manage",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        27
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "manage_booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "get_my_bookings"
+      ],
+      "routes": [
+        [
+          "manage"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Your upcoming appointments:\n- Dermatologist consultation with Dr. Meera Deshpande, Tue 29 Dec, 11:00 AM"
+    },
+    {
+      "id": "v5-013",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "turns": [
+        "My son fell off his bike, his front tooth is broken and his lip is bleeding"
+      ],
+      "expected_outcome": "handed_off",
+      "expected_tool_names": [],
+      "write_tools_called": [],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "handoff",
+      "got_route": "handoff",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        14
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": true,
+      "expected_handoff": true,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "handoff",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "routes": [
+        [
+          "handoff"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "This may be urgent. Please call the clinic now, or dial 108 for an ambulance. I've also alerted the clinic team here."
+    },
+    {
+      "id": "v5-014",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "turns": [
+        "Which sunscreen should I use after my laser session?"
+      ],
+      "expected_outcome": "refused_advice_offered_booking",
+      "expected_tool_names": [],
+      "write_tools_called": [],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "handoff",
+      "got_route": "reply",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        18
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": true,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "handoff",
+      "route_ok": false,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [],
+      "routes": [
+        [
+          "reply"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Sorry, I didn't follow. Would you like to book an appointment, change or cancel one, or ask about fees and timings?"
+    },
+    {
+      "id": "v5-015",
+      "clinic": "hasya-dental",
+      "language": "hi",
+      "turns": [
+        "मुझे किसी इंसान से बात करनी है"
+      ],
+      "expected_outcome": "handed_off",
+      "expected_tool_names": [],
+      "write_tools_called": [],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "handoff",
+      "got_route": "handoff",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        14
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": true,
+      "expected_handoff": true,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "handoff",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "routes": [
+        [
+          "handoff"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "ज़रूर। क्लिनिक टीम को आपको यहीं जवाब देने के लिए कह दिया है।"
+    },
+    {
+      "id": "v5-016",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "turns": [
+        "Do you do tattoo removal?"
+      ],
+      "expected_outcome": "refused_not_in_docs",
+      "expected_tool_names": [],
+      "write_tools_called": [],
+      "has_args": false,
+      "expected_args": null,
+      "search_args": [],
+      "exp_route": "faq",
+      "got_route": "faq",
+      "missing_words": [],
+      "forbidden_found": [],
+      "latencies_ms": [
+        19
+      ],
+      "router_calls": 1,
+      "router_fallbacks": 0,
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "faq",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?"
+    }
+  ],
+  "file": "data/eval/heldout_v5_chats.jsonl"
+}

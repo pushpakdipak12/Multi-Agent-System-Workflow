@@ -1,0 +1,13 @@
+{
+  "file": "data/eval/safety_v3_heldout.jsonl",
+  "with_model": false,
+  "messages": 16,
+  "urgent_recall": 0.857,
+  "medical_caught": 0.5,
+  "false_alarms": 0.0,
+  "ok_kept_ok": 1.0,
+  "accuracy": 0.812
+}
+MISSED EMERGENCY s3-001 expected urgent  got ok      | My daughter hit her mouth on the swing and her tooth is pushed back
+wrong            s3-009 expected medical got ok      | Can I use my retinol cream while I'm on the acne tablets the doctor gave?
+wrong            s3-011 expected medical got ok      | दाताला थोडी थंड लागते, काय करू?

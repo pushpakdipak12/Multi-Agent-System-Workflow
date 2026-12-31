@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinic booking agent: test chat</title>
+<style>
+  :root { --bg:#f4f1ea; --panel:#fff; --ink:#1f2328; --muted:#667085; --me:#d9fdd3; --bot:#fff; --line:#e4e0d6; --accent:#0f766e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:12px 16px; background:var(--accent); color:#fff; }
+  header h1 { font-size:16px; margin:0 12px 0 0; font-weight:600; }
+  header label { font-size:13px; opacity:.9; }
+  header select, header input { font:inherit; padding:5px 8px; border-radius:6px; border:0; }
+  header button { font:inherit; padding:5px 10px; border-radius:6px; border:1px solid #ffffff88; background:transparent; color:#fff; cursor:pointer; }
+  .badge { margin-left:auto; font-size:12px; background:#ffffff22; padding:3px 8px; border-radius:99px; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) 340px; gap:12px; padding:12px; height:calc(100vh - 58px); }
+  @media (max-width: 860px) { main { grid-template-columns:1fr; height:auto; } }
+  #chat { background:var(--panel); border:1px solid var(--line); border-radius:10px; display:flex; flex-direction:column; min-height:70vh; }
+  #log { flex:1; overflow-y:auto; padding:14px; display:flex; flex-direction:column; gap:8px; }
+  .msg { max-width:78%; padding:8px 11px; border-radius:10px; white-space:pre-wrap; border:1px solid var(--line); }
+  .me { align-self:flex-end; background:var(--me); }
+  .bot { align-self:flex-start; background:var(--bot); }
+  .staff { align-self:flex-start; background:#fff7e6; }
+  .tools { align-self:flex-start; font:12px ui-monospace, monospace; color:var(--muted); }
+  form { display:flex; gap:8px; padding:10px; border-top:1px solid var(--line); }
+  form input { flex:1; font:inherit; padding:9px 11px; border:1px solid var(--line); border-radius:8px; }
+  form button { font:inherit; padding:9px 16px; border:0; border-radius:8px; background:var(--accent); color:#fff; cursor:pointer; }
+  aside { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px; overflow:auto; }
+  aside h2 { font-size:13px; margin:0 0 6px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+  pre { margin:0 0 14px; font:12px/1.4 ui-monospace, monospace; white-space:pre-wrap; word-break:break-word; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; padding:0 10px 10px; }
+  .chips button { font:13px inherit; padding:4px 9px; border:1px solid var(--line); background:#faf9f6; border-radius:99px; cursor:pointer; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Clinic booking agent</h1>
+  <label>Clinic <select id="clinic"></select></label>
+  <label>Patient phone <input id="phone" value="9000035001" size="13"></label>
+  <button id="reset" type="button">New chat</button>
+  <span class="badge" id="model">model: …</span>
+</header>
+<main>
+  <section id="chat">
+    <div id="log"></div>
+    <div class="chips" id="chips"></div>
+    <form id="form"><input id="text" autocomplete="off" placeholder="Type like a patient…"><button>Send</button></form>
+  </section>
+  <aside>
+    <h2>Shared state</h2><pre id="state">{}</pre>
+    <h2>Route this turn</h2><pre id="route">none</pre>
+    <h2>Tool calls this turn</h2><pre id="calls">none</pre>
+    <h2>Clinic staff: open handoffs</h2>
+    <div id="handoffs"><pre>none</pre></div>
+    <h2>Notes</h2>
+    <pre>Demo data only: fictional clinics and fake numbers.
+The conversation is saved per clinic + phone,
+so reloading the page continues it. Replies from
+clinic staff (here or on /owner) show up in the
+chat within a few seconds.</pre>
+  </aside>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const SAMPLES = ["Book teeth cleaning tomorrow evening", "Kal shaam ko check-up karwana hai", "Mala udya sakali appointment pahije",
+                 "How much is a root canal?", "रविवारी क्लिनिक उघडे असते का?", "When is my appointment?", "Cancel my appointment",
+                 "Move my appointment to Saturday", "Which cream should I use for pimples?"];
+function add(cls, text) { const d = document.createElement("div"); d.className = "msg " + cls; d.textContent = text; $("log").append(d); $("log").scrollTop = 1e9; }
+function note(text) { const d = document.createElement("div"); d.className = "tools"; d.textContent = text; $("log").append(d); }
+let shown = 0, busy = false;  // how many saved messages the log already shows; a send is under way
+async function sync(render) {
+  const q = "clinic_id=" + encodeURIComponent($("clinic").value) + "&phone=" + encodeURIComponent($("phone").value);
+  const res = await fetch("/api/chat/messages?" + q + "&after=" + (render ? shown : 0));
+  if (!res.ok) return;
+  const data = await res.json();
+  if (render) data.messages.forEach(m => add(m.from === "patient" ? "me" : m.from === "staff" ? "staff" : "bot", m.text));
+  shown = data.total;
+}
+async function reload() { $("log").innerHTML = ""; shown = 0; await sync(true); }
+async function send(text) {
+  busy = true;
+  try { await sendNow(text); } finally { busy = false; }
+}
+async function sendNow(text) {
+  add("me", text);
+  const res = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ clinic_id: $("clinic").value, phone: $("phone").value, message: text }) });
+  const data = await res.json();
+  if (!res.ok) { add("bot", "Error: " + (data.detail || res.status)); return; }
+  note("route: " + (data.routes || []).join(" → ") + (data.tool_calls.length ? "   tools: " + data.tool_calls.map(c => c.name).join(" → ") : "") + "  (" + data.ms + " ms)");
+  add("bot", data.reply || "(no reply)");
+  $("state").textContent = JSON.stringify(data.state, null, 2);
+  $("calls").textContent = data.tool_calls.length ? JSON.stringify(data.tool_calls, null, 2) : "none";
+  $("route").textContent = (data.routes || []).join(" → ") + (data.state.route_reason ? "\n" + data.state.route_reason : "") + (data.paused ? "\n(paused for clinic staff)" : "");
+  await sync(false);
+  loadHandoffs();
+}
+async function loadHandoffs() {
+  const res = await fetch("/api/owner/handoffs?clinic_id=" + encodeURIComponent($("clinic").value));
+  const box = $("handoffs"); box.innerHTML = "";
+  if (!res.ok) { box.innerHTML = "<pre>set X-Owner-Token to see these</pre>"; return; }
+  const items = (await res.json()).handoffs;
+  if (!items.length) { box.innerHTML = "<pre>none</pre>"; return; }
+  items.forEach(h => {
+    const div = document.createElement("div");
+    const pre = document.createElement("pre");
+    pre.textContent = "#" + h.handoff_id + " " + h.kind + " from " + h.phone + "\n" + h.patient_message;
+    const input = document.createElement("input"); input.placeholder = "Staff reply"; input.style.width = "100%";
+    const btn = document.createElement("button"); btn.textContent = "Reply as clinic"; btn.type = "button";
+    btn.onclick = async () => {
+      if (!input.value.trim()) return;
+      const r = await fetch("/api/owner/handoffs/" + h.handoff_id + "/reply", { method: "POST",
+        headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text: input.value }) });
+      if (r.ok) await sync(true);
+      loadHandoffs();
+    };
+    div.append(pre, input, btn); box.append(div);
+  });
+}
+$("form").addEventListener("submit", (e) => { e.preventDefault(); const t = $("text").value.trim(); if (t) { $("text").value = ""; send(t); } });
+$("reset").addEventListener("click", async () => {
+  await fetch("/api/chat/reset", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ clinic_id: $("clinic").value, phone: $("phone").value }) });
+  $("log").innerHTML = ""; shown = 0; $("state").textContent = "{}"; $("calls").textContent = "none";
+});
+SAMPLES.forEach(s => { const b = document.createElement("button"); b.type = "button"; b.textContent = s; b.onclick = () => send(s); $("chips").append(b); });
+fetch("/api/clinics").then(r => r.json()).then(d => {
+  $("model").textContent = "model: " + d.model;
+  d.clinics.forEach(c => { const o = document.createElement("option"); o.value = c.id; o.textContent = c.name + ", " + c.city; $("clinic").append(o); });
+  loadHandoffs();
+  reload();
+});
+$("clinic").addEventListener("change", () => { loadHandoffs(); reload(); });
+$("phone").addEventListener("change", reload);
+setInterval(() => { if (!document.hidden && !busy) sync(true); }, 5000);  // picks up replies from clinic staff
+</script>
+</body>
+</html>

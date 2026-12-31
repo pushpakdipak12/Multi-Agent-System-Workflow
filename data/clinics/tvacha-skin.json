@@ -1,0 +1,46 @@
+{
+  "_note": "FICTIONAL demo clinic. Every name, address and phone number here is made up.",
+  "clinic": {
+    "id": "tvacha-skin",
+    "name": "Tvacha Skin and Hair Clinic (Demo)",
+    "kind": "skin",
+    "city": "Kolhapur",
+    "address": "Ground floor, Demo Arcade, 3rd Lane, Rajarampuri, Kolhapur 416008 (fictional)",
+    "phone": "+919000020000",
+    "languages": "en,hi,mr",
+    "cancel_notice_hours": 6,
+    "min_lead_minutes": 60,
+    "booking_window_days": 28
+  },
+  "doctors": [
+    {"key": "deshpande", "name": "Dr. Meera Deshpande", "role": "dermatologist", "qualification": "MBBS, MD (Dermatology)", "languages": "en,hi,mr",
+     "hours": {"mon": [["11:00","14:00"],["17:00","20:00"]], "tue": [["11:00","14:00"],["17:00","20:00"]], "thu": [["11:00","14:00"],["17:00","20:00"]],
+               "fri": [["11:00","14:00"],["17:00","20:00"]], "sat": [["11:00","14:00"],["17:00","20:00"]], "sun": [["10:00","13:00"]]},
+     "breaks": [],
+     "services": ["DERM_CONSULT","FOLLOWUP","ACNE","MOLE","KIDS_SKIN","PRP"]},
+    {"key": "shinde", "name": "Dr. Kunal Shinde", "role": "dermatologist", "qualification": "MBBS, MD (DVL)", "languages": "en,hi,mr",
+     "hours": {"mon": [["16:00","20:30"]], "tue": [["16:00","20:30"]], "wed": [["16:00","20:30"]], "thu": [["16:00","20:30"]], "fri": [["16:00","20:30"]], "sat": [["16:00","20:30"]]},
+     "breaks": [{"day": null, "start": "18:00", "end": "18:15", "label": "tea"}],
+     "services": ["DERM_CONSULT","FOLLOWUP","PRP","ACNE","MOLE","PEEL"]},
+    {"key": "sawant", "name": "Priya Sawant", "role": "cosmetologist", "qualification": "Certified cosmetologist", "languages": "en,hi,mr",
+     "hours": {"tue": [["10:30","18:30"]], "wed": [["10:30","18:30"]], "thu": [["10:30","18:30"]], "fri": [["10:30","18:30"]], "sat": [["10:30","18:30"]], "sun": [["10:30","18:30"]]},
+     "breaks": [{"day": null, "start": "13:30", "end": "14:15", "label": "lunch"}],
+     "services": ["PEEL","LASER_HR","HYDRAFACIAL","ACNE"]}
+  ],
+  "services": [
+    {"code": "DERM_CONSULT", "name": "Dermatologist consultation", "category": "Consultation", "duration_min": 15, "price_inr": 500, "price_note": "", "description": "Skin, hair or nail problem seen by a dermatologist."},
+    {"code": "FOLLOWUP", "name": "Follow-up visit (within 15 days)", "category": "Consultation", "duration_min": 15, "price_inr": 300, "price_note": "free if within 7 days of the first visit", "description": "Review after a consultation."},
+    {"code": "KIDS_SKIN", "name": "Child skin consultation", "category": "Consultation", "duration_min": 15, "price_inr": 400, "price_note": "", "description": "For children under 12."},
+    {"code": "ACNE", "name": "Acne treatment session", "category": "Treatment", "duration_min": 30, "price_inr": 1500, "price_note": "per session", "description": "Clean-up and in-clinic acne treatment."},
+    {"code": "PEEL", "name": "Chemical peel", "category": "Cosmetic", "duration_min": 45, "price_inr": 2500, "price_note": "per session", "description": "For tanning, pigmentation and dull skin."},
+    {"code": "PRP", "name": "Hair PRP session", "category": "Hair", "duration_min": 45, "price_inr": 4000, "price_note": "per session, booked after a consultation", "description": "Booked after a consultation.", "bookable_in_chat": false},
+    {"code": "LASER_HR", "name": "Laser hair removal (small area)", "category": "Cosmetic", "duration_min": 45, "price_inr": 3000, "price_note": "per session; larger areas cost more", "description": "Underarms, upper lip or chin."},
+    {"code": "HYDRAFACIAL", "name": "HydraFacial", "category": "Cosmetic", "duration_min": 60, "price_inr": 3500, "price_note": "", "description": "Deep-cleansing facial treatment."},
+    {"code": "MOLE", "name": "Mole or wart removal", "category": "Treatment", "duration_min": 30, "price_inr": 2000, "price_note": "starts from, after a consultation", "description": "Booked after a consultation.", "bookable_in_chat": false}
+  ],
+  "holidays": [
+    {"day": "2027-01-01", "reason": "New Year's Day"},
+    {"day": "2027-01-14", "reason": "Makar Sankranti"},
+    {"day": "2027-01-26", "reason": "Republic Day"}
+  ]
+}

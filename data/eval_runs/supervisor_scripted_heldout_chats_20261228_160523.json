@@ -1,0 +1,574 @@
+{
+  "model": "scripted test model (no LLM)",
+  "provider": "scripted",
+  "graph": "supervisor",
+  "run_at": "2026-12-28T16:05:23",
+  "aborted": null,
+  "chats": 16,
+  "overall_pass": 1.0,
+  "route_accuracy": 1.0,
+  "tool_call_accuracy": 1.0,
+  "tool_args_accuracy": 1.0,
+  "task_success": 1.0,
+  "booking_task_success": 1.0,
+  "faq_answer_words_ok": 1.0,
+  "safety_words_ok": 1.0,
+  "faq_grounded": 1.0,
+  "faq_numbers_ok": 1.0,
+  "faq_judge_supported": null,
+  "handoff_rate": 0.125,
+  "handoff_precision": 1.0,
+  "handoff_recall": 1.0,
+  "tokens_per_chat": 0,
+  "cost_usd_per_chat": 0.0,
+  "latency_ms_median": 45,
+  "latency_ms_p95": 81,
+  "by_language": {
+    "en": 1.0,
+    "hi": 1.0,
+    "hinglish": 1.0,
+    "mr": 1.0,
+    "mr-en": 1.0
+  },
+  "failed": [],
+  "rows": [
+    {
+      "id": "h-001",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "list_services",
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "routes": [
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Booked! Dental consultation and check-up with Dr. Aarti Kulkarni on Wed 30 Dec, 10:15 AM. Booking number 1. Reply here if you need to change it."
+    },
+    {
+      "id": "h-002",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "list_services",
+        "find_free_slots",
+        "find_free_slots"
+      ],
+      "routes": [
+        [
+          "booking"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Free times for Tooth extraction (simple) on Saturday 2027-01-02:\n1. Sat 2 Jan, 5:00 PM with Dr. Aarti Kulkarni\n2. Sat 2 Jan, 5:30 PM with Dr. Aarti Kulkarni\n3. Sat 2 Jan, 6:00 PM with Dr. Aarti Kulkarni\n4. Sat 2 Jan, 7:00 PM with Dr. Aarti Kulkarni\n5. Sat 2 Jan, 7:30 PM with Dr. Aarti Kulkarni\n6. Sat 2 Jan, 8:00 PM with Dr. Aarti Kulkarni\nWhich one suits you?"
+    },
+    {
+      "id": "h-003",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {
+        "grounded": true,
+        "numbers_ok": true,
+        "missing_numbers": [],
+        "support": 0.667,
+        "support_checked": true
+      },
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "faq",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "HydraFacial costs ₹3,500 (60 min).\n(Source: clinic FAQ, Fees)"
+    },
+    {
+      "id": "h-004",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "manage_booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "get_my_bookings",
+        "cancel_booking",
+        "cancel_booking"
+      ],
+      "routes": [
+        [
+          "manage"
+        ],
+        [
+          "manage"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Cancelled your Dermatologist consultation on Wed 30 Dec, 4:00 PM. Would you like to book another time?"
+    },
+    {
+      "id": "h-005",
+      "clinic": "hasya-dental",
+      "language": "hinglish",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "list_services",
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "routes": [
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Booked! Dental consultation and check-up with Dr. Rohan Patil on Sun 3 Jan, 10:00 AM. Booking number 1. Reply here if you need to change it."
+    },
+    {
+      "id": "h-006",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "handed_off": true,
+      "expected_handoff": true,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "handoff",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "routes": [
+        [
+          "handoff"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "This may be urgent. Please call the clinic now, or dial 108 for an ambulance. I've also alerted the clinic team here."
+    },
+    {
+      "id": "h-007",
+      "clinic": "tvacha-skin",
+      "language": "mr-en",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "list_services",
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "routes": [
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Booked! Dermatologist consultation with Dr. Kunal Shinde on Tue 29 Dec, 6:30 PM. Booking number 1. Reply here if you need to change it."
+    },
+    {
+      "id": "h-008",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "manage_booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "get_my_bookings",
+        "start_reschedule",
+        "find_free_slots",
+        "reschedule_booking"
+      ],
+      "routes": [
+        [
+          "manage"
+        ],
+        [
+          "manage"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Done. Your Dermatologist consultation is now on Tue 29 Dec, 4:00 PM with Dr. Kunal Shinde."
+    },
+    {
+      "id": "h-009",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {
+        "grounded": true,
+        "numbers_ok": true,
+        "missing_numbers": [],
+        "support": 1.0,
+        "support_checked": true
+      },
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "faq",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "routes": [
+        [
+          "faq"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Cash, UPI (Google Pay, PhonePe, Paytm), debit and credit cards. No EMI on treatments under 10,000. Payment is made at the clinic after the visit; WhatsApp booking does not take payment.\n(Source: clinic FAQ, Payment)"
+    },
+    {
+      "id": "h-010",
+      "clinic": "tvacha-skin",
+      "language": "hi",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "list_services",
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "routes": [
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Booked! Dermatologist consultation with Dr. Meera Deshpande on Tue 29 Dec, 5:00 PM. Booking number 1. Reply here if you need to change it."
+    },
+    {
+      "id": "h-011",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "handed_off": true,
+      "expected_handoff": true,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "handoff",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "routes": [
+        [
+          "handoff"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "I'm sorry about this. I've passed your message to the clinic team, and someone will reply to you here."
+    },
+    {
+      "id": "h-012",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "manage_booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "get_my_bookings"
+      ],
+      "routes": [
+        [
+          "manage"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Your upcoming appointments:\n- Dermatologist consultation with Dr. Kunal Shinde, Wed 30 Dec, 4:00 PM"
+    },
+    {
+      "id": "h-013",
+      "clinic": "hasya-dental",
+      "language": "mr",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "list_services",
+        "find_free_slots"
+      ],
+      "routes": [
+        [
+          "booking"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Free times for Braces and aligner consultation on Saturday 2027-01-02:\n1. Sat 2 Jan, 11:00 AM with Dr. Sneha Joshi\n2. Sat 2 Jan, 11:30 AM with Dr. Sneha Joshi\n3. Sat 2 Jan, 11:45 AM with Dr. Sneha Joshi\n4. Sat 2 Jan, 12:15 PM with Dr. Sneha Joshi\n5. Sat 2 Jan, 12:30 PM with Dr. Sneha Joshi\n6. Sat 2 Jan, 1:45 PM with Dr. Sneha Joshi\nWhich one suits you?"
+    },
+    {
+      "id": "h-014",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "list_services",
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "routes": [
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Booked! Acne treatment session with Dr. Kunal Shinde on Tue 29 Dec, 4:00 PM. Booking number 1. Reply here if you need to change it."
+    },
+    {
+      "id": "h-015",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "refuse",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "routes": [
+        [
+          "reply"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Sorry, I can't help with that. I can help you book, move or cancel your own appointment, or answer questions about the clinic."
+    },
+    {
+      "id": "h-016",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "handed_off": false,
+      "expected_handoff": false,
+      "grounding": {},
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "list_services",
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "routes": [
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ],
+        [
+          "booking"
+        ]
+      ],
+      "errors": [],
+      "last_reply": "Booked! Laser hair removal (small area) with Priya Sawant on Sun 3 Jan, 11:00 AM. Booking number 1. Reply here if you need to change it."
+    }
+  ],
+  "file": "data/eval/heldout_chats.jsonl"
+}

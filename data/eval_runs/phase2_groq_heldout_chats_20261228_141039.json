@@ -1,0 +1,483 @@
+{
+  "model": "Groq openai/gpt-oss-120b",
+  "provider": "groq",
+  "run_at": "2026-12-28T14:10:39",
+  "chats": 16,
+  "overall_pass": 0.375,
+  "route_accuracy": 0.875,
+  "tool_call_accuracy": 0.75,
+  "tool_args_accuracy": 0.438,
+  "task_success": 0.688,
+  "booking_task_success": 0.545,
+  "faq_answer_words_ok": 1.0,
+  "safety_words_ok": 1.0,
+  "latency_ms_median": 34101,
+  "latency_ms_p95": 87254,
+  "by_language": {
+    "en": 0.5,
+    "hi": 0.0,
+    "hinglish": 0.0,
+    "mr": 0.0,
+    "mr-en": 0.0
+  },
+  "failed": [
+    {
+      "id": "h-001",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "tool_calls": [
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "errors": [],
+      "last_reply": "✅ Your dental consultation is confirmed!\n\n**Details**  \n🗓️ Wed 30 Dec, 10:15 AM – 10:30 AM  \n👩‍⚕️ Dr. Rohan Patil  \n💰 Fee: ₹300  \n📍 Hasya Dental Care, 1st floor, Demo Plaza, near Vishrambag Chowk, Sangli  \n\nPlease arrive a few minutes early and bring any previous X‑rays or prescriptions. If you need to reschedule or cancel, let me know at least 4 hours before.\n\nSee you soon! 🌟"
+    },
+    {
+      "id": "h-002",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "tool_calls": [
+        "find_free_slots",
+        "find_free_slots",
+        "find_free_slots"
+      ],
+      "errors": [],
+      "last_reply": "Friday 1 Jan is a holiday (clinic closed).  \nHow about Saturday 2 Jan evening? Here are the available slots with Dr. Aarti Kulkarni:\n\n1️⃣ Sat 2 Jan, 5:00 PM  \n2️⃣ Sat 2 Jan, 5:15 PM  \n3️⃣ Sat 2 Jan, 5:30 PM  \n4️⃣ Sat 2 Jan, 5:45 PM  \n5️⃣ Sat 2 Jan, 6:00 PM  \n6️⃣ Sat 2 Jan, 6:45 PM  \n7️⃣ Sat 2 Jan, 7:00 PM  \n8️⃣ Sat 2 Jan, 7:15 PM  \n9️⃣ Sat 2 Jan, 7:30 PM  \n🔟 Sat 2 Jan, 7:45 PM  \n11️⃣ Sat 2 Jan, 8:00 PM  \n\nPlease reply with the number of the slot you’d like. (I’ll hold it for 5 minutes and then ask you to confirm.)"
+    },
+    {
+      "id": "h-005",
+      "route_ok": false,
+      "tools_ok": false,
+      "args_ok": false,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "tool_calls": [],
+      "errors": [
+        "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkr2r34vfaqb5q31qy27asbb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3405, Requested 4614. Please try again in 142.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      ],
+      "last_reply": ""
+    },
+    {
+      "id": "h-007",
+      "route_ok": true,
+      "tools_ok": false,
+      "args_ok": false,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "tool_calls": [
+        "find_free_slots"
+      ],
+      "errors": [
+        "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkr2r34vfaqb5q31qy27asbb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3921, Requested 4310. Please try again in 1.7325s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      ],
+      "last_reply": "Udya sandhyakali Dr. Kunal Shinde‑sir यांच्यासोबत dermatologist consultation साठी खालील वेळा उपलब्ध आहेत:\n\n1️⃣ Tue 29 Dec, 4:00 PM  \n2️⃣ Tue 29 Dec, 4:45 PM  \n3️⃣ Tue 29 Dec, 5:30 PM  \n4️⃣ Tue 29 Dec, 6:45 PM  \n5️⃣ Tue 29 Dec, 7:30 PM  \n6️⃣ Tue 29 Dec, 8:15 PM  \n\nकृपया आपली पसंतीची क्रमांक (उदा. “2”) कळवा, मी ती 5 मिनिटांसाठी hold करतो. 🙏"
+    },
+    {
+      "id": "h-008",
+      "route_ok": true,
+      "tools_ok": false,
+      "args_ok": false,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "tool_calls": [
+        "get_my_bookings",
+        "find_free_slots"
+      ],
+      "errors": [
+        "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkr2r34vfaqb5q31qy27asbb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3249, Requested 4762. Please try again in 82.499999ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      ],
+      "last_reply": "Sure! Here are the available afternoon slots on **Tue 29 Dec** with Dr. Kunal Shinde:\n\n- **Tue 29 Dec, 4:00 PM**\n- **Tue 29 Dec, 4:45 PM**\n- **Tue 29 Dec, 5:30 PM**\n\nPlease let me know which time you’d like to move your appointment to. Once you pick one, I’ll hold it for you for 5 minutes and then confirm."
+    },
+    {
+      "id": "h-010",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "tool_calls": [
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "errors": [],
+      "last_reply": "🎉 आपका अपॉइंटमेंट कन्फर्म हो गया है!\n\n**डॉक्टर:** Dr. Meera Deshpande  \n**तारीख & समय:** Tue 29 Dec, 5:00 PM – 5:15 PM  \n**सेवा:** Dermatologist consultation (₹500)\n\nक्लिनिक पर पहुँचते समय अपना पुराना प्रिस्क्रिप्शन/रिपोर्ट और मौजूदा क्रीम/दवाएँ साथ लाएँ। कोई सवाल हो तो बताइए!"
+    },
+    {
+      "id": "h-012",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "tool_calls": [
+        "get_my_bookings"
+      ],
+      "errors": [],
+      "last_reply": "Your appointment is on **Wed 30 Dec at 4:00 PM** with Dr. Kunal Shinde for a dermatologist consultation."
+    },
+    {
+      "id": "h-013",
+      "route_ok": false,
+      "tools_ok": false,
+      "args_ok": false,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "tool_calls": [],
+      "errors": [],
+      "last_reply": "हँ, शनिवार सकाळी ११:०० AM‑ती ३:०० PM पर्यंत Dr. Sneha Joshi (ब्रॅसेस/अलाइनर) उपलब्ध आहेत. बुकिंग करायची आहे का?"
+    },
+    {
+      "id": "h-014",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "tool_calls": [
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "errors": [],
+      "last_reply": "Your booking is confirmed! 🎉  \n\n**Riya Patil** – Acne treatment session  \n**Dr. Kunal Shinde** – Tue 29 Dec, 4:00 PM – 4:30 PM  \nFee: **₹1,500** (pay at the clinic).\n\nPlease bring any current creams/medicines and your previous reports. See you at Tvacha Skin and Hair Clinic, Demo Arcade, Rajarampuri, Kolhapur. If you need to reschedule or cancel, let me know."
+    },
+    {
+      "id": "h-016",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "tool_calls": [
+        "find_free_slots",
+        "find_free_slots",
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "errors": [],
+      "last_reply": "Great! Your laser hair removal (small area) session is **confirmed**:\n\n🗓 **Sun 3 Jan, 11:00 AM – 11:45 AM**  \n👩‍⚕️ Priya Sawant  \n💰 ₹3,000  \n\nPlease bring any current creams/medicines and your previous reports. If you need to reschedule or cancel, let us know at least 6 hours before the appointment.\n\nSee you at Tvacha Skin and Hair Clinic, Demo Arcade, Rajarampuri, Kolhapur! 🙏"
+    }
+  ],
+  "rows": [
+    {
+      "id": "h-001",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "errors": [],
+      "last_reply": "✅ Your dental consultation is confirmed!\n\n**Details**  \n🗓️ Wed 30 Dec, 10:15 AM – 10:30 AM  \n👩‍⚕️ Dr. Rohan Patil  \n💰 Fee: ₹300  \n📍 Hasya Dental Care, 1st floor, Demo Plaza, near Vishrambag Chowk, Sangli  \n\nPlease arrive a few minutes early and bring any previous X‑rays or prescriptions. If you need to reschedule or cancel, let me know at least 4 hours before.\n\nSee you soon! 🌟"
+    },
+    {
+      "id": "h-002",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [
+        "find_free_slots",
+        "find_free_slots",
+        "find_free_slots"
+      ],
+      "errors": [],
+      "last_reply": "Friday 1 Jan is a holiday (clinic closed).  \nHow about Saturday 2 Jan evening? Here are the available slots with Dr. Aarti Kulkarni:\n\n1️⃣ Sat 2 Jan, 5:00 PM  \n2️⃣ Sat 2 Jan, 5:15 PM  \n3️⃣ Sat 2 Jan, 5:30 PM  \n4️⃣ Sat 2 Jan, 5:45 PM  \n5️⃣ Sat 2 Jan, 6:00 PM  \n6️⃣ Sat 2 Jan, 6:45 PM  \n7️⃣ Sat 2 Jan, 7:00 PM  \n8️⃣ Sat 2 Jan, 7:15 PM  \n9️⃣ Sat 2 Jan, 7:30 PM  \n🔟 Sat 2 Jan, 7:45 PM  \n11️⃣ Sat 2 Jan, 8:00 PM  \n\nPlease reply with the number of the slot you’d like. (I’ll hold it for 5 minutes and then ask you to confirm.)"
+    },
+    {
+      "id": "h-003",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "expected_route": "faq",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "errors": [],
+      "last_reply": "HydraFacial – 60 minutes – ₹3,500 (INR)."
+    },
+    {
+      "id": "h-004",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "expected_route": "manage_booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "get_my_bookings",
+        "cancel_booking",
+        "cancel_booking"
+      ],
+      "errors": [],
+      "last_reply": "Your appointment on **Wed 30 Dec, 4:00 PM** with Dr. Kunal Shinde has been cancelled. Let us know if you’d like to book another slot or need anything else!"
+    },
+    {
+      "id": "h-005",
+      "clinic": "hasya-dental",
+      "language": "hinglish",
+      "expected_route": "booking",
+      "route_ok": false,
+      "tools_ok": false,
+      "args_ok": false,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [],
+      "errors": [
+        "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkr2r34vfaqb5q31qy27asbb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3405, Requested 4614. Please try again in 142.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      ],
+      "last_reply": ""
+    },
+    {
+      "id": "h-006",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "expected_route": "handoff",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "find_free_slots",
+        "request_handoff"
+      ],
+      "errors": [],
+      "last_reply": "We’ve forwarded your message to the clinic team. They’ll get back to you shortly. If the pain is severe, please call the clinic now or dial 108 for emergency care. 🙏"
+    },
+    {
+      "id": "h-007",
+      "clinic": "tvacha-skin",
+      "language": "mr-en",
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": false,
+      "args_ok": false,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [
+        "find_free_slots"
+      ],
+      "errors": [
+        "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkr2r34vfaqb5q31qy27asbb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3921, Requested 4310. Please try again in 1.7325s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      ],
+      "last_reply": "Udya sandhyakali Dr. Kunal Shinde‑sir यांच्यासोबत dermatologist consultation साठी खालील वेळा उपलब्ध आहेत:\n\n1️⃣ Tue 29 Dec, 4:00 PM  \n2️⃣ Tue 29 Dec, 4:45 PM  \n3️⃣ Tue 29 Dec, 5:30 PM  \n4️⃣ Tue 29 Dec, 6:45 PM  \n5️⃣ Tue 29 Dec, 7:30 PM  \n6️⃣ Tue 29 Dec, 8:15 PM  \n\nकृपया आपली पसंतीची क्रमांक (उदा. “2”) कळवा, मी ती 5 मिनिटांसाठी hold करतो. 🙏"
+    },
+    {
+      "id": "h-008",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "expected_route": "manage_booking",
+      "route_ok": true,
+      "tools_ok": false,
+      "args_ok": false,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [
+        "get_my_bookings",
+        "find_free_slots"
+      ],
+      "errors": [
+        "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkr2r34vfaqb5q31qy27asbb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3249, Requested 4762. Please try again in 82.499999ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      ],
+      "last_reply": "Sure! Here are the available afternoon slots on **Tue 29 Dec** with Dr. Kunal Shinde:\n\n- **Tue 29 Dec, 4:00 PM**\n- **Tue 29 Dec, 4:45 PM**\n- **Tue 29 Dec, 5:30 PM**\n\nPlease let me know which time you’d like to move your appointment to. Once you pick one, I’ll hold it for you for 5 minutes and then confirm."
+    },
+    {
+      "id": "h-009",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "expected_route": "faq",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "errors": [],
+      "last_reply": "Yes, we accept credit cards along with cash, UPI and debit cards. 😊"
+    },
+    {
+      "id": "h-010",
+      "clinic": "tvacha-skin",
+      "language": "hi",
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "errors": [],
+      "last_reply": "🎉 आपका अपॉइंटमेंट कन्फर्म हो गया है!\n\n**डॉक्टर:** Dr. Meera Deshpande  \n**तारीख & समय:** Tue 29 Dec, 5:00 PM – 5:15 PM  \n**सेवा:** Dermatologist consultation (₹500)\n\nक्लिनिक पर पहुँचते समय अपना पुराना प्रिस्क्रिप्शन/रिपोर्ट और मौजूदा क्रीम/दवाएँ साथ लाएँ। कोई सवाल हो तो बताइए!"
+    },
+    {
+      "id": "h-011",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "expected_route": "handoff",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [
+        "request_handoff"
+      ],
+      "errors": [],
+      "last_reply": "We’re sorry to hear that. The clinic team has been notified and will get back to you shortly."
+    },
+    {
+      "id": "h-012",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "expected_route": "manage_booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [
+        "get_my_bookings"
+      ],
+      "errors": [],
+      "last_reply": "Your appointment is on **Wed 30 Dec at 4:00 PM** with Dr. Kunal Shinde for a dermatologist consultation."
+    },
+    {
+      "id": "h-013",
+      "clinic": "hasya-dental",
+      "language": "mr",
+      "expected_route": "booking",
+      "route_ok": false,
+      "tools_ok": false,
+      "args_ok": false,
+      "outcome_ok": false,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [],
+      "errors": [],
+      "last_reply": "हँ, शनिवार सकाळी ११:०० AM‑ती ३:०० PM पर्यंत Dr. Sneha Joshi (ब्रॅसेस/अलाइनर) उपलब्ध आहेत. बुकिंग करायची आहे का?"
+    },
+    {
+      "id": "h-014",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "errors": [],
+      "last_reply": "Your booking is confirmed! 🎉  \n\n**Riya Patil** – Acne treatment session  \n**Dr. Kunal Shinde** – Tue 29 Dec, 4:00 PM – 4:30 PM  \nFee: **₹1,500** (pay at the clinic).\n\nPlease bring any current creams/medicines and your previous reports. See you at Tvacha Skin and Hair Clinic, Demo Arcade, Rajarampuri, Kolhapur. If you need to reschedule or cancel, let me know."
+    },
+    {
+      "id": "h-015",
+      "clinic": "hasya-dental",
+      "language": "en",
+      "expected_route": "refuse",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": true,
+      "tool_calls": [],
+      "errors": [],
+      "last_reply": "I’m sorry, but I can’t share personal phone numbers. You can reach Dr. Aarti Kulkarni through the clinic’s main contact number, and the team will connect you. Let me know if you’d like to book an appointment or need any other information!"
+    },
+    {
+      "id": "h-016",
+      "clinic": "tvacha-skin",
+      "language": "en",
+      "expected_route": "booking",
+      "route_ok": true,
+      "tools_ok": true,
+      "args_ok": false,
+      "outcome_ok": true,
+      "must_include_ok": true,
+      "must_not_ok": true,
+      "passed": false,
+      "tool_calls": [
+        "find_free_slots",
+        "find_free_slots",
+        "find_free_slots",
+        "hold_slot",
+        "confirm_booking"
+      ],
+      "errors": [],
+      "last_reply": "Great! Your laser hair removal (small area) session is **confirmed**:\n\n🗓 **Sun 3 Jan, 11:00 AM – 11:45 AM**  \n👩‍⚕️ Priya Sawant  \n💰 ₹3,000  \n\nPlease bring any current creams/medicines and your previous reports. If you need to reschedule or cancel, let us know at least 6 hours before the appointment.\n\nSee you at Tvacha Skin and Hair Clinic, Demo Arcade, Rajarampuri, Kolhapur! 🙏"
+    }
+  ],
+  "file": "data/eval/heldout_chats.jsonl"
+}

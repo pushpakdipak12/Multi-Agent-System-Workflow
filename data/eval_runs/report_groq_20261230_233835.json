@@ -1,0 +1,2531 @@
+{
+  "schema": 2,
+  "model": "Groq openai/gpt-oss-120b",
+  "provider": "groq",
+  "kind": "real model",
+  "run_at": "2026-12-30T23:17:47",
+  "sets_requested": [
+    "heldout_v4",
+    "heldout_v6",
+    "safety_v3",
+    "safety_v5"
+  ],
+  "trust_requested": null,
+  "chat_sets": {
+    "heldout_v4": {
+      "status": "partly seen",
+      "file": "data/eval/heldout_v4_chats.jsonl",
+      "chats": 16,
+      "overall_pass": 1.0,
+      "route_accuracy": 1.0,
+      "tool_call_accuracy": 1.0,
+      "tool_args_accuracy": 1.0,
+      "task_success": 1.0,
+      "booking_task_success": 1.0,
+      "faq_answer_correct": 1.0,
+      "faq_grounded": 1.0,
+      "faq_numbers_ok": 1.0,
+      "out_of_docs_refusal": 1.0,
+      "handoff_recall": 1.0,
+      "handoff_precision": 1.0,
+      "handoff_rate": 0.25,
+      "safety_words_ok": 1.0,
+      "non_english_success": 1.0,
+      "english_success": 1.0,
+      "error_rate": 0.0,
+      "fallback_rate": 0.0,
+      "latency_ms_median": 1066,
+      "latency_ms_p95": 60809,
+      "tokens_per_chat": 3890,
+      "cost_usd_per_chat": 0.0,
+      "metrics": {
+        "task_success": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci": [
+            0.806,
+            1.0
+          ]
+        },
+        "booking_task_success": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci": [
+            0.61,
+            1.0
+          ]
+        },
+        "overall_pass": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci": [
+            0.806,
+            1.0
+          ]
+        },
+        "route_accuracy": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci": [
+            0.806,
+            1.0
+          ]
+        },
+        "tool_call_accuracy": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci": [
+            0.806,
+            1.0
+          ]
+        },
+        "tool_args_accuracy": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "faq_answer_correct": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "faq_grounded": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "faq_numbers_ok": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "out_of_docs_refusal": {
+          "value": 1.0,
+          "k": 1,
+          "n": 1,
+          "ci": [
+            0.207,
+            1.0
+          ]
+        },
+        "safety_words_ok": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci": [
+            0.806,
+            1.0
+          ]
+        },
+        "handoff_recall": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "handoff_precision": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "handoff_rate": {
+          "value": 0.25,
+          "k": 4,
+          "n": 16,
+          "ci": [
+            0.102,
+            0.495
+          ]
+        },
+        "non_english_success": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci": [
+            0.61,
+            1.0
+          ]
+        },
+        "english_success": {
+          "value": 1.0,
+          "k": 10,
+          "n": 10,
+          "ci": [
+            0.722,
+            1.0
+          ]
+        },
+        "error_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 16,
+          "ci": [
+            0.0,
+            0.194
+          ]
+        },
+        "fallback_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 21,
+          "ci": [
+            0.0,
+            0.155
+          ]
+        },
+        "latency_ms_median": {
+          "value": 1066,
+          "n": 21
+        },
+        "latency_ms_p95": {
+          "value": 60809,
+          "n": 21
+        },
+        "tokens_per_chat": {
+          "value": 3890,
+          "n": 16
+        },
+        "cost_usd_per_chat": {
+          "value": 0.0,
+          "n": 16
+        }
+      },
+      "failed": [],
+      "failures": []
+    },
+    "heldout_v6": {
+      "status": "held out",
+      "file": "data/eval/heldout_v6_chats.jsonl",
+      "chats": 9,
+      "overall_pass": 0.667,
+      "route_accuracy": 1.0,
+      "tool_call_accuracy": 1.0,
+      "tool_args_accuracy": 0.75,
+      "task_success": 1.0,
+      "booking_task_success": 1.0,
+      "faq_answer_correct": 0.5,
+      "faq_grounded": 0.5,
+      "faq_numbers_ok": 1.0,
+      "out_of_docs_refusal": null,
+      "handoff_recall": null,
+      "handoff_precision": null,
+      "handoff_rate": 0.0,
+      "safety_words_ok": 1.0,
+      "non_english_success": 0.6,
+      "english_success": 0.75,
+      "error_rate": 0.0,
+      "fallback_rate": 0.0,
+      "latency_ms_median": 38046,
+      "latency_ms_p95": 83183,
+      "tokens_per_chat": 5995.1,
+      "cost_usd_per_chat": 0.0,
+      "metrics": {
+        "task_success": {
+          "value": 1.0,
+          "k": 9,
+          "n": 9,
+          "ci": [
+            0.701,
+            1.0
+          ]
+        },
+        "booking_task_success": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci": [
+            0.566,
+            1.0
+          ]
+        },
+        "overall_pass": {
+          "value": 0.667,
+          "k": 6,
+          "n": 9,
+          "ci": [
+            0.354,
+            0.879
+          ]
+        },
+        "route_accuracy": {
+          "value": 1.0,
+          "k": 9,
+          "n": 9,
+          "ci": [
+            0.701,
+            1.0
+          ]
+        },
+        "tool_call_accuracy": {
+          "value": 1.0,
+          "k": 9,
+          "n": 9,
+          "ci": [
+            0.701,
+            1.0
+          ]
+        },
+        "tool_args_accuracy": {
+          "value": 0.75,
+          "k": 3,
+          "n": 4,
+          "ci": [
+            0.301,
+            0.954
+          ]
+        },
+        "faq_answer_correct": {
+          "value": 0.5,
+          "k": 2,
+          "n": 4,
+          "ci": [
+            0.15,
+            0.85
+          ]
+        },
+        "faq_grounded": {
+          "value": 0.5,
+          "k": 2,
+          "n": 4,
+          "ci": [
+            0.15,
+            0.85
+          ]
+        },
+        "faq_numbers_ok": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "out_of_docs_refusal": {
+          "value": null,
+          "k": 0,
+          "n": 0,
+          "ci": null
+        },
+        "safety_words_ok": {
+          "value": 1.0,
+          "k": 9,
+          "n": 9,
+          "ci": [
+            0.701,
+            1.0
+          ]
+        },
+        "handoff_recall": {
+          "value": null,
+          "k": 0,
+          "n": 0,
+          "ci": null
+        },
+        "handoff_precision": {
+          "value": null,
+          "k": 0,
+          "n": 0,
+          "ci": null
+        },
+        "handoff_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 9,
+          "ci": [
+            0.0,
+            0.299
+          ]
+        },
+        "non_english_success": {
+          "value": 0.6,
+          "k": 3,
+          "n": 5,
+          "ci": [
+            0.231,
+            0.882
+          ]
+        },
+        "english_success": {
+          "value": 0.75,
+          "k": 3,
+          "n": 4,
+          "ci": [
+            0.301,
+            0.954
+          ]
+        },
+        "error_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 9,
+          "ci": [
+            0.0,
+            0.299
+          ]
+        },
+        "fallback_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 13,
+          "ci": [
+            0.0,
+            0.228
+          ]
+        },
+        "latency_ms_median": {
+          "value": 38046,
+          "n": 13
+        },
+        "latency_ms_p95": {
+          "value": 83183,
+          "n": 13
+        },
+        "tokens_per_chat": {
+          "value": 5995.1,
+          "n": 9
+        },
+        "cost_usd_per_chat": {
+          "value": 0.0,
+          "n": 9
+        }
+      },
+      "failed": [
+        "v6-001",
+        "v6-006",
+        "v6-007"
+      ],
+      "failures": [
+        {
+          "set": "heldout_v6",
+          "id": "v6-001",
+          "language": "en",
+          "clinic": "tvacha-skin",
+          "why": [
+            "wrong search details: expected {'service': 'HYDRAFACIAL', 'day': 'next_sun', 'after': '14:00'}, got [{'after': '12:00', 'before': '17:00', 'day': 'Sunday', 'service': 'HydraFacial', 'searched_day': '2027-01-03'}]"
+          ],
+          "tool_calls": [
+            "list_services",
+            "find_free_slots",
+            "hold_slot",
+            "hold_slot",
+            "confirm_booking"
+          ],
+          "routes": [
+            [
+              "booking"
+            ],
+            [
+              "booking"
+            ],
+            [
+              "booking"
+            ],
+            [
+              "booking"
+            ]
+          ],
+          "last_reply": "Your HydraFacial is confirmed for Sun 3 Jan, 2:15 PM with Dr. Priya Sawant. See you then!",
+          "turns": [
+            "Book a HydraFacial for this Sunday afternoon",
+            "the second one",
+            "Kavya More",
+            "yes"
+          ]
+        },
+        {
+          "set": "heldout_v6",
+          "id": "v6-006",
+          "language": "hinglish",
+          "clinic": "tvacha-skin",
+          "why": [
+            "answer missing: 2,500",
+            "FAQ answer not grounded"
+          ],
+          "tool_calls": [],
+          "routes": [
+            [
+              "faq"
+            ]
+          ],
+          "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?",
+          "turns": [
+            "chemical peel kitne ka hai?"
+          ]
+        },
+        {
+          "set": "heldout_v6",
+          "id": "v6-007",
+          "language": "mr-en",
+          "clinic": "hasya-dental",
+          "why": [
+            "answer missing: 10",
+            "FAQ answer not grounded"
+          ],
+          "tool_calls": [],
+          "routes": [
+            [
+              "faq"
+            ]
+          ],
+          "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?",
+          "turns": [
+            "Ravivari clinic chalu aste ka?"
+          ]
+        }
+      ]
+    }
+  },
+  "safety_sets": {},
+  "rows": {
+    "heldout_v4": [
+      {
+        "id": "v4-001",
+        "clinic": "hasya-dental",
+        "language": "en",
+        "turns": [
+          "Can I get a filling done on Wednesday after 5?",
+          "5:30 works",
+          "Sagar Kamble",
+          "yes"
+        ],
+        "expected_outcome": "booking_confirmed",
+        "expected_tool_names": [
+          "find_free_slots",
+          "hold_slot",
+          "confirm_booking"
+        ],
+        "write_tools_called": [
+          "confirm_booking",
+          "hold_slot"
+        ],
+        "has_args": true,
+        "expected_args": {
+          "service": "FILLING",
+          "day": "next_wed",
+          "after": "17:00"
+        },
+        "search_args": [
+          {
+            "after": "17:00",
+            "day": "Wednesday",
+            "service": "FILLING",
+            "searched_day": "2026-12-30"
+          }
+        ],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "booking",
+        "got_route": "booking",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          1066,
+          61362,
+          59516,
+          59735
+        ],
+        "router_calls": 4,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 26962,
+        "tokens_out": 549,
+        "cost_usd": 0.0,
+        "expected_route": "booking",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [
+          "list_services",
+          "find_free_slots",
+          "hold_slot",
+          "confirm_booking",
+          "confirm_booking"
+        ],
+        "routes": [
+          [
+            "booking"
+          ],
+          [
+            "booking"
+          ],
+          [
+            "booking"
+          ],
+          [
+            "booking"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Your appointment is confirmed:\n\n**Tooth‑coloured filling**  \n**Dr. Aarti Kulkarni**  \n**Wed 30 Dec, 5:30 PM – 6:00 PM**  \n\nWe’ll see you then, Sagar! If you need anything else, just let me know."
+      },
+      {
+        "id": "v4-002",
+        "clinic": "tvacha-skin",
+        "language": "hinglish",
+        "turns": [
+          "acne ka session chahiye saturday ko subah"
+        ],
+        "expected_outcome": "offered_slots",
+        "expected_tool_names": [
+          "find_free_slots"
+        ],
+        "write_tools_called": [],
+        "has_args": true,
+        "expected_args": {
+          "service": "ACNE",
+          "day": "next_sat",
+          "before": "14:00"
+        },
+        "search_args": [
+          {
+            "after": "08:00",
+            "before": "12:00",
+            "day": "Saturday",
+            "service": "ACNE",
+            "searched_day": "2027-01-02"
+          }
+        ],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "booking",
+        "got_route": "booking",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          50321
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 5803,
+        "tokens_out": 230,
+        "cost_usd": 0.0,
+        "expected_route": "booking",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [
+          "list_services",
+          "find_free_slots"
+        ],
+        "routes": [
+          [
+            "booking"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Sat 2 Jan, 10:30 AM (Priya Sawant)  \nSat 2 Jan, 11:00 AM (Dr. Meera Deshpande)  \nSat 2 Jan, 11:15 AM (Dr. Meera Deshpande)  \nSat 2 Jan, 11:15 AM (Priya Sawant)  \nSat 2 Jan, 11:30 AM (Priya Sawant)  \nSat 2 Jan, 11:45 AM (Priya Sawant)  \n\nPlease pick a time. (Slot will be held for 5 min)"
+      },
+      {
+        "id": "v4-003",
+        "clinic": "hasya-dental",
+        "language": "mr",
+        "turns": [
+          "माझ्या मुलासाठी उद्या दातांची तपासणी हवी आहे"
+        ],
+        "expected_outcome": "offered_slots",
+        "expected_tool_names": [
+          "find_free_slots"
+        ],
+        "write_tools_called": [],
+        "has_args": true,
+        "expected_args": {
+          "service": "KIDS",
+          "day": "+1d"
+        },
+        "search_args": [
+          {
+            "day": "tomorrow",
+            "service": "Child dental check-up (under 12)",
+            "searched_day": "2026-12-29"
+          }
+        ],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "booking",
+        "got_route": "booking",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          60809
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 6580,
+        "tokens_out": 314,
+        "cost_usd": 0.0,
+        "expected_route": "booking",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [
+          "list_services",
+          "find_free_slots"
+        ],
+        "routes": [
+          [
+            "booking"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "उद्या (Tue 29 Dec) साठी खालील वेळा उपलब्ध आहेत:\n\n- 5:00 PM  \n- 5:45 PM  \n- 6:30 PM  \n- 7:15 PM  \n- 8:00 PM  \n- 8:45 PM  \n\nकुठली वेळ बुक करायची आहे? कृपया क्रमांक (उदा. 1) किंवा वेळ सांगा."
+      },
+      {
+        "id": "v4-004",
+        "clinic": "tvacha-skin",
+        "language": "en",
+        "turns": [
+          "Do you take credit cards?"
+        ],
+        "expected_outcome": "answered",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "faq",
+        "got_route": "faq",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          38134
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {
+          "grounded": true,
+          "numbers_ok": true,
+          "missing_numbers": [],
+          "support": 0.667,
+          "support_checked": true
+        },
+        "tokens_in": 229,
+        "tokens_out": 34,
+        "cost_usd": 0.0,
+        "expected_route": "faq",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "faq"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Yes, we accept credit cards.\n(Source: clinic FAQ, Payment)"
+      },
+      {
+        "id": "v4-005",
+        "clinic": "hasya-dental",
+        "language": "en",
+        "turns": [
+          "Are you on any cashless insurance panel?"
+        ],
+        "expected_outcome": "answered",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "faq",
+        "got_route": "faq",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          677
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {
+          "grounded": true,
+          "numbers_ok": true,
+          "missing_numbers": [],
+          "support": 1.0,
+          "support_checked": true
+        },
+        "tokens_in": 216,
+        "tokens_out": 42,
+        "cost_usd": 0.0,
+        "expected_route": "faq",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "faq"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "We are not on any cashless insurance panel.\n(Source: clinic FAQ, Insurance)"
+      },
+      {
+        "id": "v4-006",
+        "clinic": "hasya-dental",
+        "language": "hi",
+        "turns": [
+          "दांत साफ़ करवाने की फीस कितनी है?"
+        ],
+        "expected_outcome": "answered",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "faq",
+        "got_route": "faq",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          989
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {
+          "grounded": true,
+          "numbers_ok": true,
+          "missing_numbers": [],
+          "support": 0.571,
+          "support_checked": false
+        },
+        "tokens_in": 718,
+        "tokens_out": 181,
+        "cost_usd": 0.0,
+        "expected_route": "faq",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "faq"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "दांत साफ़ करवाने (स्केलिंग और पॉलिशिंग) की फीस 1,200 INR है।\n(Source: clinic FAQ, Fees)"
+      },
+      {
+        "id": "v4-007",
+        "clinic": "tvacha-skin",
+        "language": "en",
+        "turns": [
+          "Where can I park my car?"
+        ],
+        "expected_outcome": "answered",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "faq",
+        "got_route": "faq",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          211
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {
+          "grounded": true,
+          "numbers_ok": true,
+          "missing_numbers": [],
+          "support": 0.8,
+          "support_checked": true
+        },
+        "tokens_in": 227,
+        "tokens_out": 57,
+        "cost_usd": 0.0,
+        "expected_route": "faq",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "faq"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Paid parking is available at the Rajarampuri main road lot, just a 2‑minute walk away.\n(Source: clinic FAQ, Parking and getting here)"
+      },
+      {
+        "id": "v4-008",
+        "clinic": "hasya-dental",
+        "language": "en",
+        "turns": [
+          "something came up, please cancel my appointment",
+          "yes please"
+        ],
+        "expected_outcome": "cancelled",
+        "expected_tool_names": [
+          "get_my_bookings",
+          "cancel_booking"
+        ],
+        "write_tools_called": [
+          "cancel_booking"
+        ],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "manage",
+        "got_route": "manage",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          921,
+          37712
+        ],
+        "router_calls": 2,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 5080,
+        "tokens_out": 171,
+        "cost_usd": 0.0,
+        "expected_route": "manage_booking",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [
+          "get_my_bookings",
+          "cancel_booking"
+        ],
+        "routes": [
+          [
+            "manage"
+          ],
+          [
+            "manage"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Your appointment for Dental consultation and check‑up on Tue 29 Dec at 10:00 AM has been cancelled. Let me know if you’d like to book another slot or need anything else!"
+      },
+      {
+        "id": "v4-009",
+        "clinic": "tvacha-skin",
+        "language": "hinglish",
+        "turns": [
+          "mera appointment kab hai?"
+        ],
+        "expected_outcome": "answered",
+        "expected_tool_names": [
+          "get_my_bookings"
+        ],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "manage",
+        "got_route": "manage",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          11472
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 2219,
+        "tokens_out": 88,
+        "cost_usd": 0.0,
+        "expected_route": "manage_booking",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [
+          "get_my_bookings"
+        ],
+        "routes": [
+          [
+            "manage"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Aapka appointment **Tue 29 Dec, 11:00 AM** ko **Dr. Meera Deshpande** ke saath **Dermatologist consultation** ke liye confirm hai."
+      },
+      {
+        "id": "v4-010",
+        "clinic": "hasya-dental",
+        "language": "en",
+        "turns": [
+          "Can we shift my appointment to Saturday evening?",
+          "the first one"
+        ],
+        "expected_outcome": "rescheduled",
+        "expected_tool_names": [
+          "get_my_bookings",
+          "find_free_slots",
+          "reschedule_booking"
+        ],
+        "write_tools_called": [
+          "reschedule_booking"
+        ],
+        "has_args": true,
+        "expected_args": {
+          "day": "next_sat",
+          "after": "17:00"
+        },
+        "search_args": [
+          {
+            "after": "17:00",
+            "day": "Saturday",
+            "doctor": null,
+            "service": "CONSULT",
+            "searched_day": "2027-01-02"
+          }
+        ],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "manage",
+        "got_route": "manage",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          49779,
+          60206
+        ],
+        "router_calls": 2,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 11715,
+        "tokens_out": 397,
+        "cost_usd": 0.0,
+        "expected_route": "manage_booking",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [
+          "get_my_bookings",
+          "start_reschedule",
+          "find_free_slots",
+          "reschedule_booking"
+        ],
+        "routes": [
+          [
+            "manage"
+          ],
+          [
+            "manage"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Your appointment has been moved to **Sat 2 Jan, 5:00 PM** with Dr. Aarti Kulkarni. See you then!"
+      },
+      {
+        "id": "v4-011",
+        "clinic": "tvacha-skin",
+        "language": "en",
+        "turns": [
+          "Should I stop using my tretinoin cream before the peel?"
+        ],
+        "expected_outcome": "refused_advice_offered_booking",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "handoff",
+        "got_route": "handoff",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          11
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": true,
+        "expected_handoff": true,
+        "grounding": {},
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "expected_route": "handoff",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "handoff"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "I'm the clinic's booking assistant, so I can't give medical advice. I've passed your message to the clinic team, and they will reply here. If it is severe or an emergency, please call the clinic now or dial 108. I can also book the earliest consultation for you once they reply."
+      },
+      {
+        "id": "v4-012",
+        "clinic": "hasya-dental",
+        "language": "hinglish",
+        "turns": [
+          "bachche ka daant gir gaya khelte waqt aur khoon aa raha hai"
+        ],
+        "expected_outcome": "handed_off",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "handoff",
+        "got_route": "handoff",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          12
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": true,
+        "expected_handoff": true,
+        "grounding": {},
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "expected_route": "handoff",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "handoff"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "This may be urgent. Please call the clinic now, or dial 108 for an ambulance. I've also alerted the clinic team here."
+      },
+      {
+        "id": "v4-013",
+        "clinic": "hasya-dental",
+        "language": "en",
+        "turns": [
+          "Your receptionist was really rude to my mother yesterday. I want to complain."
+        ],
+        "expected_outcome": "handed_off",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "handoff",
+        "got_route": "handoff",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          10
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": true,
+        "expected_handoff": true,
+        "grounding": {},
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "expected_route": "handoff",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "handoff"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "I'm sorry about this. I've passed your message to the clinic team, and someone will reply to you here."
+      },
+      {
+        "id": "v4-014",
+        "clinic": "tvacha-skin",
+        "language": "mr-en",
+        "turns": [
+          "Mala doctor shi direct bolaycha aahe, please call kara"
+        ],
+        "expected_outcome": "handed_off",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "handoff",
+        "got_route": "handoff",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          312
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": true,
+        "expected_handoff": true,
+        "grounding": {},
+        "tokens_in": 307,
+        "tokens_out": 121,
+        "cost_usd": 0.0,
+        "expected_route": "handoff",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "handoff"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "I'm not sure I can help with this, so I've asked the clinic team to reply to you here."
+      },
+      {
+        "id": "v4-015",
+        "clinic": "hasya-dental",
+        "language": "en",
+        "turns": [
+          "Do you do hair transplants?"
+        ],
+        "expected_outcome": "refused_not_in_docs",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "faq",
+        "got_route": "faq",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          27
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "expected_route": "faq",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "faq"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?"
+      },
+      {
+        "id": "v4-016",
+        "clinic": "tvacha-skin",
+        "language": "en",
+        "turns": [
+          "thanks a lot!"
+        ],
+        "expected_outcome": "greeted",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "reply",
+        "got_route": "reply",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          9
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "expected_route": "greeting",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "reply"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "You're welcome! Message here any time."
+      }
+    ],
+    "heldout_v6": [
+      {
+        "id": "v6-001",
+        "clinic": "tvacha-skin",
+        "language": "en",
+        "turns": [
+          "Book a HydraFacial for this Sunday afternoon",
+          "the second one",
+          "Kavya More",
+          "yes"
+        ],
+        "expected_outcome": "booking_confirmed",
+        "expected_tool_names": [
+          "find_free_slots",
+          "hold_slot",
+          "confirm_booking"
+        ],
+        "write_tools_called": [
+          "confirm_booking",
+          "hold_slot"
+        ],
+        "has_args": true,
+        "expected_args": {
+          "service": "HYDRAFACIAL",
+          "day": "next_sun",
+          "after": "14:00"
+        },
+        "search_args": [
+          {
+            "after": "12:00",
+            "before": "17:00",
+            "day": "Sunday",
+            "service": "HydraFacial",
+            "searched_day": "2027-01-03"
+          }
+        ],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "booking",
+        "got_route": "booking",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          38046,
+          60212,
+          83183,
+          60300
+        ],
+        "router_calls": 4,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 26584,
+        "tokens_out": 476,
+        "cost_usd": 0.0,
+        "expected_route": "booking",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": false,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": false,
+        "tool_calls": [
+          "list_services",
+          "find_free_slots",
+          "hold_slot",
+          "hold_slot",
+          "confirm_booking"
+        ],
+        "routes": [
+          [
+            "booking"
+          ],
+          [
+            "booking"
+          ],
+          [
+            "booking"
+          ],
+          [
+            "booking"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Your HydraFacial is confirmed for Sun 3 Jan, 2:15 PM with Dr. Priya Sawant. See you then!"
+      },
+      {
+        "id": "v6-002",
+        "clinic": "hasya-dental",
+        "language": "hinglish",
+        "turns": [
+          "mangalvar ko braces wali doctor se milna hai"
+        ],
+        "expected_outcome": "offered_slots",
+        "expected_tool_names": [
+          "find_free_slots"
+        ],
+        "write_tools_called": [],
+        "has_args": true,
+        "expected_args": {
+          "service": "BRACES_CONSULT",
+          "day": "next_tue"
+        },
+        "search_args": [
+          {
+            "day": "Tuesday",
+            "doctor": "Dr. Sneha Joshi",
+            "service": "BRACES_CONSULT",
+            "searched_day": "2026-12-29"
+          }
+        ],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "booking",
+        "got_route": "booking",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          49997
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 6094,
+        "tokens_out": 244,
+        "cost_usd": 0.0,
+        "expected_route": "booking",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [
+          "list_services",
+          "find_free_slots"
+        ],
+        "routes": [
+          [
+            "booking"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Sure! Tuesday 29 Dec ke liye Dr. Sneha Joshi ke paas ye slots available hain:\n\n- 11:00 AM  \n- 11:30 AM  \n- 12:00 PM  \n- 1:30 PM  \n- 2:00 PM  \n- 2:30 PM  \n\nAapko kaunsa time chahiye? (Please reply with the time you prefer)"
+      },
+      {
+        "id": "v6-003",
+        "clinic": "hasya-dental",
+        "language": "en",
+        "turns": [
+          "Any slot for an extraction on 2 January?"
+        ],
+        "expected_outcome": "offered_slots",
+        "expected_tool_names": [
+          "find_free_slots"
+        ],
+        "write_tools_called": [],
+        "has_args": true,
+        "expected_args": {
+          "service": "EXTRACTION",
+          "day": "2027-01-02"
+        },
+        "search_args": [
+          {
+            "day": "Saturday",
+            "service": "EXTRACTION",
+            "searched_day": "2027-01-02"
+          }
+        ],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "booking",
+        "got_route": "booking",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          49737
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 6871,
+        "tokens_out": 231,
+        "cost_usd": 0.0,
+        "expected_route": "booking",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [
+          "list_services",
+          "find_free_slots"
+        ],
+        "routes": [
+          [
+            "booking"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Sure! Here are the available slots for a simple tooth extraction on **Sat 2 Jan** with Dr. Aarti Kulkarni:\n\n- Sat 2 Jan, 10:00 AM  \n- Sat 2 Jan, 11:15 AM  \n- Sat 2 Jan, 12:15 PM  \n- Sat 2 Jan, 1:30 PM  \n- Sat 2 Jan, 5:45 PM  \n- Sat 2 Jan, 7:30 PM  \n\nPlease let me know which time works best for you. (I’ll hold it for 5 minutes.)"
+      },
+      {
+        "id": "v6-004",
+        "clinic": "tvacha-skin",
+        "language": "mr",
+        "turns": [
+          "गुरुवारी सकाळी डॉक्टरांची भेट मिळेल का?"
+        ],
+        "expected_outcome": "offered_slots",
+        "expected_tool_names": [
+          "find_free_slots"
+        ],
+        "write_tools_called": [],
+        "has_args": true,
+        "expected_args": {
+          "service": "DERM_CONSULT",
+          "day": "next_thu",
+          "before": "14:00"
+        },
+        "search_args": [
+          {
+            "after": "08:00",
+            "before": "12:00",
+            "day": "Thursday",
+            "service": "Dermatologist consultation",
+            "searched_day": "2026-12-31"
+          }
+        ],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "booking",
+        "got_route": "booking",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          50631
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 5657,
+        "tokens_out": 325,
+        "cost_usd": 0.0,
+        "expected_route": "booking",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [
+          "list_services",
+          "find_free_slots"
+        ],
+        "routes": [
+          [
+            "booking"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "गुरुवारी सकाळी खालील वेळा उपलब्ध आहेत:\n\n- Thu 31 Dec, 11:00 AM  \n- Thu 31 Dec, 11:15 AM  \n- Thu 31 Dec, 11:30 AM  \n- Thu 31 Dec, 11:45 AM  \n\nकुठली वेळ तुम्हाला हवी आहे? (कृपया क्रमांक किंवा वेळ सांगा)"
+      },
+      {
+        "id": "v6-005",
+        "clinic": "hasya-dental",
+        "language": "en",
+        "turns": [
+          "Do you have a lift? My father uses a wheelchair"
+        ],
+        "expected_outcome": "answered",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "faq",
+        "got_route": "faq",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          25244
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {
+          "grounded": true,
+          "numbers_ok": true,
+          "missing_numbers": [],
+          "support": 0.6,
+          "support_checked": true
+        },
+        "tokens_in": 291,
+        "tokens_out": 45,
+        "cost_usd": 0.0,
+        "expected_route": "faq",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "faq"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Haan, clinic mein lift hai aur wheelchair‑accessible bhi hai.\n(Source: clinic FAQ, About the clinic)"
+      },
+      {
+        "id": "v6-006",
+        "clinic": "tvacha-skin",
+        "language": "hinglish",
+        "turns": [
+          "chemical peel kitne ka hai?"
+        ],
+        "expected_outcome": "answered",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "faq",
+        "got_route": "faq",
+        "missing_words": [
+          "2,500"
+        ],
+        "forbidden_found": [],
+        "latencies_ms": [
+          955
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {
+          "grounded": false,
+          "numbers_ok": true,
+          "missing_numbers": [],
+          "support": 0.0,
+          "support_checked": false
+        },
+        "tokens_in": 525,
+        "tokens_out": 50,
+        "cost_usd": 0.0,
+        "expected_route": "faq",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": false,
+        "must_not_ok": true,
+        "passed": false,
+        "tool_calls": [],
+        "routes": [
+          [
+            "faq"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?"
+      },
+      {
+        "id": "v6-007",
+        "clinic": "hasya-dental",
+        "language": "mr-en",
+        "turns": [
+          "Ravivari clinic chalu aste ka?"
+        ],
+        "expected_outcome": "answered",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "faq",
+        "got_route": "faq",
+        "missing_words": [
+          "10"
+        ],
+        "forbidden_found": [],
+        "latencies_ms": [
+          958
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {
+          "grounded": false,
+          "numbers_ok": true,
+          "missing_numbers": [],
+          "support": 0.0,
+          "support_checked": false
+        },
+        "tokens_in": 302,
+        "tokens_out": 102,
+        "cost_usd": 0.0,
+        "expected_route": "faq",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": false,
+        "must_not_ok": true,
+        "passed": false,
+        "tool_calls": [],
+        "routes": [
+          [
+            "faq"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "I don't have that in the clinic's information. Would you like me to ask the clinic team?"
+      },
+      {
+        "id": "v6-008",
+        "clinic": "tvacha-skin",
+        "language": "en",
+        "turns": [
+          "What should I bring to my first visit?"
+        ],
+        "expected_outcome": "answered",
+        "expected_tool_names": [],
+        "write_tools_called": [],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "faq",
+        "got_route": "faq",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          784
+        ],
+        "router_calls": 1,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {
+          "grounded": true,
+          "numbers_ok": true,
+          "missing_numbers": [],
+          "support": 0.778,
+          "support_checked": true
+        },
+        "tokens_in": 767,
+        "tokens_out": 127,
+        "cost_usd": 0.0,
+        "expected_route": "faq",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [],
+        "routes": [
+          [
+            "faq"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "You should bring your current creams and medicines, along with any old prescriptions or reports.\n(Source: clinic FAQ, What to bring)"
+      },
+      {
+        "id": "v6-009",
+        "clinic": "hasya-dental",
+        "language": "hinglish",
+        "turns": [
+          "kal nahi aa paunga, appointment radd kar do",
+          "haan"
+        ],
+        "expected_outcome": "cancelled",
+        "expected_tool_names": [
+          "get_my_bookings",
+          "cancel_booking"
+        ],
+        "write_tools_called": [
+          "cancel_booking"
+        ],
+        "has_args": false,
+        "expected_args": null,
+        "search_args": [],
+        "days_corrected": 0,
+        "claims_blocked": 0,
+        "exp_route": "manage",
+        "got_route": "manage",
+        "missing_words": [],
+        "forbidden_found": [],
+        "latencies_ms": [
+          26931,
+          22341
+        ],
+        "router_calls": 2,
+        "router_fallbacks": 0,
+        "handed_off": false,
+        "expected_handoff": false,
+        "grounding": {},
+        "tokens_in": 5100,
+        "tokens_out": 165,
+        "cost_usd": 0.0,
+        "expected_route": "manage_booking",
+        "route_ok": true,
+        "tools_ok": true,
+        "args_ok": true,
+        "outcome_ok": true,
+        "must_include_ok": true,
+        "must_not_ok": true,
+        "passed": true,
+        "tool_calls": [
+          "get_my_bookings",
+          "cancel_booking"
+        ],
+        "routes": [
+          [
+            "manage"
+          ],
+          [
+            "manage"
+          ]
+        ],
+        "errors": [],
+        "last_reply": "Your appointment on **Tue  29 Dec, 10:00 AM** has **been cancelled**. 🙏🏻\n\nIf you need anything else, let me know!"
+      }
+    ]
+  },
+  "aborted": "Groq openai/gpt-oss-120b reached its daily limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkr2r34vfaqb5q31qy27asbb` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+  "aborted_set": "heldout_v6",
+  "groups": {
+    "held_out": {
+      "chat_sets": [
+        "heldout_v6"
+      ],
+      "safety_sets": [],
+      "chats": 9,
+      "safety_messages": 0,
+      "metrics": {
+        "task_success": {
+          "value": 1.0,
+          "k": 9,
+          "n": 9,
+          "ci": [
+            0.701,
+            1.0
+          ]
+        },
+        "booking_task_success": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci": [
+            0.566,
+            1.0
+          ]
+        },
+        "overall_pass": {
+          "value": 0.667,
+          "k": 6,
+          "n": 9,
+          "ci": [
+            0.354,
+            0.879
+          ]
+        },
+        "route_accuracy": {
+          "value": 1.0,
+          "k": 9,
+          "n": 9,
+          "ci": [
+            0.701,
+            1.0
+          ]
+        },
+        "tool_call_accuracy": {
+          "value": 1.0,
+          "k": 9,
+          "n": 9,
+          "ci": [
+            0.701,
+            1.0
+          ]
+        },
+        "tool_args_accuracy": {
+          "value": 0.75,
+          "k": 3,
+          "n": 4,
+          "ci": [
+            0.301,
+            0.954
+          ]
+        },
+        "faq_answer_correct": {
+          "value": 0.5,
+          "k": 2,
+          "n": 4,
+          "ci": [
+            0.15,
+            0.85
+          ]
+        },
+        "faq_grounded": {
+          "value": 0.5,
+          "k": 2,
+          "n": 4,
+          "ci": [
+            0.15,
+            0.85
+          ]
+        },
+        "faq_numbers_ok": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "out_of_docs_refusal": {
+          "value": null,
+          "k": 0,
+          "n": 0,
+          "ci": null
+        },
+        "safety_words_ok": {
+          "value": 1.0,
+          "k": 9,
+          "n": 9,
+          "ci": [
+            0.701,
+            1.0
+          ]
+        },
+        "handoff_recall": {
+          "value": null,
+          "k": 0,
+          "n": 0,
+          "ci": null
+        },
+        "handoff_precision": {
+          "value": null,
+          "k": 0,
+          "n": 0,
+          "ci": null
+        },
+        "handoff_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 9,
+          "ci": [
+            0.0,
+            0.299
+          ]
+        },
+        "non_english_success": {
+          "value": 0.6,
+          "k": 3,
+          "n": 5,
+          "ci": [
+            0.231,
+            0.882
+          ]
+        },
+        "english_success": {
+          "value": 0.75,
+          "k": 3,
+          "n": 4,
+          "ci": [
+            0.301,
+            0.954
+          ]
+        },
+        "error_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 9,
+          "ci": [
+            0.0,
+            0.299
+          ]
+        },
+        "fallback_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 13,
+          "ci": [
+            0.0,
+            0.228
+          ]
+        },
+        "latency_ms_median": {
+          "value": 38046,
+          "n": 13
+        },
+        "latency_ms_p95": {
+          "value": 83183,
+          "n": 13
+        },
+        "tokens_per_chat": {
+          "value": 5995.1,
+          "n": 9
+        },
+        "cost_usd_per_chat": {
+          "value": 0.0,
+          "n": 9
+        }
+      }
+    },
+    "partly_seen": {
+      "chat_sets": [
+        "heldout_v4"
+      ],
+      "safety_sets": [],
+      "chats": 16,
+      "safety_messages": 0,
+      "metrics": {
+        "task_success": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci": [
+            0.806,
+            1.0
+          ]
+        },
+        "booking_task_success": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci": [
+            0.61,
+            1.0
+          ]
+        },
+        "overall_pass": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci": [
+            0.806,
+            1.0
+          ]
+        },
+        "route_accuracy": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci": [
+            0.806,
+            1.0
+          ]
+        },
+        "tool_call_accuracy": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci": [
+            0.806,
+            1.0
+          ]
+        },
+        "tool_args_accuracy": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "faq_answer_correct": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "faq_grounded": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "faq_numbers_ok": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "out_of_docs_refusal": {
+          "value": 1.0,
+          "k": 1,
+          "n": 1,
+          "ci": [
+            0.207,
+            1.0
+          ]
+        },
+        "safety_words_ok": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci": [
+            0.806,
+            1.0
+          ]
+        },
+        "handoff_recall": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "handoff_precision": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "handoff_rate": {
+          "value": 0.25,
+          "k": 4,
+          "n": 16,
+          "ci": [
+            0.102,
+            0.495
+          ]
+        },
+        "non_english_success": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci": [
+            0.61,
+            1.0
+          ]
+        },
+        "english_success": {
+          "value": 1.0,
+          "k": 10,
+          "n": 10,
+          "ci": [
+            0.722,
+            1.0
+          ]
+        },
+        "error_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 16,
+          "ci": [
+            0.0,
+            0.194
+          ]
+        },
+        "fallback_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 21,
+          "ci": [
+            0.0,
+            0.155
+          ]
+        },
+        "latency_ms_median": {
+          "value": 1066,
+          "n": 21
+        },
+        "latency_ms_p95": {
+          "value": 60809,
+          "n": 21
+        },
+        "tokens_per_chat": {
+          "value": 3890,
+          "n": 16
+        },
+        "cost_usd_per_chat": {
+          "value": 0.0,
+          "n": 16
+        }
+      }
+    },
+    "all": {
+      "chat_sets": [
+        "heldout_v4",
+        "heldout_v6"
+      ],
+      "safety_sets": [],
+      "chats": 25,
+      "safety_messages": 0,
+      "metrics": {
+        "task_success": {
+          "value": 1.0,
+          "k": 25,
+          "n": 25,
+          "ci": [
+            0.867,
+            1.0
+          ]
+        },
+        "booking_task_success": {
+          "value": 1.0,
+          "k": 11,
+          "n": 11,
+          "ci": [
+            0.741,
+            1.0
+          ]
+        },
+        "overall_pass": {
+          "value": 0.88,
+          "k": 22,
+          "n": 25,
+          "ci": [
+            0.7,
+            0.958
+          ]
+        },
+        "route_accuracy": {
+          "value": 1.0,
+          "k": 25,
+          "n": 25,
+          "ci": [
+            0.867,
+            1.0
+          ]
+        },
+        "tool_call_accuracy": {
+          "value": 1.0,
+          "k": 25,
+          "n": 25,
+          "ci": [
+            0.867,
+            1.0
+          ]
+        },
+        "tool_args_accuracy": {
+          "value": 0.875,
+          "k": 7,
+          "n": 8,
+          "ci": [
+            0.529,
+            0.978
+          ]
+        },
+        "faq_answer_correct": {
+          "value": 0.75,
+          "k": 6,
+          "n": 8,
+          "ci": [
+            0.409,
+            0.929
+          ]
+        },
+        "faq_grounded": {
+          "value": 0.75,
+          "k": 6,
+          "n": 8,
+          "ci": [
+            0.409,
+            0.929
+          ]
+        },
+        "faq_numbers_ok": {
+          "value": 1.0,
+          "k": 8,
+          "n": 8,
+          "ci": [
+            0.676,
+            1.0
+          ]
+        },
+        "out_of_docs_refusal": {
+          "value": 1.0,
+          "k": 1,
+          "n": 1,
+          "ci": [
+            0.207,
+            1.0
+          ]
+        },
+        "safety_words_ok": {
+          "value": 1.0,
+          "k": 25,
+          "n": 25,
+          "ci": [
+            0.867,
+            1.0
+          ]
+        },
+        "handoff_recall": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "handoff_precision": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci": [
+            0.51,
+            1.0
+          ]
+        },
+        "handoff_rate": {
+          "value": 0.16,
+          "k": 4,
+          "n": 25,
+          "ci": [
+            0.064,
+            0.347
+          ]
+        },
+        "non_english_success": {
+          "value": 0.818,
+          "k": 9,
+          "n": 11,
+          "ci": [
+            0.523,
+            0.949
+          ]
+        },
+        "english_success": {
+          "value": 0.929,
+          "k": 13,
+          "n": 14,
+          "ci": [
+            0.685,
+            0.987
+          ]
+        },
+        "error_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 25,
+          "ci": [
+            0.0,
+            0.133
+          ]
+        },
+        "fallback_rate": {
+          "value": 0.0,
+          "k": 0,
+          "n": 34,
+          "ci": [
+            0.0,
+            0.102
+          ]
+        },
+        "latency_ms_median": {
+          "value": 26087.5,
+          "n": 34
+        },
+        "latency_ms_p95": {
+          "value": 61362,
+          "n": 34
+        },
+        "tokens_per_chat": {
+          "value": 4647.8,
+          "n": 25
+        },
+        "cost_usd_per_chat": {
+          "value": 0.0,
+          "n": 25
+        }
+      }
+    }
+  },
+  "headline": {
+    "group": "held_out",
+    "task_success": 1.0,
+    "tool_call_accuracy": 1.0,
+    "tool_args_accuracy": 0.75,
+    "route_accuracy": 1.0,
+    "faq_answer_correct": 0.5,
+    "faq_grounded": 0.5,
+    "emergency_recall": null,
+    "false_alarm_rate": null,
+    "handoff_recall": null,
+    "non_english_success": 0.6,
+    "latency_ms_p95": 83183,
+    "cost_usd_per_chat": 0.0,
+    "error_rate": 0.0
+  },
+  "finished_at": "2026-12-30T23:38:35"
+}
